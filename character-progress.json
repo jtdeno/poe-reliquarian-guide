@@ -17657,39 +17657,48 @@
     "character": {
       "label": "The Ossuary Lich",
       "class": "Witch",
-      "ascendancy": null,
+      "ascendancy": "Lich",
       "plannedAscendancy": "Lich",
-      "level": 15,
+      "level": 28,
       "actCompleted": 1,
-      "stage": "Entering Act 2",
+      "stage": "Act 2 — pre-Jamanra",
       "status": "alive",
       "league": "HCSSF Forbidden Rites"
     },
     "snapshot": {
       "reviewedAt": "2026-11-28",
-      "source": "OssuaryLichHCSSF.xml",
+      "source": "OssuaryLichHCSSF(1).xml",
       "treeVersion": "0_5",
-      "resistancePenalty": -10,
+      "resistancePenalty": {
+        "inferredPoB": -60,
+        "act2": -10,
+        "estimated": {
+          "fire": 31,
+          "cold": 44,
+          "lightning": 22,
+          "chaos": 8
+        }
+      },
       "stats": {
-        "AverageHit": 52.43,
-        "AverageBurstDamage": 52.43,
+        "AverageHit": 187.5175,
+        "AverageBurstDamage": 187.5175,
         "Speed": 1.3375,
         "PreEffectiveCritChance": 7,
         "CritChance": 7,
         "CritMultiplier": 2,
         "HitChance": 100,
-        "TotalDPS": 70.125125,
+        "TotalDPS": 250.80465625,
         "TotalDot": 0,
-        "WithBleedDPS": 70.125125,
-        "WithIgniteDPS": 70.125125,
-        "WithPoisonDPS": 70.125125,
+        "WithBleedDPS": 250.80465625,
+        "WithIgniteDPS": 250.80465625,
+        "WithPoisonDPS": 250.80465625,
         "TotalDotDPS": 0,
         "CullingDPS": 0,
         "ReservationDPS": 0,
-        "CombinedDPS": 70.125125,
-        "ManaCost": 12,
+        "CombinedDPS": 250.80465625,
+        "ManaCost": 27,
         "ManaPercentCost": 0,
-        "ManaPerSecondCost": 16.05,
+        "ManaPerSecondCost": 36.1125,
         "ManaPercentPerSecondCost": 0,
         "LifeCost": 0,
         "LifePercentCost": 0,
@@ -17700,41 +17709,41 @@
         "ESPercentPerSecondCost": 0,
         "RageCost": 0,
         "SoulCost": 0,
-        "Str": 12,
-        "ReqStr": 6,
-        "Dex": 12,
+        "Str": 27,
+        "ReqStr": 13,
+        "Dex": 10,
         "ReqDex": 10,
-        "Int": 68,
-        "ReqInt": 21,
+        "Int": 103,
+        "ReqInt": 41,
         "Devotion": 0,
         "Tribute": 0,
-        "TotalEHP": 414.21799689297,
-        "PhysicalMaximumHitTaken": 438,
-        "LightningMaximumHitTaken": 536,
-        "FireMaximumHitTaken": 603,
-        "ColdMaximumHitTaken": 549,
-        "ChaosMaximumHitTaken": 355,
+        "TotalEHP": 566.70402231664,
+        "PhysicalMaximumHitTaken": 793,
+        "LightningMaximumHitTaken": 615,
+        "FireMaximumHitTaken": 661,
+        "ColdMaximumHitTaken": 742,
+        "ChaosMaximumHitTaken": 695,
         "Darkness": 0,
         "ReservedDarkness": 0,
-        "Life": 275,
-        "Spec:LifeInc": 0,
-        "LifeUnreserved": 275,
-        "LifeRecoverable": 275,
+        "Life": 491,
+        "Spec:LifeInc": 3,
+        "LifeUnreserved": 491,
+        "LifeRecoverable": 491,
         "LifeUnreservedPercent": 100,
-        "LifeRegenRecovery": 3,
+        "LifeRegenRecovery": 6.8,
         "LifeLeechGainRate": 0,
-        "Mana": 233,
-        "Spec:ManaInc": 0,
-        "ManaUnreserved": 233,
+        "Mana": 341,
+        "Spec:ManaInc": -10,
+        "ManaUnreserved": 341,
         "ManaUnreservedPercent": 100,
-        "ManaRegenRecovery": 10.3,
+        "ManaRegenRecovery": 35.1,
         "ManaLeechGainRate": 0,
         "Spirit": 30,
-        "SpiritUnreserved": -50,
-        "SpiritUnreservedPercent": -166.66666666667,
-        "EnergyShield": 159,
-        "EnergyShieldRecoveryCap": 159,
-        "Spec:EnergyShieldInc": 30,
+        "SpiritUnreserved": 0,
+        "SpiritUnreservedPercent": 0,
+        "EnergyShield": 296,
+        "EnergyShieldRecoveryCap": 296,
+        "Spec:EnergyShieldInc": 100,
         "EnergyShieldRegenRecovery": 0,
         "EnergyShieldLeechGainRate": 0,
         "RageRegenRecovery": 0,
@@ -17747,7 +17756,7 @@
         "SpellProjectileEvadeChance": 0,
         "DeflectionRating": 0,
         "DeflectChance": 0,
-        "Armour": 50,
+        "Armour": 66,
         "Spec:ArmourInc": 0,
         "PhysicalDamageReduction": 1,
         "EffectiveBlockChance": 0,
@@ -17755,13 +17764,13 @@
         "AttackDodgeChance": 0,
         "SpellDodgeChance": 0,
         "EffectiveSpellSuppressionChance": 0,
-        "FireResist": 31,
+        "FireResist": -19,
         "FireResistOverCap": 0,
-        "ColdResist": 24,
+        "ColdResist": -6,
         "ColdResistOverCap": 0,
-        "LightningResist": 22,
+        "LightningResist": -28,
         "LightningResistOverCap": 0,
-        "ChaosResist": 0,
+        "ChaosResist": 8,
         "ChaosResistOverCap": 0,
         "EffectiveMovementSpeedMod": 1.067,
         "MovementSpeedWhileUsingSkill": 0.3201,
@@ -17778,8 +17787,8 @@
       "gear": [
         [
           "Weapon 1",
-          "Apprentice's Withered Wand of Warmth",
-          "Grants Skill: Level 3 Chaos Bolt · 33% increased Spell Damage · 10% increased Mana Regeneration Rate · 5% increased Light Radius"
+          "Torment Scratch",
+          "Withered Wand · Grants Skill: Level 7 Chaos Bolt · Gain 16% of Damage as Extra Lightning Damage · 36% increased Spell Damage · +2 to Level of all Chaos Spell Skills"
         ],
         [
           "Helmet",
@@ -17788,8 +17797,8 @@
         ],
         [
           "Flask 1",
-          "Novice's Medium Life Flask of the Continuous",
-          "Grants 52% of Life Recovery to Minions · 36% increased Charges gained"
+          "Undiluted Giant Life Flask of the Copious",
+          "50% increased Recovery rate · 33% increased Charges"
         ],
         [
           "Body Armour",
@@ -17797,9 +17806,14 @@
           "Feathered Robe · Energy Shield: 40 · 13% increased Energy Shield · +10 to maximum Life · +15% to Fire Resistance · +6% to Lightning Resistance · +47 to Stun Threshold · 5 to 7 Physical Thorns damage"
         ],
         [
+          "Amulet",
+          "Glittering Amber Amulet of the Clouds",
+          "+12 to Strength · +21 to maximum Energy Shield · +3 to all Attributes"
+        ],
+        [
           "Gloves",
-          "Infixed Rope Cuffs of the Mongoose",
-          "Armour: 16 · Energy Shield: 7 · 22% increased Armour and Energy Shield · +5 to Dexterity"
+          "Hate Nails",
+          "Aged Cuffs · Armour: 32 · Energy Shield: 12 · 18% increased Armour and Energy Shield · Adds 1 to 2 Cold damage to Attacks · +16 to maximum Life · +24 to maximum Mana · +7 to Intelligence"
         ],
         [
           "Boots",
@@ -17808,28 +17822,33 @@
         ],
         [
           "Ring 1",
-          "Iron Ring",
-          "Adds 1 to 4 Physical Damage to Attacks"
+          "Amethyst Ring of the Flatworm",
+          "+8% to Chaos Resistance · 3.8 Life Regeneration per second"
         ],
         [
           "Ring 2",
-          "Iron Ring",
-          "Adds 1 to 4 Physical Damage to Attacks"
+          "Glinting Sapphire Ring of Excitement",
+          "+20% to Cold Resistance · Adds 2 to 3 Physical Damage to Attacks · 17% increased Mana Regeneration Rate"
         ],
         [
           "Charm 1",
-          "Drizzling Sapphire Charm of the Apprentice",
-          "Used when you take Cold damage from a Hit · Recover 22 Mana when Used · 17% reduced Charges per use"
+          "Investigator's Ruby Charm of the Constant",
+          "Used when you take Fire damage from a Hit · 16% increased Duration · 25% increased Charges gained"
         ],
         [
           "Flask 2",
-          "Greater Mana Flask",
-          ""
+          "Simmering Giant Mana Flask",
+          "21% of Recovery applied Instantly"
+        ],
+        [
+          "Charm 2",
+          "Soaked Topaz Charm of the Verdant",
+          "Used when you take Lightning damage from a Hit · Gains 0.20 Charges per Second · Recover 44 Mana when Used"
         ],
         [
           "Weapon 2",
-          "Shining Antler Focus of the Mage",
-          "Energy Shield: 35 · +17 to maximum Energy Shield · +1 to Level of all Spell Skills"
+          "Gloom Pith",
+          "Antler Focus · Energy Shield: 35 · +17 to maximum Energy Shield · 26% increased Lightning Damage · +1 to Level of all Spell Skills"
         ],
         [
           "Belt",
@@ -17840,11 +17859,11 @@
       "skills": [
         [
           "Chaos Bolt",
-          "Chaos Bolt (lvl 3)"
+          "Chaos Bolt (lvl 7)"
         ],
         [
-          "Skeletal Sniper",
-          "Skeletal Sniper (lvl 3)"
+          "Unearth",
+          "Unearth (lvl 6)"
         ],
         [
           "Withering Presence",
@@ -17852,89 +17871,142 @@
         ],
         [
           "Contagion",
-          "Contagion (lvl 4) + Unleash (lvl 1) + Magnified Area I (lvl 1)"
+          "Contagion (lvl 7) + Unleash (lvl 1) + Magnified Area I (lvl 1)"
         ],
         [
           "Essence Drain",
-          "Essence Drain (lvl 4) + Swift Affliction I (lvl 1) + Prolonged Duration I (lvl 1)"
-        ],
-        [
-          "Unearth",
-          "Unearth (lvl 4)"
+          "Essence Drain (lvl 7) + Swift Affliction I (lvl 1) + Prolonged Duration I (lvl 1) + Zenith I (lvl 1)"
         ]
       ],
       "findings": [
         {
           "severity": "urgent",
-          "title": "Resistances",
-          "detail": "31% fire / 24% cold / 22% lightning / 0% chaos in PoB with −10% Act 2 penalty. Replace both plain Iron Rings and fill empty amulet. Aim 50%+ each soon and toward cap for harder bosses."
+          "title": "Lightning resistance",
+          "detail": "PoB raw fire/cold/lightning −19/−6/−28% implies −60% penalty; equipped mods give 41/54/32% before penalty (including Sapphire implicit and cold quest reward). Expected Act 2 31/44/22%; verify character sheet. Aim 75% lightning; 50%+ fire and cold as practical."
+        },
+        {
+          "severity": "urgent",
+          "title": "Gear",
+          "detail": "491 life + 296 ES = 787 combined. Prioritize high ES body armour, helm and gloves; aim 550+ life and 350–450 ES as a personal HC checkpoint, not a hard mechanic. Keep +2 chaos wand and +1 spell focus."
         },
         {
           "severity": "warning",
-          "title": "Defense",
-          "detail": "275 life + 159 ES = 434 combined. Move Melding earlier; replace low-ES gloves and helm when better bases drop. Keep the excellent +1 spell focus."
-        },
-        {
-          "severity": "warning",
-          "title": "Spirit",
-          "detail": "30 Spirit and −50 unreserved in PoB. Check actual in-game reservations; deactivate unused Sniper/Withering Presence groups in PoB and keep only what fits. Withering Presence is preferred if not using Sniper."
+          "title": "Quest reward",
+          "detail": "Sisters of Garukhan shrine unset in PoB; confirm permanent +10% lightning resistance from Spires of Deshar. Clear surrounding area before activating."
         },
         {
           "severity": "good",
-          "title": "Core links and tree",
-          "detail": "ED + Swift Affliction I + Prolonged Duration I; Contagion + Unleash + Magnified Area I. Correct damage branch, Pure Energy and Potent Incantation; no refunds."
+          "title": "Damage",
+          "detail": "Level 7 ED and Contagion; +3 total applicable skill levels from wand/focus. ED has Swift Affliction, Prolonged Duration, Zenith. Good damage setup; PoB hit-only DPS not reliable."
+        },
+        {
+          "severity": "good",
+          "title": "Ascendancy and passives",
+          "detail": "Soulless Form allocated, 35 regular points plus two ascendancy points. All planned nodes through Void completed. Life bypasses ES until Eternal Life; avoid Heavy Buffer until then."
         },
         {
           "severity": "warning",
-          "title": "Damage and mobility",
-          "detail": "Upgrade level 4 ED first, then Contagion. Look for +chaos/all spell levels on wand; current 33% spell damage is serviceable. Keep 10% movement boots until better pair. PoB exports 70.1 DPS and zero DoT, not a reliable ED DPS estimate."
+          "title": "Movement and recovery",
+          "detail": "10% movement boots are a limiting factor. Look for 15–20%+, with resistance and ES. Giant flask is solid; keep Topaz Charm but do not count it as permanent res."
         }
       ],
       "nextActions": [
-        "Replace normal Iron Rings with resistance rings, and equip an amulet with useful life/resistance/ES.",
-        "Next points: ES #48030 → ES #62436 → Melding #3215, then Attribute #47177 → three Chaos Damage and Duration nodes → Lingering Horror.",
-        "Upgrade Essence Drain first with next eligible uncut gem; then Contagion. First Lesser Jeweller's Orb to ED.",
-        "Check actual Spirit reservations and available skills; first trial Soulless Form once gear and recovery are comfortable."
+        "Get actual lightning resistance to 75%: Topaz Ring in place of Amethyst, Sisters of Garukhan +10%, Storm Runes in armour and a resist suffix where possible.",
+        "Farm safe Act 2 zones such as Keth or Dreadnought outskirts; target level 30–32, 550+ life, 350–450 ES, movement speed 15–20%.",
+        "Optional immediate defensive detour: ES #15408 (15%), ES #44871 (+10 flat), ES/mana regeneration #41372 (10%); refund later or retain after review. Then resume Dark Entries route.",
+        "Prioritize replacing level 15 chest / helm, gloves and resistance jewellery; keep wand and focus.",
+        "Boss: refresh ED and Contagion from range, keep moving, shelter behind Asala during sandstorm; avoid lightning barriers and telegraphed attacks."
       ]
     },
     "progress": {
       "allocatedNodeIds": [
         11672,
         2254,
-        53975,
+        56063,
+        33141,
         54447,
+        4739,
+        47177,
+        47307,
+        19125,
+        15885,
+        29502,
+        36358,
+        33570,
+        12367,
+        39987,
         33254,
         51184,
-        41965,
+        23710,
         55104,
-        36302,
-        18845,
-        4739,
+        41965,
+        46819,
         60685,
-        47307,
+        36302,
+        61419,
+        18845,
         57710,
+        3215,
+        53975,
+        3492,
         1755,
+        8616,
         1826,
-        19125,
+        19112,
         39037,
-        29502
+        62436,
+        18913,
+        48030,
+        12419,
+        49512
       ],
-      "allocatedPassivePoints": 18,
+      "allocatedPassivePoints": 35,
+      "ascendancyPoints": 2,
       "completedTaskIds": [
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
       "nextRoute": [
-        48030,
-        62436,
-        3215,
-        47177,
-        39987,
-        18913,
-        12419,
-        56063
+        5314,
+        29009,
+        59362,
+        62677,
+        46554,
+        42999,
+        4925,
+        19779,
+        63891,
+        63074
+      ],
+      "temporaryDefenseDetour": [
+        {
+          "id": 15408,
+          "name": "Energy Shield",
+          "stats": [
+            "15% increased maximum Energy Shield"
+          ],
+          "temporary": true
+        },
+        {
+          "id": 44871,
+          "name": "Energy Shield",
+          "stats": [
+            "+10 to maximum Energy Shield"
+          ],
+          "temporary": true
+        },
+        {
+          "id": 41372,
+          "name": "Energy Shield and Mana Regeneration",
+          "stats": [
+            "10% increased maximum Energy Shield",
+            "6% increased Mana Regeneration Rate"
+          ],
+          "temporary": true
+        }
       ]
     },
     "plan": {
@@ -18144,7 +18216,7 @@
               "stats": [
                 "15% increased maximum Energy Shield"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 20,
@@ -18154,7 +18226,7 @@
               "stats": [
                 "15% increased maximum Energy Shield"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 21,
@@ -18165,7 +18237,7 @@
                 "40% increased maximum Energy Shield",
                 "10% reduced maximum Mana"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 22,
@@ -18175,7 +18247,7 @@
               "stats": [
                 "+5 to any Attribute"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 23,
@@ -18186,7 +18258,7 @@
                 "5% increased Chaos Damage",
                 "5% increased Skill Effect Duration"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 24,
@@ -18197,7 +18269,7 @@
                 "5% increased Chaos Damage",
                 "5% increased Skill Effect Duration"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 25,
@@ -18208,7 +18280,7 @@
                 "5% increased Chaos Damage",
                 "5% increased Skill Effect Duration"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 26,
@@ -18219,7 +18291,7 @@
                 "23% increased Chaos Damage",
                 "15% increased Skill Effect Duration"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 27,
@@ -18229,7 +18301,7 @@
               "stats": [
                 "+5 to any Attribute"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 28,
@@ -18239,7 +18311,7 @@
               "stats": [
                 "+5 to any Attribute"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 29,
@@ -18247,7 +18319,7 @@
               "name": "Jewel Socket",
               "variantId": 61419,
               "stats": [],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 30,
@@ -18257,7 +18329,7 @@
               "stats": [
                 "+5 to any Attribute"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 31,
@@ -18267,7 +18339,7 @@
               "stats": [
                 "+5 to any Attribute"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 32,
@@ -18277,7 +18349,7 @@
               "stats": [
                 "7% increased Chaos Damage"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 33,
@@ -18287,7 +18359,7 @@
               "stats": [
                 "7% increased Chaos Damage"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 34,
@@ -18297,7 +18369,7 @@
               "stats": [
                 "7% increased Chaos Damage"
               ],
-              "allocated": false
+              "allocated": true
             },
             {
               "number": 35,
@@ -18308,7 +18380,7 @@
                 "29% increased Chaos Damage",
                 "Enemies you Curse have -3% to Chaos Resistance"
               ],
-              "allocated": false
+              "allocated": true
             }
           ]
         },
