@@ -17651,5 +17651,1088 @@
       "lastVerifiedPobLevel": 81,
       "notes": "Final level is player-reported. Level 81 PoB stats, equipment and passives remain preserved; no level 82 allocations or equipment changes are inferred."
     }
+  },
+  "ossuary": {
+    "format": "poe2-ossuary-lich-progress-v1",
+    "character": {
+      "label": "The Ossuary Lich",
+      "class": "Witch",
+      "ascendancy": null,
+      "plannedAscendancy": "Lich",
+      "level": 15,
+      "actCompleted": 1,
+      "stage": "Entering Act 2",
+      "status": "alive",
+      "league": "HCSSF Forbidden Rites"
+    },
+    "snapshot": {
+      "reviewedAt": "2026-11-28",
+      "source": "OssuaryLichHCSSF.xml",
+      "treeVersion": "0_5",
+      "resistancePenalty": -10,
+      "stats": {
+        "AverageHit": 52.43,
+        "AverageBurstDamage": 52.43,
+        "Speed": 1.3375,
+        "PreEffectiveCritChance": 7,
+        "CritChance": 7,
+        "CritMultiplier": 2,
+        "HitChance": 100,
+        "TotalDPS": 70.125125,
+        "TotalDot": 0,
+        "WithBleedDPS": 70.125125,
+        "WithIgniteDPS": 70.125125,
+        "WithPoisonDPS": 70.125125,
+        "TotalDotDPS": 0,
+        "CullingDPS": 0,
+        "ReservationDPS": 0,
+        "CombinedDPS": 70.125125,
+        "ManaCost": 12,
+        "ManaPercentCost": 0,
+        "ManaPerSecondCost": 16.05,
+        "ManaPercentPerSecondCost": 0,
+        "LifeCost": 0,
+        "LifePercentCost": 0,
+        "LifePerSecondCost": 0,
+        "LifePercentPerSecondCost": 0,
+        "ESCost": 0,
+        "ESPerSecondCost": 0,
+        "ESPercentPerSecondCost": 0,
+        "RageCost": 0,
+        "SoulCost": 0,
+        "Str": 12,
+        "ReqStr": 6,
+        "Dex": 12,
+        "ReqDex": 10,
+        "Int": 68,
+        "ReqInt": 21,
+        "Devotion": 0,
+        "Tribute": 0,
+        "TotalEHP": 414.21799689297,
+        "PhysicalMaximumHitTaken": 438,
+        "LightningMaximumHitTaken": 536,
+        "FireMaximumHitTaken": 603,
+        "ColdMaximumHitTaken": 549,
+        "ChaosMaximumHitTaken": 355,
+        "Darkness": 0,
+        "ReservedDarkness": 0,
+        "Life": 275,
+        "Spec:LifeInc": 0,
+        "LifeUnreserved": 275,
+        "LifeRecoverable": 275,
+        "LifeUnreservedPercent": 100,
+        "LifeRegenRecovery": 3,
+        "LifeLeechGainRate": 0,
+        "Mana": 233,
+        "Spec:ManaInc": 0,
+        "ManaUnreserved": 233,
+        "ManaUnreservedPercent": 100,
+        "ManaRegenRecovery": 10.3,
+        "ManaLeechGainRate": 0,
+        "Spirit": 30,
+        "SpiritUnreserved": -50,
+        "SpiritUnreservedPercent": -166.66666666667,
+        "EnergyShield": 159,
+        "EnergyShieldRecoveryCap": 159,
+        "Spec:EnergyShieldInc": 30,
+        "EnergyShieldRegenRecovery": 0,
+        "EnergyShieldLeechGainRate": 0,
+        "RageRegenRecovery": 0,
+        "Evasion": 43,
+        "Spec:EvasionInc": 0,
+        "EvadeChance": 0,
+        "MeleeEvadeChance": 0,
+        "ProjectileEvadeChance": 0,
+        "SpellEvadeChance": 0,
+        "SpellProjectileEvadeChance": 0,
+        "DeflectionRating": 0,
+        "DeflectChance": 0,
+        "Armour": 50,
+        "Spec:ArmourInc": 0,
+        "PhysicalDamageReduction": 1,
+        "EffectiveBlockChance": 0,
+        "EffectiveSpellBlockChance": 0,
+        "AttackDodgeChance": 0,
+        "SpellDodgeChance": 0,
+        "EffectiveSpellSuppressionChance": 0,
+        "FireResist": 31,
+        "FireResistOverCap": 0,
+        "ColdResist": 24,
+        "ColdResistOverCap": 0,
+        "LightningResist": 22,
+        "LightningResistOverCap": 0,
+        "ChaosResist": 0,
+        "ChaosResistOverCap": 0,
+        "EffectiveMovementSpeedMod": 1.067,
+        "MovementSpeedWhileUsingSkill": 0.3201,
+        "PresenceRadiusMetres": 4,
+        "FullDPS": 0,
+        "FullDotDPS": 0,
+        "PowerCharges": 0,
+        "PowerChargesMax": 3,
+        "FrenzyCharges": 0,
+        "FrenzyChargesMax": 3,
+        "EnduranceCharges": 0,
+        "EnduranceChargesMax": 3
+      },
+      "gear": [
+        [
+          "Weapon 1",
+          "Apprentice's Withered Wand of Warmth",
+          "Grants Skill: Level 3 Chaos Bolt · 33% increased Spell Damage · 10% increased Mana Regeneration Rate · 5% increased Light Radius"
+        ],
+        [
+          "Helmet",
+          "Blight Glance",
+          "Face Mask · Evasion: 36 · Energy Shield: 18 · 13% increased Evasion and Energy Shield · +7 to maximum Mana · 11% increased Rarity of Items found · +14% to Cold Resistance · +12% to Lightning Resistance · 3 Life Regeneration per second"
+        ],
+        [
+          "Flask 1",
+          "Novice's Medium Life Flask of the Continuous",
+          "Grants 52% of Life Recovery to Minions · 36% increased Charges gained"
+        ],
+        [
+          "Body Armour",
+          "Mind Jack",
+          "Feathered Robe · Energy Shield: 40 · 13% increased Energy Shield · +10 to maximum Life · +15% to Fire Resistance · +6% to Lightning Resistance · +47 to Stun Threshold · 5 to 7 Physical Thorns damage"
+        ],
+        [
+          "Gloves",
+          "Infixed Rope Cuffs of the Mongoose",
+          "Armour: 16 · Energy Shield: 7 · 22% increased Armour and Energy Shield · +5 to Dexterity"
+        ],
+        [
+          "Boots",
+          "Sol Pace",
+          "Wrapped Sandals · Energy Shield: 22 · 10% increased Movement Speed · +8 to Intelligence · +12% to Fire Resistance · +10% to Cold Resistance"
+        ],
+        [
+          "Ring 1",
+          "Iron Ring",
+          "Adds 1 to 4 Physical Damage to Attacks"
+        ],
+        [
+          "Ring 2",
+          "Iron Ring",
+          "Adds 1 to 4 Physical Damage to Attacks"
+        ],
+        [
+          "Charm 1",
+          "Drizzling Sapphire Charm of the Apprentice",
+          "Used when you take Cold damage from a Hit · Recover 22 Mana when Used · 17% reduced Charges per use"
+        ],
+        [
+          "Flask 2",
+          "Greater Mana Flask",
+          ""
+        ],
+        [
+          "Weapon 2",
+          "Shining Antler Focus of the Mage",
+          "Energy Shield: 35 · +17 to maximum Energy Shield · +1 to Level of all Spell Skills"
+        ],
+        [
+          "Belt",
+          "Grim Clasp",
+          "Rawhide Belt · Charm Slots: 1 · 28% increased Life Recovery from Flasks · Has 1 Charm Slot · +34 to Armour · +25 to maximum Life · +5 to Strength · +14% to Fire Resistance · +14% to Lightning Resistance"
+        ]
+      ],
+      "skills": [
+        [
+          "Chaos Bolt",
+          "Chaos Bolt (lvl 3)"
+        ],
+        [
+          "Skeletal Sniper",
+          "Skeletal Sniper (lvl 3)"
+        ],
+        [
+          "Withering Presence",
+          "Withering Presence (lvl 4)"
+        ],
+        [
+          "Contagion",
+          "Contagion (lvl 4) + Unleash (lvl 1) + Magnified Area I (lvl 1)"
+        ],
+        [
+          "Essence Drain",
+          "Essence Drain (lvl 4) + Swift Affliction I (lvl 1) + Prolonged Duration I (lvl 1)"
+        ],
+        [
+          "Unearth",
+          "Unearth (lvl 4)"
+        ]
+      ],
+      "findings": [
+        {
+          "severity": "urgent",
+          "title": "Resistances",
+          "detail": "31% fire / 24% cold / 22% lightning / 0% chaos in PoB with −10% Act 2 penalty. Replace both plain Iron Rings and fill empty amulet. Aim 50%+ each soon and toward cap for harder bosses."
+        },
+        {
+          "severity": "warning",
+          "title": "Defense",
+          "detail": "275 life + 159 ES = 434 combined. Move Melding earlier; replace low-ES gloves and helm when better bases drop. Keep the excellent +1 spell focus."
+        },
+        {
+          "severity": "warning",
+          "title": "Spirit",
+          "detail": "30 Spirit and −50 unreserved in PoB. Check actual in-game reservations; deactivate unused Sniper/Withering Presence groups in PoB and keep only what fits. Withering Presence is preferred if not using Sniper."
+        },
+        {
+          "severity": "good",
+          "title": "Core links and tree",
+          "detail": "ED + Swift Affliction I + Prolonged Duration I; Contagion + Unleash + Magnified Area I. Correct damage branch, Pure Energy and Potent Incantation; no refunds."
+        },
+        {
+          "severity": "warning",
+          "title": "Damage and mobility",
+          "detail": "Upgrade level 4 ED first, then Contagion. Look for +chaos/all spell levels on wand; current 33% spell damage is serviceable. Keep 10% movement boots until better pair. PoB exports 70.1 DPS and zero DoT, not a reliable ED DPS estimate."
+        }
+      ],
+      "nextActions": [
+        "Replace normal Iron Rings with resistance rings, and equip an amulet with useful life/resistance/ES.",
+        "Next points: ES #48030 → ES #62436 → Melding #3215, then Attribute #47177 → three Chaos Damage and Duration nodes → Lingering Horror.",
+        "Upgrade Essence Drain first with next eligible uncut gem; then Contagion. First Lesser Jeweller's Orb to ED.",
+        "Check actual Spirit reservations and available skills; first trial Soulless Form once gear and recovery are comfortable."
+      ]
+    },
+    "progress": {
+      "allocatedNodeIds": [
+        11672,
+        2254,
+        53975,
+        54447,
+        33254,
+        51184,
+        41965,
+        55104,
+        36302,
+        18845,
+        4739,
+        60685,
+        47307,
+        57710,
+        1755,
+        1826,
+        19125,
+        39037,
+        29502
+      ],
+      "allocatedPassivePoints": 18,
+      "completedTaskIds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "nextRoute": [
+        48030,
+        62436,
+        3215,
+        47177,
+        39987,
+        18913,
+        12419,
+        56063
+      ]
+    },
+    "plan": {
+      "totalPoints": 75,
+      "stages": [
+        {
+          "label": "Act 1 · actual checkpoint",
+          "plannedNodes": [
+            {
+              "number": 1,
+              "id": 4739,
+              "name": "Spell and Minion Damage",
+              "variantId": 17306,
+              "stats": [
+                "10% increased Spell Damage",
+                "Minions deal 10% increased Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 2,
+              "id": 18845,
+              "name": "Spell and Minion Damage",
+              "variantId": 27384,
+              "stats": [
+                "10% increased Spell Damage",
+                "Minions deal 10% increased Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 3,
+              "id": 1755,
+              "name": "Spell and Minion Damage",
+              "variantId": 31707,
+              "stats": [
+                "8% increased Spell Damage",
+                "Minions deal 8% increased Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 4,
+              "id": 41965,
+              "name": "Spell and Minion Damage",
+              "variantId": 37463,
+              "stats": [
+                "8% increased Spell Damage",
+                "Minions deal 8% increased Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 5,
+              "id": 51184,
+              "name": "Raw Destruction",
+              "variantId": 5788,
+              "stats": [
+                "16% increased Spell Damage",
+                "Minions deal 16% increased Damage",
+                "+10 to Intelligence"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 6,
+              "id": 29502,
+              "name": "Cast Speed",
+              "variantId": 29502,
+              "stats": [
+                "3% increased Cast Speed"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 7,
+              "id": 36302,
+              "name": "Practiced Signs",
+              "variantId": 36302,
+              "stats": [
+                "6% increased Cast Speed"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 8,
+              "id": 47307,
+              "name": "Cast Speed",
+              "variantId": 47307,
+              "stats": [
+                "3% increased Cast Speed"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 9,
+              "id": 2254,
+              "name": "Pure Energy",
+              "variantId": 2254,
+              "stats": [
+                "30% increased maximum Energy Shield",
+                "+10 to Intelligence"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 10,
+              "id": 60685,
+              "name": "Attribute",
+              "variantId": 60685,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 11,
+              "id": 1826,
+              "name": "Attribute",
+              "variantId": 1826,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 12,
+              "id": 39037,
+              "name": "Attribute",
+              "variantId": 39037,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 13,
+              "id": 57710,
+              "name": "Attribute",
+              "variantId": 57710,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 14,
+              "id": 53975,
+              "name": "Spell Damage",
+              "variantId": 53975,
+              "stats": [
+                "10% increased Spell Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 15,
+              "id": 33254,
+              "name": "Spell Damage",
+              "variantId": 33254,
+              "stats": [
+                "10% increased Spell Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 16,
+              "id": 55104,
+              "name": "Spell Damage",
+              "variantId": 55104,
+              "stats": [
+                "10% increased Spell Damage"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 17,
+              "id": 19125,
+              "name": "Potent Incantation",
+              "variantId": 19125,
+              "stats": [
+                "30% increased Spell Damage",
+                "5% reduced Cast Speed"
+              ],
+              "allocated": true
+            },
+            {
+              "number": 18,
+              "id": 11672,
+              "name": "Attribute",
+              "variantId": 11672,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": true
+            }
+          ]
+        },
+        {
+          "label": "Act 2",
+          "plannedNodes": [
+            {
+              "number": 19,
+              "id": 48030,
+              "name": "Energy Shield",
+              "variantId": 48030,
+              "stats": [
+                "15% increased maximum Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 20,
+              "id": 62436,
+              "name": "Energy Shield",
+              "variantId": 62436,
+              "stats": [
+                "15% increased maximum Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 21,
+              "id": 3215,
+              "name": "Melding",
+              "variantId": 3215,
+              "stats": [
+                "40% increased maximum Energy Shield",
+                "10% reduced maximum Mana"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 22,
+              "id": 47177,
+              "name": "Attribute",
+              "variantId": 47177,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 23,
+              "id": 39987,
+              "name": "Chaos Damage and Duration",
+              "variantId": 39987,
+              "stats": [
+                "5% increased Chaos Damage",
+                "5% increased Skill Effect Duration"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 24,
+              "id": 18913,
+              "name": "Chaos Damage and Duration",
+              "variantId": 18913,
+              "stats": [
+                "5% increased Chaos Damage",
+                "5% increased Skill Effect Duration"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 25,
+              "id": 12419,
+              "name": "Chaos Damage and Duration",
+              "variantId": 12419,
+              "stats": [
+                "5% increased Chaos Damage",
+                "5% increased Skill Effect Duration"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 26,
+              "id": 56063,
+              "name": "Lingering Horror",
+              "variantId": 56063,
+              "stats": [
+                "23% increased Chaos Damage",
+                "15% increased Skill Effect Duration"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 27,
+              "id": 8616,
+              "name": "Attribute",
+              "variantId": 8616,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 28,
+              "id": 46819,
+              "name": "Attribute",
+              "variantId": 46819,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 29,
+              "id": 61419,
+              "name": "Jewel Socket",
+              "variantId": 61419,
+              "stats": [],
+              "allocated": false
+            },
+            {
+              "number": 30,
+              "id": 49512,
+              "name": "Attribute",
+              "variantId": 49512,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 31,
+              "id": 15885,
+              "name": "Attribute",
+              "variantId": 15885,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 32,
+              "id": 12367,
+              "name": "Chaos Damage",
+              "variantId": 12367,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 33,
+              "id": 36358,
+              "name": "Chaos Damage",
+              "variantId": 36358,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 34,
+              "id": 19112,
+              "name": "Chaos Damage",
+              "variantId": 19112,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 35,
+              "id": 3492,
+              "name": "Void",
+              "variantId": 3492,
+              "stats": [
+                "29% increased Chaos Damage",
+                "Enemies you Curse have -3% to Chaos Resistance"
+              ],
+              "allocated": false
+            }
+          ]
+        },
+        {
+          "label": "Act 3",
+          "plannedNodes": [
+            {
+              "number": 36,
+              "id": 5314,
+              "name": "Attribute",
+              "variantId": 5314,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 37,
+              "id": 29009,
+              "name": "Attribute",
+              "variantId": 29009,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 38,
+              "id": 59362,
+              "name": "Attribute",
+              "variantId": 59362,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 39,
+              "id": 62677,
+              "name": "Attribute",
+              "variantId": 62677,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 40,
+              "id": 46554,
+              "name": "Attribute",
+              "variantId": 46554,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 41,
+              "id": 42999,
+              "name": "Chaos Damage",
+              "variantId": 42999,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 42,
+              "id": 4925,
+              "name": "Chaos Damage",
+              "variantId": 4925,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 43,
+              "id": 19779,
+              "name": "Chaos Damage",
+              "variantId": 19779,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 44,
+              "id": 63891,
+              "name": "Chaos Damage",
+              "variantId": 63891,
+              "stats": [
+                "7% increased Chaos Damage"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 45,
+              "id": 63074,
+              "name": "Dark Entries",
+              "variantId": 63074,
+              "stats": [
+                "+1 to Level of all Chaos Skills"
+              ],
+              "allocated": false
+            }
+          ]
+        },
+        {
+          "label": "Act 4 / interludes",
+          "plannedNodes": [
+            {
+              "number": 46,
+              "id": 11679,
+              "name": "Attribute",
+              "variantId": 11679,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 47,
+              "id": 7424,
+              "name": "Energy Shield",
+              "variantId": 7424,
+              "stats": [
+                "15% increased maximum Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 48,
+              "id": 36994,
+              "name": "Energy Shield",
+              "variantId": 36994,
+              "stats": [
+                "15% increased maximum Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 49,
+              "id": 27491,
+              "name": "Heavy Buffer",
+              "variantId": 27491,
+              "stats": [
+                "40% increased maximum Energy Shield",
+                "5% of Damage taken bypasses Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 50,
+              "id": 29148,
+              "name": "Attribute",
+              "variantId": 29148,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 51,
+              "id": 34840,
+              "name": "Attribute",
+              "variantId": 34840,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 52,
+              "id": 27674,
+              "name": "Energy Shield Delay",
+              "variantId": 27674,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 53,
+              "id": 44082,
+              "name": "Energy Shield Delay",
+              "variantId": 44082,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 54,
+              "id": 4931,
+              "name": "Dependable Ward",
+              "variantId": 4931,
+              "stats": [
+                "+8% to Chaos Resistance",
+                "12% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 55,
+              "id": 36746,
+              "name": "Energy Shield Delay",
+              "variantId": 36746,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 56,
+              "id": 40691,
+              "name": "Energy Shield Delay",
+              "variantId": 40691,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 57,
+              "id": 25893,
+              "name": "Energy Shield Delay",
+              "variantId": 25893,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 58,
+              "id": 51169,
+              "name": "Soul Bloom",
+              "variantId": 51169,
+              "stats": [
+                "15% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 59,
+              "id": 4456,
+              "name": "Attribute",
+              "variantId": 4456,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 60,
+              "id": 34058,
+              "name": "Attribute",
+              "variantId": 34058,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 61,
+              "id": 31644,
+              "name": "Energy Shield Delay",
+              "variantId": 31644,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 62,
+              "id": 14739,
+              "name": "Energy Shield Delay",
+              "variantId": 14739,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 63,
+              "id": 49235,
+              "name": "Energy Shield Delay",
+              "variantId": 49235,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 64,
+              "id": 42077,
+              "name": "Essence Infusion",
+              "variantId": 42077,
+              "stats": [
+                "12% faster start of Energy Shield Recharge",
+                "+12 to Intelligence"
+              ],
+              "allocated": false
+            }
+          ]
+        },
+        {
+          "label": "Early maps",
+          "plannedNodes": [
+            {
+              "number": 65,
+              "id": 8569,
+              "name": "Attribute",
+              "variantId": 8569,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 66,
+              "id": 31950,
+              "name": "Attribute",
+              "variantId": 31950,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 67,
+              "id": 58329,
+              "name": "Attribute",
+              "variantId": 58329,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 68,
+              "id": 61196,
+              "name": "Attribute",
+              "variantId": 61196,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 69,
+              "id": 56045,
+              "name": "Attribute",
+              "variantId": 56045,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 70,
+              "id": 24647,
+              "name": "Attribute",
+              "variantId": 24647,
+              "stats": [
+                "+5 to any Attribute"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 71,
+              "id": 30634,
+              "name": "Energy Shield Delay",
+              "variantId": 30634,
+              "stats": [
+                "6% faster start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 72,
+              "id": 63064,
+              "name": "Mystic Stance",
+              "variantId": 63064,
+              "stats": [
+                "12% faster start of Energy Shield Recharge",
+                "30% increased Stun Threshold while on Full Life"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 73,
+              "id": 50816,
+              "name": "Intelligence",
+              "variantId": 50816,
+              "stats": [
+                "+8 to Intelligence"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 74,
+              "id": 37974,
+              "name": "Energy Shield",
+              "variantId": 37974,
+              "stats": [
+                "15% increased maximum Energy Shield"
+              ],
+              "allocated": false
+            },
+            {
+              "number": 75,
+              "id": 62230,
+              "name": "Patient Barrier",
+              "variantId": 62230,
+              "stats": [
+                "50% increased maximum Energy Shield",
+                "20% slower start of Energy Shield Recharge"
+              ],
+              "allocated": false
+            }
+          ]
+        }
+      ]
+    }
   }
 }
