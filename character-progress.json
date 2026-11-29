@@ -19924,7 +19924,7 @@
     },
     "source": {
       "treeVersion": "0_5",
-      "routeValidation": "99 unique regular nodes; all names and incoming edges verified against GGG and PoB exports. No mastery markers, keystones, ascendancies, jewel sockets or Monk override nodes.",
+      "routeValidation": "102 unique regular planned nodes; all incoming edges checked against GGG 0_5 export. Elemental Force insertion verified on both GGG and PoB exports: 51184 → 22314 → 22821 → 3823. No mastery markers, keystones, ascendancies, jewel sockets or Monk override nodes counted.",
       "references": [
         "https://poe2db.tw/us/Arc",
         "https://poe2db.tw/us/Orb_of_Storms",
@@ -20000,7 +20000,7 @@
         ],
         [
           "Act 2",
-          "Level 15 damage checkpoint: Arc + Controlled Destruction + Unleash initially. Next T5 skill gem: Thunderstorm (17 Str/Int) + Magnified Area I + Prolonged Duration I as available. Use alongside Frost Bomb and Orb of Storms. First T2 Lightning Penetration on Arc (swap Unleash for bossing if no third socket); next Potent Exposure on Frost Bomb. Level 18 upgrade Arc to 6. At T7 level 22 add manual Elemental Weakness if mana allows. Finish Raw Power then Echoing Thunder route; prioritize mana/defense sooner if needed. Seek +1 lightning/spell wand, upgraded body and mana flask. First trial only once defenses and damage comfortable; confirm in-game relevant resistance and target 60–75%."
+          "Level 15 damage checkpoint: Arc + Controlled Destruction + Unleash initially. Next T5 skill gem: Thunderstorm (17 Str/Int) + Magnified Area I + Prolonged Duration I as available. Use alongside Frost Bomb and Orb of Storms. First T2 Lightning Penetration on Arc (swap Unleash for bossing if no third socket); next Potent Exposure on Frost Bomb. Level 18 upgrade Arc to 6. At T7 level 22 add manual Elemental Weakness if mana allows. Finish Raw Power, then Elemental Force, then Echoing Thunder; prioritize mana/defense sooner if needed. Seek +1 lightning/spell wand, upgraded body and mana flask. First trial only once defenses and damage comfortable; confirm in-game relevant resistance and target 60–75%."
         ],
         [
           "Act 3",
@@ -20029,27 +20029,31 @@
           "Finish Raw Power via Open Mind; already at point 17."
         ],
         [
-          "21–30",
+          "21–23",
+          "Three points immediately after Raw Power: 38% unconditional increased elemental damage and +3% to all elemental resistances."
+        ],
+        [
+          "24–33",
           "Travel directly to Echoing Thunder; 40% elemental damage from small nodes and 30% conditional notable."
         ],
         [
-          "31–41",
+          "34–44",
           "Return to Conservative Casting, Dampening Shield and Alternating Current. If mana or survival becomes urgent, bring the relevant connected branch forward."
         ],
         [
-          "42–59",
+          "45–62",
           "Safer infusion pickup, ES, life recoup and recharge."
         ],
         [
-          "60–76",
+          "63–79",
           "Curse protection, mana efficiency and remnant recovery."
         ],
         [
-          "77–88",
+          "80–91",
           "Remove Controlled Destruction before investing in crit; test actual boss damage."
         ],
         [
-          "89–99",
+          "92–102",
           "Shock scaling after reliable critical hits and shock on rares and bosses."
         ]
       ],
@@ -20291,13 +20295,54 @@
           ]
         },
         {
-          "stage": "Act 2 damage push",
-          "summary": "Travel directly to Echoing Thunder; 40% elemental damage from small nodes and 30% conditional notable.",
+          "stage": "Act 2 · Elemental Force",
+          "summary": "Three points immediately after Raw Power: 38% unconditional increased elemental damage and +3% to all elemental resistances.",
           "firstPoint": 21,
-          "lastPoint": 30,
+          "lastPoint": 23,
           "plannedNodes": [
             {
               "point": 21,
+              "id": "22314",
+              "name": "Elemental Damage",
+              "effect": "8% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "51184",
+              "connectedFromName": "Raw Power",
+              "notable": false
+            },
+            {
+              "point": 22,
+              "id": "22821",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "22314",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 23,
+              "id": "3823",
+              "name": "Elemental Force",
+              "effect": "+3% to all Elemental Resistances; 20% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "22821",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 2 damage push",
+          "summary": "Travel directly to Echoing Thunder; 40% elemental damage from small nodes and 30% conditional notable.",
+          "firstPoint": 24,
+          "lastPoint": 33,
+          "plannedNodes": [
+            {
+              "point": 24,
               "id": "8975",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20308,7 +20353,7 @@
               "notable": false
             },
             {
-              "point": 22,
+              "point": 25,
               "id": "61196",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20319,7 +20364,7 @@
               "notable": false
             },
             {
-              "point": 23,
+              "point": 26,
               "id": "58329",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20330,7 +20375,7 @@
               "notable": false
             },
             {
-              "point": 24,
+              "point": 27,
               "id": "31950",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20341,7 +20386,7 @@
               "notable": false
             },
             {
-              "point": 25,
+              "point": 28,
               "id": "8569",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20352,7 +20397,7 @@
               "notable": false
             },
             {
-              "point": 26,
+              "point": 29,
               "id": "55507",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20363,7 +20408,7 @@
               "notable": false
             },
             {
-              "point": 27,
+              "point": 30,
               "id": "22359",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20374,7 +20419,7 @@
               "notable": false
             },
             {
-              "point": 28,
+              "point": 31,
               "id": "35760",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20385,7 +20430,7 @@
               "notable": false
             },
             {
-              "point": 29,
+              "point": 32,
               "id": "9141",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20396,7 +20441,7 @@
               "notable": false
             },
             {
-              "point": 30,
+              "point": 33,
               "id": "5703",
               "name": "Echoing Thunder",
               "effect": "30% increased Elemental Damage if you've Shocked an Enemy Recently",
@@ -20411,11 +20456,11 @@
         {
           "stage": "Act 2–3",
           "summary": "Return to Conservative Casting, Dampening Shield and Alternating Current. If mana or survival becomes urgent, bring the relevant connected branch forward.",
-          "firstPoint": 31,
-          "lastPoint": 41,
+          "firstPoint": 34,
+          "lastPoint": 44,
           "plannedNodes": [
             {
-              "point": 31,
+              "point": 34,
               "id": "56045",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20426,7 +20471,7 @@
               "notable": false
             },
             {
-              "point": 32,
+              "point": 35,
               "id": "11604",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20437,7 +20482,7 @@
               "notable": false
             },
             {
-              "point": 33,
+              "point": 36,
               "id": "29408",
               "name": "Mana Cost Efficiency",
               "effect": "8% increased Mana Cost Efficiency",
@@ -20448,7 +20493,7 @@
               "notable": false
             },
             {
-              "point": 34,
+              "point": 37,
               "id": "31888",
               "name": "Mana Cost Efficiency",
               "effect": "8% increased Mana Cost Efficiency",
@@ -20459,7 +20504,7 @@
               "notable": false
             },
             {
-              "point": 35,
+              "point": 38,
               "id": "34300",
               "name": "Conservative Casting",
               "effect": "20% increased Mana Regeneration Rate; 15% increased Mana Cost Efficiency",
@@ -20470,7 +20515,7 @@
               "notable": true
             },
             {
-              "point": 36,
+              "point": 39,
               "id": "14666",
               "name": "Stun and Ailment Threshold from Energy Shield",
               "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
@@ -20481,7 +20526,7 @@
               "notable": false
             },
             {
-              "point": 37,
+              "point": 40,
               "id": "9642",
               "name": "Dampening Shield",
               "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
@@ -20492,7 +20537,7 @@
               "notable": true
             },
             {
-              "point": 38,
+              "point": 41,
               "id": "7405",
               "name": "Shock Effect and Mana Regeneration",
               "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
@@ -20503,7 +20548,7 @@
               "notable": false
             },
             {
-              "point": 39,
+              "point": 42,
               "id": "4850",
               "name": "Shock Effect and Mana Regeneration",
               "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
@@ -20514,7 +20559,7 @@
               "notable": false
             },
             {
-              "point": 40,
+              "point": 43,
               "id": "35503",
               "name": "Shock Effect and Mana Regeneration",
               "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
@@ -20525,7 +20570,7 @@
               "notable": false
             },
             {
-              "point": 41,
+              "point": 44,
               "id": "23764",
               "name": "Alternating Current",
               "effect": "25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently; 20% increased Magnitude of Shock you inflict",
@@ -20540,11 +20585,11 @@
         {
           "stage": "Act 3–4",
           "summary": "Safer infusion pickup, ES, life recoup and recharge.",
-          "firstPoint": 42,
-          "lastPoint": 59,
+          "firstPoint": 45,
+          "lastPoint": 62,
           "plannedNodes": [
             {
-              "point": 42,
+              "point": 45,
               "id": "46034",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20555,7 +20600,7 @@
               "notable": false
             },
             {
-              "point": 43,
+              "point": 46,
               "id": "41029",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20566,7 +20611,7 @@
               "notable": false
             },
             {
-              "point": 44,
+              "point": 47,
               "id": "25557",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20577,7 +20622,7 @@
               "notable": false
             },
             {
-              "point": 45,
+              "point": 48,
               "id": "4059",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20588,7 +20633,7 @@
               "notable": false
             },
             {
-              "point": 46,
+              "point": 49,
               "id": "18744",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20599,7 +20644,7 @@
               "notable": false
             },
             {
-              "point": 47,
+              "point": 50,
               "id": "60324",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20610,7 +20655,7 @@
               "notable": false
             },
             {
-              "point": 48,
+              "point": 51,
               "id": "1506",
               "name": "Remnant Attraction",
               "effect": "10% chance to create an additional Remnant; Remnants can be collected from 50% further away",
@@ -20621,7 +20666,7 @@
               "notable": true
             },
             {
-              "point": 49,
+              "point": 52,
               "id": "47177",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20632,7 +20677,7 @@
               "notable": false
             },
             {
-              "point": 50,
+              "point": 53,
               "id": "11672",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20643,7 +20688,7 @@
               "notable": false
             },
             {
-              "point": 51,
+              "point": 54,
               "id": "48030",
               "name": "Energy Shield",
               "effect": "15% increased maximum Energy Shield",
@@ -20654,7 +20699,7 @@
               "notable": false
             },
             {
-              "point": 52,
+              "point": 55,
               "id": "41372",
               "name": "Energy Shield and Mana Regeneration",
               "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
@@ -20665,7 +20710,7 @@
               "notable": false
             },
             {
-              "point": 53,
+              "point": 56,
               "id": "6715",
               "name": "Energy Shield and Mana Regeneration",
               "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
@@ -20676,7 +20721,7 @@
               "notable": false
             },
             {
-              "point": 54,
+              "point": 57,
               "id": "116",
               "name": "Insightfulness",
               "effect": "18% increased maximum Energy Shield; 12% increased Mana Regeneration Rate; 6% increased Intelligence",
@@ -20687,7 +20732,7 @@
               "notable": true
             },
             {
-              "point": 55,
+              "point": 58,
               "id": "59603",
               "name": "Life Recoup",
               "effect": "3% of Damage taken Recouped as Life",
@@ -20698,7 +20743,7 @@
               "notable": false
             },
             {
-              "point": 56,
+              "point": 59,
               "id": "62159",
               "name": "Life Recoup",
               "effect": "3% of Damage taken Recouped as Life",
@@ -20709,7 +20754,7 @@
               "notable": false
             },
             {
-              "point": 57,
+              "point": 60,
               "id": "57110",
               "name": "Infused Flesh",
               "effect": "+20 to maximum Life; 8% of Damage taken Recouped as Life",
@@ -20720,7 +20765,7 @@
               "notable": true
             },
             {
-              "point": 58,
+              "point": 61,
               "id": "4748",
               "name": "Energy Shield Delay",
               "effect": "6% faster start of Energy Shield Recharge",
@@ -20731,7 +20776,7 @@
               "notable": false
             },
             {
-              "point": 59,
+              "point": 62,
               "id": "17973",
               "name": "Rapid Recharge",
               "effect": "12% increased Energy Shield Recharge Rate; 12% faster start of Energy Shield Recharge",
@@ -20746,11 +20791,11 @@
         {
           "stage": "End of campaign",
           "summary": "Curse protection, mana efficiency and remnant recovery.",
-          "firstPoint": 60,
-          "lastPoint": 76,
+          "firstPoint": 63,
+          "lastPoint": 79,
           "plannedNodes": [
             {
-              "point": 60,
+              "point": 63,
               "id": "24165",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20761,7 +20806,7 @@
               "notable": false
             },
             {
-              "point": 61,
+              "point": 64,
               "id": "8908",
               "name": "Evasion and Energy Shield",
               "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
@@ -20772,7 +20817,7 @@
               "notable": false
             },
             {
-              "point": 62,
+              "point": 65,
               "id": "13711",
               "name": "Evasion and Energy Shield",
               "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
@@ -20783,7 +20828,7 @@
               "notable": false
             },
             {
-              "point": 63,
+              "point": 66,
               "id": "30562",
               "name": "Inner Faith",
               "effect": "20% increased Evasion Rating; 20% increased maximum Energy Shield; 25% reduced effect of Curses on you",
@@ -20794,7 +20839,7 @@
               "notable": true
             },
             {
-              "point": 64,
+              "point": 67,
               "id": "65393",
               "name": "Mana Cost Efficiency",
               "effect": "8% increased Mana Cost Efficiency",
@@ -20805,7 +20850,7 @@
               "notable": false
             },
             {
-              "point": 65,
+              "point": 68,
               "id": "2732",
               "name": "Mana Cost Efficiency",
               "effect": "8% increased Mana Cost Efficiency",
@@ -20816,7 +20861,7 @@
               "notable": false
             },
             {
-              "point": 66,
+              "point": 69,
               "id": "16790",
               "name": "Efficient Casting",
               "effect": "15% increased Mana Regeneration Rate; 20% increased Mana Cost Efficiency",
@@ -20827,7 +20872,7 @@
               "notable": true
             },
             {
-              "point": 67,
+              "point": 70,
               "id": "40783",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20838,7 +20883,7 @@
               "notable": false
             },
             {
-              "point": 68,
+              "point": 71,
               "id": "63009",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20849,7 +20894,7 @@
               "notable": false
             },
             {
-              "point": 69,
+              "point": 72,
               "id": "37593",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20860,7 +20905,7 @@
               "notable": false
             },
             {
-              "point": 70,
+              "point": 73,
               "id": "46124",
               "name": "Arcane Remnants",
               "effect": "Recover 3% of Maximum Mana when you collect a Remnant",
@@ -20871,7 +20916,7 @@
               "notable": true
             },
             {
-              "point": 71,
+              "point": 74,
               "id": "57710",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20882,7 +20927,7 @@
               "notable": false
             },
             {
-              "point": 72,
+              "point": 75,
               "id": "8616",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20893,7 +20938,7 @@
               "notable": false
             },
             {
-              "point": 73,
+              "point": 76,
               "id": "46819",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20904,7 +20949,7 @@
               "notable": false
             },
             {
-              "point": 74,
+              "point": 77,
               "id": "13909",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20915,7 +20960,7 @@
               "notable": false
             },
             {
-              "point": 75,
+              "point": 78,
               "id": "62679",
               "name": "Remnant Pickup Range",
               "effect": "Remnants can be collected from 20% further away",
@@ -20926,7 +20971,7 @@
               "notable": false
             },
             {
-              "point": 76,
+              "point": 79,
               "id": "40985",
               "name": "Empowering Remnants",
               "effect": "15% chance for Remnants you create to grant their effects twice",
@@ -20941,11 +20986,11 @@
         {
           "stage": "Conditional crit transition",
           "summary": "Remove Controlled Destruction before investing in crit; test actual boss damage.",
-          "firstPoint": 77,
-          "lastPoint": 88,
+          "firstPoint": 80,
+          "lastPoint": 91,
           "plannedNodes": [
             {
-              "point": 77,
+              "point": 80,
               "id": "15618",
               "name": "Spell Critical Damage",
               "effect": "15% increased Critical Spell Damage Bonus",
@@ -20956,7 +21001,7 @@
               "notable": false
             },
             {
-              "point": 78,
+              "point": 81,
               "id": "32404",
               "name": "Spell Critical Chance",
               "effect": "10% increased Critical Hit Chance for Spells",
@@ -20967,7 +21012,7 @@
               "notable": false
             },
             {
-              "point": 79,
+              "point": 82,
               "id": "5501",
               "name": "Critical Overload",
               "effect": "15% increased Critical Hit Chance for Spells; 15% increased Critical Spell Damage Bonus",
@@ -20978,7 +21023,7 @@
               "notable": true
             },
             {
-              "point": 80,
+              "point": 83,
               "id": "3472",
               "name": "Spell Critical Chance",
               "effect": "10% increased Critical Hit Chance for Spells",
@@ -20989,7 +21034,7 @@
               "notable": false
             },
             {
-              "point": 81,
+              "point": 84,
               "id": "56640",
               "name": "Spell Critical Damage",
               "effect": "15% increased Critical Spell Damage Bonus",
@@ -21000,7 +21045,7 @@
               "notable": false
             },
             {
-              "point": 82,
+              "point": 85,
               "id": "10398",
               "name": "Sudden Escalation",
               "effect": "16% increased Critical Hit Chance for Spells; 8% increased Cast Speed if you've dealt a Critical Hit Recently",
@@ -21011,7 +21056,7 @@
               "notable": true
             },
             {
-              "point": 83,
+              "point": 86,
               "id": "40760",
               "name": "Critical Chance",
               "effect": "10% increased Critical Hit Chance",
@@ -21022,7 +21067,7 @@
               "notable": false
             },
             {
-              "point": 84,
+              "point": 87,
               "id": "21779",
               "name": "Critical Damage",
               "effect": "15% increased Critical Damage Bonus",
@@ -21033,7 +21078,7 @@
               "notable": false
             },
             {
-              "point": 85,
+              "point": 88,
               "id": "57204",
               "name": "Critical Exploit",
               "effect": "25% increased Critical Hit Chance",
@@ -21044,7 +21089,7 @@
               "notable": true
             },
             {
-              "point": 86,
+              "point": 89,
               "id": "13419",
               "name": "Critical Damage",
               "effect": "15% increased Critical Damage Bonus",
@@ -21055,7 +21100,7 @@
               "notable": false
             },
             {
-              "point": 87,
+              "point": 90,
               "id": "630",
               "name": "Critical Damage",
               "effect": "15% increased Critical Damage Bonus",
@@ -21066,7 +21111,7 @@
               "notable": false
             },
             {
-              "point": 88,
+              "point": 91,
               "id": "17548",
               "name": "Moment of Truth",
               "effect": "25% increased Critical Damage Bonus if you've dealt a Non-Critical Hit Recently; 15% increased Critical Hit Chance",
@@ -21081,11 +21126,11 @@
         {
           "stage": "Early maps extension",
           "summary": "Shock scaling after reliable critical hits and shock on rares and bosses.",
-          "firstPoint": 89,
-          "lastPoint": 99,
+          "firstPoint": 92,
+          "lastPoint": 102,
           "plannedNodes": [
             {
-              "point": 89,
+              "point": 92,
               "id": "24647",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -21096,7 +21141,7 @@
               "notable": false
             },
             {
-              "point": 90,
+              "point": 93,
               "id": "43691",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -21107,7 +21152,7 @@
               "notable": false
             },
             {
-              "point": 91,
+              "point": 94,
               "id": "21746",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -21118,7 +21163,7 @@
               "notable": false
             },
             {
-              "point": 92,
+              "point": 95,
               "id": "32701",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -21129,7 +21174,7 @@
               "notable": false
             },
             {
-              "point": 93,
+              "point": 96,
               "id": "26598",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -21140,7 +21185,7 @@
               "notable": false
             },
             {
-              "point": 94,
+              "point": 97,
               "id": "54176",
               "name": "Shock Chance",
               "effect": "15% increased chance to Shock",
@@ -21151,7 +21196,7 @@
               "notable": false
             },
             {
-              "point": 95,
+              "point": 98,
               "id": "55463",
               "name": "Shock Chance",
               "effect": "15% increased chance to Shock",
@@ -21162,7 +21207,7 @@
               "notable": false
             },
             {
-              "point": 96,
+              "point": 99,
               "id": "27875",
               "name": "General Electric",
               "effect": "40% increased chance to Shock; 5% increased Attack and Cast Speed with Lightning Skills",
@@ -21173,7 +21218,7 @@
               "notable": true
             },
             {
-              "point": 97,
+              "point": 100,
               "id": "23905",
               "name": "Shock Effect",
               "effect": "15% increased Magnitude of Shock you inflict",
@@ -21184,7 +21229,7 @@
               "notable": false
             },
             {
-              "point": 98,
+              "point": 101,
               "id": "1953",
               "name": "Shock Effect",
               "effect": "15% increased Magnitude of Shock you inflict",
@@ -21195,7 +21240,7 @@
               "notable": false
             },
             {
-              "point": 99,
+              "point": 102,
               "id": "40480",
               "name": "Harmonic Generator",
               "effect": "15% increased Critical Hit Chance against Shocked Enemies; 40% increased Magnitude of Shock you inflict with Critical Hits",
@@ -21337,14 +21382,14 @@
       "rotation": "Frost Bomb → Orb of Storms → Thunderstorm (once cut) → Elemental Weakness (once unlocked) → Arc within orb radius; let orbs expire or exhaust bolts, then safely collect Lightning Infusion and cast infused Arc (200% more damage). Refresh exposure, storm and curse as needed. Before Arc use Frost Bomb → Spark; retire Flame Wall after Arc.",
       "mana": "Current PoB: 21.4 mana/s Arc vs 14.3 regen (7.1/s deficit before utility). Finish Open Mind and use upgraded mana flask. If sustained mana is poor, swap Unleash for Efficiency I; advance Conservative Casting sooner. Do not add cast speed or costly curses if unsustainable.",
       "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found.",
-      "campaignPoints": 76,
-      "totalPoints": 99,
-      "critTransitionPoint": 77,
+      "campaignPoints": 79,
+      "totalPoints": 102,
+      "critTransitionPoint": 80,
       "passiveNotes": [
         "Act labels approximate; spend points as earned.",
         "Default Intelligence; adjust for actual requirements.",
         "Crit conditional; weapon-set and ascendancy points separate. No CI or accuracy investment. Jewel sockets conditional.",
-        "Act 2 damage adjustment: points 18–20 finish Raw Power; 21–30 rush Echoing Thunder on verified incoming edges. Mana/defense branches remain in points 31–41 and can be advanced conditionally."
+        "Act 2 damage adjustment: points 18–20 finish Raw Power; 21–23 Elemental Force; 24–33 Echoing Thunder. Mana/defense branches remain in points 34–44 and can be advanced conditionally."
       ],
       "gemCards": [
         {
@@ -21987,7 +22032,7 @@
     ],
     "nextActions": [
       "Next available T5 skill gem: Thunderstorm; allocate +5 Strength from a travel node or gear (17 Str/Int needed; check supports separately).",
-      "Complete Open Mind → Mana Regeneration → Raw Power (points 18–20). Then directly advance to Echoing Thunder before optional extra mana/defense branches.",
+      "Complete Open Mind → Mana Regeneration → Raw Power (points 18–20). Then take Elemental Damage (8%), Elemental Damage (10%), Elemental Force (20% damage and +3% all elemental resists) at points 21–23; Echoing Thunder at 33. Advance optional mana/defense branches if needed.",
       "First T2 support: Lightning Penetration for Arc; swap Unleash for bossing before jeweller if necessary. Next T2 Potent Exposure for Frost Bomb.",
       "At level 18 upgrade Arc to level 6 (+24% base average damage); keep Frost Bomb current for enemy-level limit.",
       "Check vendors on level-up for +1 lightning or all spell levels and life/resistance upgrades. Confirm actual in-game resists; aim 60–75% relevant resist before first trial.",
