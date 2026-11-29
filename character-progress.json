@@ -17659,46 +17659,46 @@
       "class": "Witch",
       "ascendancy": "Lich",
       "plannedAscendancy": "Lich",
-      "level": 28,
-      "actCompleted": 1,
-      "stage": "Act 2 — pre-Jamanra",
+      "level": 31,
+      "actCompleted": 2,
+      "stage": "Entering Act 3",
       "status": "alive",
       "league": "HCSSF Forbidden Rites"
     },
     "snapshot": {
       "reviewedAt": "2026-11-28",
-      "source": "OssuaryLichHCSSF(1).xml",
+      "source": "OssuaryLichHCSSF(2).xml",
       "treeVersion": "0_5",
       "resistancePenalty": {
         "inferredPoB": -60,
-        "act2": -10,
+        "act3": -20,
         "estimated": {
-          "fire": 31,
-          "cold": 44,
-          "lightning": 22,
-          "chaos": 8
+          "fire": 6,
+          "cold": 53,
+          "lightning": 58,
+          "chaos": 0
         }
       },
       "stats": {
-        "AverageHit": 187.5175,
-        "AverageBurstDamage": 187.5175,
+        "AverageHit": 220.1525,
+        "AverageBurstDamage": 220.1525,
         "Speed": 1.3375,
         "PreEffectiveCritChance": 7,
         "CritChance": 7,
         "CritMultiplier": 2,
         "HitChance": 100,
-        "TotalDPS": 250.80465625,
+        "TotalDPS": 294.45396875,
         "TotalDot": 0,
-        "WithBleedDPS": 250.80465625,
-        "WithIgniteDPS": 250.80465625,
-        "WithPoisonDPS": 250.80465625,
+        "WithBleedDPS": 294.45396875,
+        "WithIgniteDPS": 294.45396875,
+        "WithPoisonDPS": 294.45396875,
         "TotalDotDPS": 0,
         "CullingDPS": 0,
         "ReservationDPS": 0,
-        "CombinedDPS": 250.80465625,
-        "ManaCost": 27,
+        "CombinedDPS": 294.45396875,
+        "ManaCost": 31,
         "ManaPercentCost": 0,
-        "ManaPerSecondCost": 36.1125,
+        "ManaPerSecondCost": 41.4625,
         "ManaPercentPerSecondCost": 0,
         "LifeCost": 0,
         "LifePercentCost": 0,
@@ -17709,68 +17709,68 @@
         "ESPercentPerSecondCost": 0,
         "RageCost": 0,
         "SoulCost": 0,
-        "Str": 27,
-        "ReqStr": 13,
-        "Dex": 10,
+        "Str": 35,
+        "ReqStr": 5,
+        "Dex": 18,
         "ReqDex": 10,
-        "Int": 103,
-        "ReqInt": 41,
+        "Int": 125,
+        "ReqInt": 48,
         "Devotion": 0,
         "Tribute": 0,
-        "TotalEHP": 566.70402231664,
-        "PhysicalMaximumHitTaken": 793,
-        "LightningMaximumHitTaken": 615,
-        "FireMaximumHitTaken": 661,
-        "ColdMaximumHitTaken": 742,
-        "ChaosMaximumHitTaken": 695,
+        "TotalEHP": 777.85738014196,
+        "PhysicalMaximumHitTaken": 1080,
+        "LightningMaximumHitTaken": 1267,
+        "FireMaximumHitTaken": 804,
+        "ColdMaximumHitTaken": 1197,
+        "ChaosMaximumHitTaken": 798,
         "Darkness": 0,
         "ReservedDarkness": 0,
-        "Life": 491,
+        "Life": 518,
         "Spec:LifeInc": 3,
-        "LifeUnreserved": 491,
-        "LifeRecoverable": 491,
+        "LifeUnreserved": 518,
+        "LifeRecoverable": 518,
         "LifeUnreservedPercent": 100,
-        "LifeRegenRecovery": 6.8,
+        "LifeRegenRecovery": 6.7,
         "LifeLeechGainRate": 0,
-        "Mana": 341,
+        "Mana": 370,
         "Spec:ManaInc": -10,
-        "ManaUnreserved": 341,
+        "ManaUnreserved": 370,
         "ManaUnreservedPercent": 100,
-        "ManaRegenRecovery": 35.1,
+        "ManaRegenRecovery": 45.1,
         "ManaLeechGainRate": 0,
         "Spirit": 30,
         "SpiritUnreserved": 0,
         "SpiritUnreservedPercent": 0,
-        "EnergyShield": 296,
-        "EnergyShieldRecoveryCap": 296,
-        "Spec:EnergyShieldInc": 100,
+        "EnergyShield": 559,
+        "EnergyShieldRecoveryCap": 559,
+        "Spec:EnergyShieldInc": 138,
         "EnergyShieldRegenRecovery": 0,
         "EnergyShieldLeechGainRate": 0,
         "RageRegenRecovery": 0,
-        "Evasion": 43,
+        "Evasion": 87,
         "Spec:EvasionInc": 0,
-        "EvadeChance": 0,
-        "MeleeEvadeChance": 0,
-        "ProjectileEvadeChance": 0,
-        "SpellEvadeChance": 0,
-        "SpellProjectileEvadeChance": 0,
+        "EvadeChance": 1,
+        "MeleeEvadeChance": 1,
+        "ProjectileEvadeChance": 1,
+        "SpellEvadeChance": 1,
+        "SpellProjectileEvadeChance": 1,
         "DeflectionRating": 0,
         "DeflectChance": 0,
-        "Armour": 66,
+        "Armour": 34,
         "Spec:ArmourInc": 0,
-        "PhysicalDamageReduction": 1,
+        "PhysicalDamageReduction": 0,
         "EffectiveBlockChance": 0,
         "EffectiveSpellBlockChance": 0,
         "AttackDodgeChance": 0,
         "SpellDodgeChance": 0,
         "EffectiveSpellSuppressionChance": 0,
-        "FireResist": -19,
+        "FireResist": -34,
         "FireResistOverCap": 0,
-        "ColdResist": -6,
+        "ColdResist": 13,
         "ColdResistOverCap": 0,
-        "LightningResist": -28,
+        "LightningResist": 18,
         "LightningResistOverCap": 0,
-        "ChaosResist": 8,
+        "ChaosResist": 0,
         "ChaosResistOverCap": 0,
         "EffectiveMovementSpeedMod": 1.067,
         "MovementSpeedWhileUsingSkill": 0.3201,
@@ -17802,8 +17802,8 @@
         ],
         [
           "Body Armour",
-          "Mind Jack",
-          "Feathered Robe · Energy Shield: 40 · 13% increased Energy Shield · +10 to maximum Life · +15% to Fire Resistance · +6% to Lightning Resistance · +47 to Stun Threshold · 5 to 7 Physical Thorns damage"
+          "Glyph Mantle",
+          "Keth Raiment · Energy Shield: 115 · +22 to maximum Energy Shield · +14 to Intelligence · +19% to Cold Resistance · 3.7 Life Regeneration per second"
         ],
         [
           "Amulet",
@@ -17812,8 +17812,8 @@
         ],
         [
           "Gloves",
-          "Hate Nails",
-          "Aged Cuffs · Armour: 32 · Energy Shield: 12 · 18% increased Armour and Energy Shield · Adds 1 to 2 Cold damage to Attacks · +16 to maximum Life · +24 to maximum Mana · +7 to Intelligence"
+          "Oblivion Talons",
+          "Jewelled Gloves · Energy Shield: 24 · Adds 1 to 4 Lightning damage to Attacks · +36 to Accuracy Rating · +19% to Lightning Resistance · Gain 2 Life per Enemy Hit with Attacks"
         ],
         [
           "Boots",
@@ -17822,8 +17822,8 @@
         ],
         [
           "Ring 1",
-          "Amethyst Ring of the Flatworm",
-          "+8% to Chaos Resistance · 3.8 Life Regeneration per second"
+          "Acrobat's Topaz Ring of the Meteor",
+          "+23% to Lightning Resistance · +44 to Evasion Rating · +8 to all Attributes"
         ],
         [
           "Ring 2",
@@ -17875,57 +17875,52 @@
         ],
         [
           "Essence Drain",
-          "Essence Drain (lvl 7) + Swift Affliction I (lvl 1) + Prolonged Duration I (lvl 1) + Zenith I (lvl 1)"
+          "Essence Drain (lvl 8) + Swift Affliction I (lvl 1) + Prolonged Duration I (lvl 1) + Zenith I (lvl 1)"
         ]
       ],
       "findings": [
         {
           "severity": "urgent",
-          "title": "Lightning resistance",
-          "detail": "PoB raw fire/cold/lightning −19/−6/−28% implies −60% penalty; equipped mods give 41/54/32% before penalty (including Sapphire implicit and cold quest reward). Expected Act 2 31/44/22%; verify character sheet. Aim 75% lightning; 50%+ fire and cold as practical."
+          "title": "Fire resistance",
+          "detail": "Estimated 6% fire, 53% cold, 58% lightning with Act 3 −20% instead of apparent PoB −60%. Verify in-game; fire resistance is dangerously low."
         },
         {
-          "severity": "urgent",
+          "severity": "good",
+          "title": "Defenses improved",
+          "detail": "518 life and 559 ES, combined 1,077 vs 787 pre-Jamanra. Glyph Mantle (115 ES) is a strong upgrade."
+        },
+        {
+          "severity": "good",
+          "title": "Core skills",
+          "detail": "ED lvl 8 +3 gem levels, Contagion lvl 7; ED supports correct. Unlock Dark Effigy then Despair. DoT damage not reflected by current PoB hit-only output."
+        },
+        {
+          "severity": "good",
+          "title": "Tree",
+          "detail": "35 planned nodes + three Insightfulness branch nodes. Keep those for defense and mana recovery; resume Dark Entries."
+        },
+        {
+          "severity": "warning",
           "title": "Gear",
-          "detail": "491 life + 296 ES = 787 combined. Prioritize high ES body armour, helm and gloves; aim 550+ life and 350–450 ES as a personal HC checkpoint, not a hard mechanic. Keep +2 chaos wand and +1 spell focus."
-        },
-        {
-          "severity": "warning",
-          "title": "Quest reward",
-          "detail": "Sisters of Garukhan shrine unset in PoB; confirm permanent +10% lightning resistance from Spires of Deshar. Clear surrounding area before activating."
-        },
-        {
-          "severity": "good",
-          "title": "Damage",
-          "detail": "Level 7 ED and Contagion; +3 total applicable skill levels from wand/focus. ED has Swift Affliction, Prolonged Duration, Zenith. Good damage setup; PoB hit-only DPS not reliable."
-        },
-        {
-          "severity": "good",
-          "title": "Ascendancy and passives",
-          "detail": "Soulless Form allocated, 35 regular points plus two ascendancy points. All planned nodes through Void completed. Life bypasses ES until Eternal Life; avoid Heavy Buffer until then."
-        },
-        {
-          "severity": "warning",
-          "title": "Movement and recovery",
-          "detail": "10% movement boots are a limiting factor. Look for 15–20%+, with resistance and ES. Giant flask is solid; keep Topaz Charm but do not count it as permanent res."
+          "detail": "Improve fire resistance via jewellery, helm, boots or runes; keep wand and focus. Aim 15–20% movement speed."
         }
       ],
       "nextActions": [
-        "Get actual lightning resistance to 75%: Topaz Ring in place of Amethyst, Sisters of Garukhan +10%, Storm Runes in armour and a resist suffix where possible.",
-        "Farm safe Act 2 zones such as Keth or Dreadnought outskirts; target level 30–32, 550+ life, 350–450 ES, movement speed 15–20%.",
-        "Optional immediate defensive detour: ES #15408 (15%), ES #44871 (+10 flat), ES/mana regeneration #41372 (10%); refund later or retain after review. Then resume Dark Entries route.",
-        "Prioritize replacing level 15 chest / helm, gloves and resistance jewellery; keep wand and focus.",
-        "Boss: refresh ED and Contagion from range, keep moving, shelter behind Asala during sandstorm; avoid lightning barriers and telegraphed attacks."
+        "First level 9 skill gem: Dark Effigy. Socket Withering Touch (T1) and Hardy Totems I (T2); Urgent Totems I when a third socket is available. Next Lesser Jeweller's Orb to Effigy.",
+        "Second level 9 skill gem: Despair. Save first T3 support for Decaying Hex; pair with Focused Curse (T2). Next T3 support: Swift Affliction II on ED; then Prolonged Duration II.",
+        "Fire resistance urgently: raw PoB −34% vs estimated Act 3 6% (−60% inferred default vs −20% area penalty). Equip Ruby Ring / fire resistance gear and Desert Runes; verify in-game. Keep Topaz until resistance balance permits.",
+        "Keep Insightfulness branch, 38 regular points verified. Resume Dark Entries route; no refunds required. Second ascendancy Eternal Life when ready."
       ]
     },
     "progress": {
       "allocatedNodeIds": [
         11672,
         2254,
-        56063,
+        6715,
         33141,
         54447,
-        4739,
+        41372,
+        1826,
         47177,
         47307,
         19125,
@@ -17935,32 +17930,34 @@
         33570,
         12367,
         39987,
+        4739,
         33254,
-        51184,
+        56063,
+        19112,
         23710,
-        55104,
-        41965,
-        46819,
+        116,
         60685,
+        46819,
+        57710,
         36302,
         61419,
         18845,
-        57710,
+        55104,
         3215,
         53975,
         3492,
+        51184,
+        49512,
+        48030,
         1755,
-        8616,
-        1826,
-        19112,
         39037,
         62436,
-        18913,
-        48030,
+        41965,
+        8616,
         12419,
-        49512
+        18913
       ],
-      "allocatedPassivePoints": 35,
+      "allocatedPassivePoints": 38,
       "ascendancyPoints": 2,
       "completedTaskIds": [
         0,
@@ -17981,31 +17978,31 @@
         63891,
         63074
       ],
-      "temporaryDefenseDetour": [
-        {
-          "id": 15408,
-          "name": "Energy Shield",
-          "stats": [
-            "15% increased maximum Energy Shield"
-          ],
-          "temporary": true
-        },
-        {
-          "id": 44871,
-          "name": "Energy Shield",
-          "stats": [
-            "+10 to maximum Energy Shield"
-          ],
-          "temporary": true
-        },
+      "outsideGuideNodes": [
         {
           "id": 41372,
           "name": "Energy Shield and Mana Regeneration",
           "stats": [
             "10% increased maximum Energy Shield",
             "6% increased Mana Regeneration Rate"
-          ],
-          "temporary": true
+          ]
+        },
+        {
+          "id": 6715,
+          "name": "Energy Shield and Mana Regeneration",
+          "stats": [
+            "10% increased maximum Energy Shield",
+            "6% increased Mana Regeneration Rate"
+          ]
+        },
+        {
+          "id": 116,
+          "name": "Insightfulness",
+          "stats": [
+            "18% increased maximum Energy Shield",
+            "12% increased Mana Regeneration Rate",
+            "6% increased Intelligence"
+          ]
         }
       ]
     },
