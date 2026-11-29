@@ -19929,11 +19929,26 @@
         "https://poe2db.tw/us/Arc",
         "https://poe2db.tw/us/Orb_of_Storms",
         "https://poe2db.tw/us/Invoker",
-        "https://poe2db.tw/us/Lightning_Warp"
+        "https://poe2db.tw/us/Lightning_Warp",
+        "https://poe2db.tw/us/Elemental_Weakness",
+        "https://poe2db.tw/us/Ghost_Dance"
       ],
       "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
       "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
-      "startNode": "44683"
+      "startNode": "44683",
+      "gemAudit": {
+        "date": "2026-11-29",
+        "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+        "files": [
+          "src/Data/Gems.lua",
+          "src/Data/Skills/act_int.lua",
+          "src/Data/Skills/act_dex.lua",
+          "src/Data/Skills/sup_int.lua",
+          "src/Data/Skills/sup_dex.lua",
+          "src/Data/Skills/sup_str.lua"
+        ],
+        "status": "All listed cuttable skills/supports positive tier; type compatibility reviewed against skill definitions. Live infusion repetition, remnant replacement, actual mana and Spirit thresholds not playtested."
+      }
     },
     "progress": {
       "completedPassiveIds": [],
@@ -19947,15 +19962,15 @@
       "campaign": [
         [
           "Act 1 · before Arc",
-          "Spark from first uncut skill gem; use any spell wand or caster staff. Add Flame Wall and Orb of Storms as available. Keep moving; don't stand in melee to collect remnants. Cut Arc with first tier 5 gem at level 14 and 28 Int. Keep Spark only if useful for tight-room bosses."
+          "Spark from first uncut skill gem; use any spell wand or caster staff. Add Flame Wall and Orb of Storms as available; retire Flame Wall after Arc to avoid consuming its Lightning Infusions. Keep moving; don't stand in melee to collect remnants. Cut Arc with first tier 5 gem at level 14 and 28 Int. Keep Spark only if useful for tight-room bosses."
         ],
         [
           "Act 2",
-          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Conductivity and a movement skill when unlocked. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots."
+          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Elemental Weakness at T7 (level 22); keep it manual. Lightning Warp is an optional cull, not an escape. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots."
         ],
         [
           "Act 3",
-          "First lesser jeweller goes to Arc. Add Lightning Penetration or Rapid Casting I according to mana and boss performance. Use Orb of Storms on bosses, collect remnants when safe. Add defensive Spirit skill; prioritize ES recovery and resistance caps. Consider Lightning Warp for safe culls, never warp blindly."
+          "First lesser jeweller goes to Arc. Add Lightning Penetration or Rapid Casting I according to mana and boss performance. Use Orb of Storms on bosses, collect remnants when safe. Activate Ghost Dance at 30 Spirit (T4, level 10); add Clarity I only with spare 10 Spirit. Prioritize ES recovery and resistance caps. Consider Lightning Warp for safe culls, never warp blindly."
         ],
         [
           "Act 4",
@@ -21149,52 +21164,58 @@
       ],
       "gems": [
         [
-          "Spark · temporary",
+          "Spark",
           "blue",
-          "Controlled Destruction (T1) · Rapid Casting I (if available)",
-          "Before Arc; remove when Arc handles encounters."
+          "Controlled Destruction (T1; first) · Rapid Casting I (T1; second; if mana permits) · Efficiency I (T1; alternative for mana)",
+          "Use until Arc is cut; keep only if useful for enclosed boss arenas. Spark consumes Cold Infusion, not Lightning."
         ],
         [
-          "Arc · main",
+          "Flame Wall",
           "blue",
-          "Controlled Destruction (T1) · Unleash (T1) → Lightning Penetration (T2) → Rapid Casting I/II or Efficiency I as needed",
-          "First lesser jeweller; remove Controlled Destruction before crit transition. Avoid stacking penetration for crits that ignore positive resistance. Later test Lightning Mastery (T5), Deliberation (T3) only if safe."
+          "",
+          "Use with Spark before Arc. Retire once Arc takes over, because Flame Wall competes for Lightning Infusions. Do not spend scarce supports here."
         ],
         [
-          "Orb of Storms · infusion",
+          "Orb of Storms",
           "blue",
-          "Overabundance I (if compatible/available) · Shock Conduction (T2)",
-          "Place near boss, cast from safe range, collect remnant on expiry; test replacement timing rather than assuming it generates remnants."
+          "Overabundance I (T1; first; +1 limit, 50% less duration) · Unleash (T1; second; test simultaneous orb creation) · Lightning Exposure (T4; T4 boss utility; requires shock) · Shock Conduction (T2; optional clear; not single-target priority)",
+          "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested."
         ],
         [
-          "Conductivity · boss curse",
+          "Arc",
           "blue",
-          "Heightened Curse / area support if available and compatible",
-          "Manual cast before damage; do not reserve Spirit for Blasphemy until affordable."
+          "Controlled Destruction (T1; first; noncrit only) · Unleash (T1; second; burst / +50% mana cost) · Lightning Penetration (T2; third socket; boss damage) · Efficiency I (T1; mana alternative; 30% less cost) · Rapid Casting I (T1; alternative / later socket) · Considered Casting (T2; optional T2 boss damage; slower cast) · Rapid Casting II (T4; replace rank I at T4) · Lightning Mastery (T5; late upgrade; +1 level)",
+          "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family."
         ],
         [
-          "Lightning Warp · optional",
+          "Elemental Weakness",
           "blue",
-          "Efficiency I if compatible",
-          "Use for safe culls and infusion, not as mandatory boss movement."
+          "Heightened Curse (T1; first; 25% increased curse magnitude) · Focused Curse (T2; second; faster application) · Efficiency I (T1; optional cost reduction) · Magnified Area I (T1; optional area instead)",
+          "Manual curse costs mana; reserve no Spirit. Level 7 costs 76 base mana before supports. Use before boss damage, not every pack. Heightened Curse adds 40% cost; defer if too expensive. Blasphemy is optional later, not default."
         ],
         [
-          "Flame Wall · early",
+          "Lightning Warp",
           "blue",
-          "Optional duration support",
-          "Spark leveling only; drop once Arc is main unless another skill benefits."
+          "Efficiency I (T1; optional)",
+          "Successful warp generates Lightning Infusion; can target cullable enemies or Ball Lightning projectiles. Never warp blindly or mark enemies in unsafe positions. Not a generic escape."
         ],
         [
-          "Discipline / defensive Spirit",
-          "blue",
-          "Clarity if compatible and Spirit permits",
-          "Select a self-benefiting defensive persistent skill from available gems; do not assume Discipline grants self ES. Prefer Ghost Dance on hybrid evasion/ES if available."
+          "Ghost Dance",
+          "hybrid",
+          "Clarity I (T1; optional +10 Spirit; 30% increased mana regeneration) · Clarity II (T4; replace I; +20 Spirit; 50% increased mana regeneration)",
+          "Hybrid Dexterity/Intelligence gem, 30 Spirit base. Recovers ES from evasion on hit when a shroud is available. Keep base Ghost Dance at first 30 Spirit; add Clarity I only at 40 total available Spirit (before efficiency modifiers)."
         ],
         [
-          "Ghost Dance · preferred defensive Spirit",
-          "green",
-          "Clarity or other compatible utility if affordable",
-          "Prioritize over offensive reservation; check current Spirit requirements."
+          "Mana Remnants",
+          "blue",
+          "",
+          "30 Spirit. Ailment-affected kills can generate mana remnants; critical hits against ailment-affected targets can generate them periodically. Noncrit Arc cannot provide the crit-based boss generation. Secondary to Ghost Dance; optional clear sustain or later crit synergy."
+        ],
+        [
+          "Blasphemy",
+          "blue",
+          "Elemental Weakness (T7; socketed curse; not a support gem)",
+          "Optional only with sufficient Spirit and safe close-range play; manual curse remains default. Check live reservation and curse radius before enabling."
         ]
       ],
       "gear": [
@@ -21255,7 +21276,7 @@
         "Verify defensive Spirit and ascendancy choices",
         "Confirm safe T1 mapping with actual PoB"
       ],
-      "rotation": "Orb of Storms → Conductivity → Arc; collect Lightning Infusion only when safe, keep casting uninfused between remnants; move during telegraphs. Use Spark before Arc.",
+      "rotation": "Orb of Storms → Elemental Weakness → Arc; collect Lightning Infusion only when safe; keep casting uninfused between remnants. Use Spark + Flame Wall before Arc, then retire Flame Wall.",
       "mana": "Track actual cost per cast × sustained casts per second versus regeneration. If deficit: mana regen gear/passives, mana flask, Efficiency support; reduce cast speed or expensive supports before adding crit.",
       "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found.",
       "campaignPoints": 76,
@@ -21265,6 +21286,425 @@
         "Act labels approximate; spend points as earned.",
         "Default Intelligence; adjust for actual requirements.",
         "Crit conditional; weapon-set and ascendancy points separate. No CI or accuracy investment. Jewel sockets conditional."
+      ],
+      "gemCards": [
+        {
+          "stage": "Beach · temporary opener",
+          "name": "Spark",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Controlled Destruction",
+              "role": "first",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Rapid Casting I",
+              "role": "second; if mana permits",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Efficiency I",
+              "role": "alternative for mana",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Use until Arc is cut; keep only if useful for enclosed boss arenas. Spark consumes Cold Infusion, not Lightning."
+        },
+        {
+          "stage": "Beach · early combo",
+          "name": "Flame Wall",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [],
+          "notes": "Use with Spark before Arc. Retire once Arc takes over, because Flame Wall competes for Lightning Infusions. Do not spend scarce supports here."
+        },
+        {
+          "stage": "Level 6 · core infusion generator",
+          "name": "Orb of Storms",
+          "tier": 3,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "role": "first; +1 limit, 50% less duration",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Unleash",
+              "role": "second; test simultaneous orb creation",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Lightning Exposure",
+              "role": "T4 boss utility; requires shock",
+              "tier": 4,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Shock Conduction",
+              "role": "optional clear; not single-target priority",
+              "tier": 2,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested."
+        },
+        {
+          "stage": "Level 14 · MAIN · first lesser jeweller",
+          "name": "Arc",
+          "tier": 5,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Controlled Destruction",
+              "role": "first; noncrit only",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Unleash",
+              "role": "second; burst / +50% mana cost",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Lightning Penetration",
+              "role": "third socket; boss damage",
+              "tier": 2,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Efficiency I",
+              "role": "mana alternative; 30% less cost",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Rapid Casting I",
+              "role": "alternative / later socket",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Considered Casting",
+              "role": "optional T2 boss damage; slower cast",
+              "tier": 2,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Rapid Casting II",
+              "role": "replace rank I at T4",
+              "tier": 4,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Lightning Mastery",
+              "role": "late upgrade; +1 level",
+              "tier": 5,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family."
+        },
+        {
+          "stage": "Level 22 · manual boss curse",
+          "name": "Elemental Weakness",
+          "tier": 7,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Heightened Curse",
+              "role": "first; 25% increased curse magnitude",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Focused Curse",
+              "role": "second; faster application",
+              "tier": 2,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Efficiency I",
+              "role": "optional cost reduction",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Magnified Area I",
+              "role": "optional area instead",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Manual curse costs mana; reserve no Spirit. Level 7 costs 76 base mana before supports. Use before boss damage, not every pack. Heightened Curse adds 40% cost; defer if too expensive. Blasphemy is optional later, not default."
+        },
+        {
+          "stage": "Level 31 · optional cull / infusion",
+          "name": "Lightning Warp",
+          "tier": 9,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Efficiency I",
+              "role": "optional",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Successful warp generates Lightning Infusion; can target cullable enemies or Ball Lightning projectiles. Never warp blindly or mark enemies in unsafe positions. Not a generic escape."
+        },
+        {
+          "stage": "Level 10 · first 30 Spirit · defense",
+          "name": "Ghost Dance",
+          "tier": 4,
+          "color": "white",
+          "attr": [
+            0,
+            50,
+            50
+          ],
+          "type": "Buff",
+          "supports": [
+            {
+              "name": "Clarity I",
+              "role": "optional +10 Spirit; 30% increased mana regeneration",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Clarity II",
+              "role": "replace I; +20 Spirit; 50% increased mana regeneration",
+              "tier": 4,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Hybrid Dexterity/Intelligence gem, 30 Spirit base. Recovers ES from evasion on hit when a shroud is available. Keep base Ghost Dance at first 30 Spirit; add Clarity I only at 40 total available Spirit (before efficiency modifiers)."
+        },
+        {
+          "stage": "Level 10 · optional extra Spirit / mana",
+          "name": "Mana Remnants",
+          "tier": 4,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Buff",
+          "supports": [],
+          "notes": "30 Spirit. Ailment-affected kills can generate mana remnants; critical hits against ailment-affected targets can generate them periodically. Noncrit Arc cannot provide the crit-based boss generation. Secondary to Ghost Dance; optional clear sustain or later crit synergy."
+        },
+        {
+          "stage": "Level 26 · optional curse automation",
+          "name": "Blasphemy",
+          "tier": 8,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Buff",
+          "supports": [
+            {
+              "name": "Elemental Weakness",
+              "role": "socketed curse; not a support gem",
+              "tier": 7,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Spell"
+            }
+          ],
+          "notes": "Optional only with sufficient Spirit and safe close-range play; manual curse remains default. Check live reservation and curse radius before enabling."
+        }
+      ],
+      "gemCuttingOrder": [
+        "T1 Spark, then Flame Wall; first supports Controlled Destruction and Rapid Casting I if available.",
+        "T3 Orb of Storms; Overabundance I first, Unleash when available.",
+        "T4 Spirit: Ghost Dance first; do not add Clarity until spare Spirit.",
+        "T5 Arc: Controlled Destruction + Unleash (Efficiency I instead if mana poor). Transfer supports from Spark if needed. First lesser jeweller goes to Arc.",
+        "T7 Elemental Weakness for bossing; Lightning Penetration is T2 support, not skill tier.",
+        "T8 Spirit Blasphemy optional; T9 Lightning Warp optional. Mana Remnants only with spare Spirit or deliberate swap."
       ]
     }
   }
