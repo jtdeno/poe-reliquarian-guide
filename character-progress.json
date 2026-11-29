@@ -1,6 +1,6 @@
 {
   "format": "reliquarian-character-progress-v1",
-  "publishedAt": "2026-11-23",
+  "publishedAt": "2026-11-29",
   "source": {
     "kind": "reviewed PoB XML",
     "file": "3.29 ReliMinesHCSSF(8).xml",
@@ -18803,5 +18803,1110 @@
         }
       ]
     }
-  }
+  },
+  "stormforged": {
+    "format": "poe2-stormforged-plan-v1",
+    "publishedAt": "2026-11-29",
+    "character": {
+      "label": "Stormforged",
+      "plannedAscendancy": "Smith of Kitava",
+      "ascendancy": null,
+      "level": null,
+      "act": null,
+      "status": "planned",
+      "league": "HCSSF Forbidden Rites",
+      "class": "Warrior"
+    },
+    "source": {
+      "treeVersion": "0_5",
+      "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+      "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+      "routeValidation": "Every node name and incoming edge matches both tree exports; no Warrior override pairs."
+    },
+    "progress": {
+      "completedPassiveIds": [],
+      "allocatedPassivePoints": null,
+      "completedTaskIds": [],
+      "ascendancyPoints": null
+    },
+    "plan": {
+      "mainSkill": "Gathering Storm",
+      "weapon": "Quarterstaff",
+      "randomRoll": {
+        "class": 7,
+        "classPool": 8,
+        "skill": 49,
+        "skillPool": 135
+      },
+      "passiveMilestones": [
+        {
+          "stage": "Early Act 1",
+          "firstPoint": 1,
+          "lastPoint": 13,
+          "plannedNodes": [
+            {
+              "point": 1,
+              "id": "3936",
+              "name": "Melee Damage",
+              "effect": "10% increased Melee Damage",
+              "choice": null,
+              "goal": "Brutal"
+            },
+            {
+              "point": 2,
+              "id": "13397",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Brutal"
+            },
+            {
+              "point": 3,
+              "id": "1207",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Brutal"
+            },
+            {
+              "point": 4,
+              "id": "38323",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Brutal"
+            },
+            {
+              "point": 5,
+              "id": "5710",
+              "name": "Brutal",
+              "effect": "10% increased Stun Buildup; 16% increased Melee Damage; +10 to Strength",
+              "choice": null,
+              "goal": "Brutal"
+            },
+            {
+              "point": 6,
+              "id": "6529",
+              "name": "Armour",
+              "effect": "15% increased Armour",
+              "choice": null,
+              "goal": "Relentless"
+            },
+            {
+              "point": 7,
+              "id": "32416",
+              "name": "Sturdy Metal",
+              "effect": "80% increased Armour from Equipped Body Armour",
+              "choice": null,
+              "goal": "Relentless"
+            },
+            {
+              "point": 8,
+              "id": "27726",
+              "name": "Armour",
+              "effect": "15% increased Armour",
+              "choice": null,
+              "goal": "Relentless"
+            },
+            {
+              "point": 9,
+              "id": "7721",
+              "name": "Relentless",
+              "effect": "15% increased Armour; Regenerate 0.5% of maximum Life per second; +10 to Strength",
+              "choice": null,
+              "goal": "Relentless"
+            },
+            {
+              "point": 10,
+              "id": "54232",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Devastation"
+            },
+            {
+              "point": 11,
+              "id": "16168",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Devastation"
+            },
+            {
+              "point": 12,
+              "id": "55478",
+              "name": "Attack Area Damage and Area",
+              "effect": "6% increased Attack Area Damage; 4% increased Area of Effect for Attacks",
+              "choice": null,
+              "goal": "Devastation"
+            },
+            {
+              "point": 13,
+              "id": "48006",
+              "name": "Devastation",
+              "effect": "15% increased Attack Area Damage; 12% increased Area of Effect for Attacks",
+              "choice": null,
+              "goal": "Devastation"
+            }
+          ]
+        },
+        {
+          "stage": "Act 1–2",
+          "firstPoint": 14,
+          "lastPoint": 27,
+          "plannedNodes": [
+            {
+              "point": 14,
+              "id": "25374",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Battle-hardened"
+            },
+            {
+              "point": 15,
+              "id": "45969",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Battle-hardened"
+            },
+            {
+              "point": 16,
+              "id": "28510",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Battle-hardened"
+            },
+            {
+              "point": 17,
+              "id": "56910",
+              "name": "Battle-hardened",
+              "effect": "Hits against you have 20% reduced Critical Damage Bonus; 20% increased Armour and Evasion Rating; +5 to Strength and Dexterity",
+              "choice": null,
+              "goal": "Battle-hardened"
+            },
+            {
+              "point": 18,
+              "id": "14926",
+              "name": "Life Regeneration",
+              "effect": "Regenerate 0.2% of maximum Life per second",
+              "choice": null,
+              "goal": "Hard to Kill"
+            },
+            {
+              "point": 19,
+              "id": "50609",
+              "name": "Hard to Kill",
+              "effect": "40% increased Flask Life Recovery rate; Regenerate 0.75% of maximum Life per second",
+              "choice": null,
+              "goal": "Hard to Kill"
+            },
+            {
+              "point": 20,
+              "id": "6015",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 21,
+              "id": "35426",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 22,
+              "id": "8406",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 23,
+              "id": "48305",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 24,
+              "id": "6898",
+              "name": "Relentless Vindicator",
+              "effect": "10% increased Damage; 10% increased Critical Hit Chance; +5 to Strength and Intelligence",
+              "choice": null,
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 25,
+              "id": "30704",
+              "name": "Life Regeneration and Damage",
+              "effect": "5% increased Damage; Regenerate 0.1% of maximum Life per second",
+              "choice": null,
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 26,
+              "id": "22045",
+              "name": "Life Regeneration",
+              "effect": "Regenerate 0.2% of maximum Life per second",
+              "choice": null,
+              "goal": "Resilient Soul"
+            },
+            {
+              "point": 27,
+              "id": "13505",
+              "name": "Resilient Soul",
+              "effect": "20% increased Life Regeneration rate; 5% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Resilient Soul"
+            }
+          ]
+        },
+        {
+          "stage": "Act 2–3",
+          "firstPoint": 28,
+          "lastPoint": 40,
+          "plannedNodes": [
+            {
+              "point": 28,
+              "id": "53589",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Strike True"
+            },
+            {
+              "point": 29,
+              "id": "48670",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Strike True"
+            },
+            {
+              "point": 30,
+              "id": "13241",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Strike True"
+            },
+            {
+              "point": 31,
+              "id": "39732",
+              "name": "Accuracy",
+              "effect": "8% increased Accuracy Rating",
+              "choice": null,
+              "goal": "Strike True"
+            },
+            {
+              "point": 32,
+              "id": "30219",
+              "name": "Accuracy",
+              "effect": "8% increased Accuracy Rating",
+              "choice": null,
+              "goal": "Strike True"
+            },
+            {
+              "point": 33,
+              "id": "45177",
+              "name": "Strike True",
+              "effect": "20% increased Accuracy Rating; +10 to Dexterity",
+              "choice": null,
+              "goal": "Strike True"
+            },
+            {
+              "point": 34,
+              "id": "49231",
+              "name": "Attack Speed",
+              "effect": "3% increased Attack Speed",
+              "choice": null,
+              "goal": "Blurred Motion"
+            },
+            {
+              "point": 35,
+              "id": "5049",
+              "name": "Attack Speed and Dexterity",
+              "effect": "2% increased Attack Speed; +5 to Dexterity",
+              "choice": null,
+              "goal": "Blurred Motion"
+            },
+            {
+              "point": 36,
+              "id": "42177",
+              "name": "Blurred Motion",
+              "effect": "5% increased Attack Speed; 10% increased Accuracy Rating; 5% increased Dexterity",
+              "choice": null,
+              "goal": "Blurred Motion"
+            },
+            {
+              "point": 37,
+              "id": "63209",
+              "name": "Life Regeneration and Damage",
+              "effect": "5% increased Damage; Regenerate 0.1% of maximum Life per second",
+              "choice": null,
+              "goal": "Devoted Protector"
+            },
+            {
+              "point": 38,
+              "id": "17655",
+              "name": "Aura Effect",
+              "effect": "Aura Skills have 5% increased Magnitudes",
+              "choice": null,
+              "goal": "Devoted Protector"
+            },
+            {
+              "point": 39,
+              "id": "19873",
+              "name": "Area of Effect",
+              "effect": "5% increased Area of Effect",
+              "choice": null,
+              "goal": "Devoted Protector"
+            },
+            {
+              "point": 40,
+              "id": "28950",
+              "name": "Devoted Protector",
+              "effect": "15% increased Armour; +15% of Armour also applies to Elemental Damage; 10% faster start of Energy Shield Recharge; +5 to Strength and Intelligence",
+              "choice": null,
+              "goal": "Devoted Protector"
+            }
+          ]
+        },
+        {
+          "stage": "Act 3–4 / level 52 preparation",
+          "firstPoint": 41,
+          "lastPoint": 53,
+          "plannedNodes": [
+            {
+              "point": 41,
+              "id": "48631",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 42,
+              "id": "22616",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 43,
+              "id": "14654",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 44,
+              "id": "58295",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 45,
+              "id": "47263",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 46,
+              "id": "18448",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 47,
+              "id": "6872",
+              "name": "Armour Applies to Cold Damage Hits",
+              "effect": "+15% of Armour also applies to Cold Damage",
+              "choice": null,
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 48,
+              "id": "33939",
+              "name": "Armour Applies to Cold Damage Hits",
+              "effect": "+15% of Armour also applies to Cold Damage",
+              "choice": null,
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 49,
+              "id": "62034",
+              "name": "Prism Guard",
+              "effect": "+30% of Armour also applies to Elemental Damage",
+              "choice": null,
+              "goal": "Prism Guard"
+            },
+            {
+              "point": 50,
+              "id": "23930",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Electrifying Nature"
+            },
+            {
+              "point": 51,
+              "id": "45383",
+              "name": "Lightning Damage",
+              "effect": "12% increased Lightning Damage",
+              "choice": null,
+              "goal": "Electrifying Nature"
+            },
+            {
+              "point": 52,
+              "id": "30662",
+              "name": "Lightning Damage",
+              "effect": "12% increased Lightning Damage",
+              "choice": null,
+              "goal": "Electrifying Nature"
+            },
+            {
+              "point": 53,
+              "id": "26291",
+              "name": "Electrifying Nature",
+              "effect": "25% increased Lightning Damage; 15% increased Shock Duration",
+              "choice": null,
+              "goal": "Electrifying Nature"
+            }
+          ]
+        },
+        {
+          "stage": "Late campaign",
+          "firstPoint": 54,
+          "lastPoint": 68,
+          "plannedNodes": [
+            {
+              "point": 54,
+              "id": "10100",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Unbending"
+            },
+            {
+              "point": 55,
+              "id": "23307",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Unbending"
+            },
+            {
+              "point": 56,
+              "id": "59945",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Unbending"
+            },
+            {
+              "point": 57,
+              "id": "4527",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Unbending"
+            },
+            {
+              "point": 58,
+              "id": "52298",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Unbending"
+            },
+            {
+              "point": 59,
+              "id": "52126",
+              "name": "Stun Threshold and Strength",
+              "effect": "10% increased Stun Threshold; +5 to Strength",
+              "choice": null,
+              "goal": "Unbending"
+            },
+            {
+              "point": 60,
+              "id": "21885",
+              "name": "Stun Threshold and Strength",
+              "effect": "10% increased Stun Threshold; +5 to Strength",
+              "choice": null,
+              "goal": "Unbending"
+            },
+            {
+              "point": 61,
+              "id": "1352",
+              "name": "Unbending",
+              "effect": "3% increased maximum Life; 10% increased Stun Threshold for each time you've been Hit by an Enemy Recently, up to 100%",
+              "choice": null,
+              "goal": "Unbending"
+            },
+            {
+              "point": 62,
+              "id": "38707",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Dominus' Providence"
+            },
+            {
+              "point": 63,
+              "id": "49734",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Dominus' Providence"
+            },
+            {
+              "point": 64,
+              "id": "10824",
+              "name": "Armour and Energy Shield",
+              "effect": "+5% of Armour also applies to Elemental Damage; 4% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dominus' Providence"
+            },
+            {
+              "point": 65,
+              "id": "25648",
+              "name": "Armour and Energy Shield",
+              "effect": "+5% of Armour also applies to Elemental Damage; 4% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dominus' Providence"
+            },
+            {
+              "point": 66,
+              "id": "58894",
+              "name": "Dominus' Providence",
+              "effect": "+8% of Armour also applies to Elemental Damage; 10% faster start of Energy Shield Recharge; 30% reduced effect of Curses on you; Immune to Exposure",
+              "choice": null,
+              "goal": "Dominus' Providence"
+            },
+            {
+              "point": 67,
+              "id": "18742",
+              "name": "Stun Threshold",
+              "effect": "12% increased Stun Threshold",
+              "choice": null,
+              "goal": "Titan's Determination"
+            },
+            {
+              "point": 68,
+              "id": "62732",
+              "name": "Titan's Determination",
+              "effect": "25% increased Stun Threshold; 20% increased Life Regeneration Rate while moving",
+              "choice": null,
+              "goal": "Titan's Determination"
+            }
+          ]
+        },
+        {
+          "stage": "Interludes / early maps",
+          "firstPoint": 69,
+          "lastPoint": 80,
+          "plannedNodes": [
+            {
+              "point": 69,
+              "id": "45916",
+              "name": "Life Regeneration",
+              "effect": "10% increased Life Regeneration rate",
+              "choice": null,
+              "goal": "Mass Rejuvenation"
+            },
+            {
+              "point": 70,
+              "id": "19330",
+              "name": "Life Regeneration",
+              "effect": "10% increased Life Regeneration rate",
+              "choice": null,
+              "goal": "Mass Rejuvenation"
+            },
+            {
+              "point": 71,
+              "id": "17294",
+              "name": "Life Regeneration",
+              "effect": "10% increased Life Regeneration rate",
+              "choice": null,
+              "goal": "Mass Rejuvenation"
+            },
+            {
+              "point": 72,
+              "id": "34340",
+              "name": "Mass Rejuvenation",
+              "effect": "Allies in your Presence Regenerate 1% of your Maximum Life per second; Regenerate 0.5% of maximum Life per second",
+              "choice": null,
+              "goal": "Mass Rejuvenation"
+            },
+            {
+              "point": 73,
+              "id": "51299",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity",
+              "goal": "Determined Precision"
+            },
+            {
+              "point": 74,
+              "id": "35265",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence",
+              "goal": "Determined Precision"
+            },
+            {
+              "point": 75,
+              "id": "6274",
+              "name": "Accuracy",
+              "effect": "8% increased Accuracy Rating",
+              "choice": null,
+              "goal": "Determined Precision"
+            },
+            {
+              "point": 76,
+              "id": "34747",
+              "name": "Accuracy",
+              "effect": "8% increased Accuracy Rating",
+              "choice": null,
+              "goal": "Determined Precision"
+            },
+            {
+              "point": 77,
+              "id": "24753",
+              "name": "Determined Precision",
+              "effect": "30% increased Accuracy Rating at Close Range; +10 to Dexterity",
+              "choice": null,
+              "goal": "Determined Precision"
+            },
+            {
+              "point": 78,
+              "id": "53785",
+              "name": "Attack Area",
+              "effect": "6% increased Area of Effect for Attacks",
+              "choice": null,
+              "goal": "Impact Force"
+            },
+            {
+              "point": 79,
+              "id": "10474",
+              "name": "Attack Area",
+              "effect": "6% increased Area of Effect for Attacks",
+              "choice": null,
+              "goal": "Impact Force"
+            },
+            {
+              "point": 80,
+              "id": "64443",
+              "name": "Impact Force",
+              "effect": "20% increased Stun Buildup; 25% increased Attack Area Damage",
+              "choice": null,
+              "goal": "Impact Force"
+            }
+          ]
+        }
+      ],
+      "totalPoints": 80,
+      "ascendancy": [
+        {
+          "trial": "Trial 1",
+          "nodes": [
+            {
+              "id": "14960",
+              "name": "Fire Resistance",
+              "effect": "+8% to Fire Resistance",
+              "free": false,
+              "point": 1
+            },
+            {
+              "id": "57959",
+              "name": "Coal Stoker",
+              "effect": "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value",
+              "free": false,
+              "point": 2
+            }
+          ],
+          "reason": "Coal Stoker makes early fire resistance also grant cold and lightning resistance."
+        },
+        {
+          "trial": "Trial 2",
+          "nodes": [
+            {
+              "id": "9988",
+              "name": "Smith's Masterwork",
+              "effect": "Can only use a Normal Body Armour; +200 to Armour for each Connected Notable Passive Skill Allocated",
+              "free": true,
+              "point": null
+            },
+            {
+              "id": "61039",
+              "name": "Tantalum Alloy",
+              "effect": "Body Armour grants +75% to Fire Resistance",
+              "free": false,
+              "point": 3
+            },
+            {
+              "id": "13772",
+              "name": "Flowing Metal",
+              "effect": "Body Armour grants +50% of Armour also applies to Elemental Damage",
+              "free": false,
+              "point": 4
+            }
+          ],
+          "reason": "Masterwork is free; allocate Tantalum Alloy and Flowing Metal with your two points. Equip a normal armour chest first."
+        },
+        {
+          "trial": "Trial 3",
+          "nodes": [
+            {
+              "id": "60913",
+              "name": "Kitavan Engraving",
+              "effect": "Body Armour grants 15% increased maximum Life",
+              "free": false,
+              "point": 5
+            },
+            {
+              "id": "110",
+              "name": "Internal Layer",
+              "effect": "Body Armour grants Hits against you have 100% reduced Critical Damage Bonus",
+              "free": false,
+              "point": 6
+            }
+          ],
+          "reason": "Life and reduced enemy critical bonus; use these before chasing damage."
+        },
+        {
+          "trial": "Trial 4",
+          "nodes": [
+            {
+              "id": "9997",
+              "name": "Molten Symbol",
+              "effect": "Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage",
+              "free": false,
+              "point": 7
+            },
+            {
+              "id": "25438",
+              "name": "Heatproofing",
+              "effect": "Body Armour grants Unaffected by Damaging Ailments",
+              "free": false,
+              "point": 8
+            }
+          ],
+          "reason": "Physical hit conversion and protection from damaging ailments. Dedication to Kitava is a conditional alternative to Heatproofing if chaos hits are the larger issue."
+        }
+      ],
+      "gemPlan": [
+        {
+          "name": "Glacial Cascade",
+          "tier": 1,
+          "color": "hybrid",
+          "stage": "Level 1 · ranged campaign opener",
+          "level": 1,
+          "supports": [
+            {
+              "name": "Cold Attunement",
+              "tier": 1,
+              "color": "blue",
+              "note": "first"
+            },
+            {
+              "name": "Concentrated Area",
+              "tier": 1,
+              "color": "blue",
+              "note": "bossing / second"
+            }
+          ],
+          "detail": "Buy or find a quarterstaff as early as possible; use its basic Strike until the gem is cut. Aim the final burst to hit. This skill cannot freeze; do not count on freeze protection. Retire after Storm Wave performs better."
+        },
+        {
+          "name": "Tempest Bell",
+          "tier": 3,
+          "color": "hybrid",
+          "stage": "Level 6 · mandatory combo partner",
+          "level": 6,
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "blue",
+              "note": "first"
+            },
+            {
+              "name": "Rage I",
+              "tier": 1,
+              "color": "red",
+              "note": "second, leveling"
+            },
+            {
+              "name": "Durability",
+              "tier": 2,
+              "color": "green",
+              "note": "optional pre-swap"
+            }
+          ],
+          "detail": "Requires four successful strikes from other skills (not Gathering Storm). During leveling, repeatedly strike the bell and boss with Tempest Flurry. After level 52, detonate it with a perfect dash. The detonation uses Gathering Storm damage, so socket investment goes there first."
+        },
+        {
+          "name": "Tempest Flurry",
+          "tier": 5,
+          "color": "hybrid",
+          "stage": "Level 14 · leveling main / strike primer",
+          "level": 14,
+          "supports": [
+            {
+              "name": "Lightning Attunement",
+              "tier": 1,
+              "color": "green",
+              "note": "first"
+            },
+            {
+              "name": "Crescendo I",
+              "tier": 1,
+              "color": "blue",
+              "note": "second"
+            },
+            {
+              "name": "Rapid Attacks I",
+              "tier": 1,
+              "color": "green",
+              "note": "third / replace if mana poor"
+            },
+            {
+              "name": "Lightning Exposure",
+              "tier": 4,
+              "color": "green",
+              "note": "late utility"
+            }
+          ],
+          "detail": "First lesser jeweller only if leveling is suffering; otherwise reserve for Gathering Storm. Strike enemies to build Bell combo. Later keep leveled for close, safe attack windows and generating Bell combo; avoid standing still for the full sequence when unsafe."
+        },
+        {
+          "name": "Storm Wave",
+          "tier": 7,
+          "color": "hybrid",
+          "stage": "Level 22 · ranged clear and safe fallback",
+          "level": 22,
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "blue",
+              "note": "first"
+            },
+            {
+              "name": "Innervate",
+              "tier": 1,
+              "color": "green",
+              "note": "second"
+            },
+            {
+              "name": "Elemental Armament II",
+              "tier": 2,
+              "color": "red",
+              "note": "third / damage"
+            }
+          ],
+          "detail": "Use for dangerous packs or when melee uptime is unsafe. This is not a strike primer. Keep after the main swap for ranged cleanup, not as a replacement build."
+        },
+        {
+          "name": "Gathering Storm",
+          "tier": 13,
+          "color": "hybrid",
+          "stage": "Level 52 · MAIN · first reserved lesser jeweller",
+          "level": 52,
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "blue",
+              "note": "first"
+            },
+            {
+              "name": "Elemental Armament II",
+              "tier": 2,
+              "color": "red",
+              "note": "second"
+            },
+            {
+              "name": "Steadfast II",
+              "tier": 3,
+              "color": "red",
+              "note": "third / channel safety"
+            },
+            {
+              "name": "Close Combat I",
+              "tier": 3,
+              "color": "green",
+              "note": "fourth if testing confirms close-range hits"
+            },
+            {
+              "name": "Momentum",
+              "tier": 2,
+              "color": "green",
+              "note": "fifth / test dash damage"
+            }
+          ],
+          "detail": "If only two sockets and interrupted often, use Steadfast II before Elemental Armament II. Magnified Area II (T3) replaces I; Close Combat II (T5) replaces I. Efficiency I is a mana fallback; Encroaching Ground is optional for ground coverage. Avoid Window of Opportunity until reliable: it shortens timing by 35%. Perfection is optional, not baseline. Quality widens the timing window. Do not assume multiple shockwaves shotgun one target."
+        },
+        {
+          "name": "Killing Palm",
+          "tier": 1,
+          "color": "hybrid",
+          "stage": "Level 1 · optional charge generator",
+          "level": 1,
+          "supports": [
+            {
+              "name": "Charge Profusion I",
+              "tier": 1,
+              "color": "green",
+              "note": "optional"
+            }
+          ],
+          "detail": "Cull highlighted enemies only when the dash endpoint is safe. Use it to generate power charges in packs for optional Charged Staff; do not rely on boss adds."
+        },
+        {
+          "name": "Siphoning Strike",
+          "tier": 7,
+          "color": "hybrid",
+          "stage": "Level 22 · optional boss charge generator",
+          "level": 22,
+          "supports": [
+            {
+              "name": "Charge Profusion I",
+              "tier": 1,
+              "color": "green",
+              "note": "optional"
+            }
+          ],
+          "detail": "Consumes shock on a shocked target to create a power charge. Skip if the shock is valuable and Charged Staff is not worth the extra button. Reapply shock before the main hit."
+        },
+        {
+          "name": "Charged Staff",
+          "tier": 9,
+          "color": "hybrid",
+          "stage": "Level 31 · optional power-charge buff",
+          "level": 31,
+          "supports": [
+            {
+              "name": "Efficiency I",
+              "tier": 1,
+              "color": "red",
+              "note": "optional"
+            }
+          ],
+          "detail": "Consumes power charges, so only cut if Killing Palm or Siphoning Strike creates charges reliably. Do not assume permanent uptime; prioritise Gathering Storm and Bell."
+        },
+        {
+          "name": "Herald of Thunder",
+          "tier": 4,
+          "color": "green",
+          "stage": "Level 10 · first Spirit, 30",
+          "level": 10,
+          "supports": [],
+          "detail": "Use once shock and Dexterity are sufficient. Keep rank low if attributes are limiting. Clearing aid only; it does not provide boss sustain. Swap to Time of Need at 30 Spirit once available."
+        },
+        {
+          "name": "Time of Need",
+          "tier": 8,
+          "color": "hybrid",
+          "stage": "Level 26 · defensive priority, 30 Spirit",
+          "level": 26,
+          "supports": [
+            {
+              "name": "Vitality I",
+              "tier": 1,
+              "color": "red",
+              "note": "if surplus Spirit"
+            },
+            {
+              "name": "Clarity I",
+              "tier": 1,
+              "color": "blue",
+              "note": "if surplus Spirit and mana needed"
+            },
+            {
+              "name": "Cooldown Recovery I",
+              "tier": 3,
+              "color": "green",
+              "note": "later frequency boost"
+            }
+          ],
+          "detail": "Periodic recovery and curse/elemental-ailment removal, not immediate immunity. At 60 Spirit add Herald of Thunder; if using supports with extra reservation, check total before enabling other buffs."
+        },
+        {
+          "name": "Elemental Weakness",
+          "tier": 7,
+          "color": "blue",
+          "stage": "Level 22 · manual damage curse",
+          "level": 22,
+          "supports": [
+            {
+              "name": "Heightened Curse",
+              "tier": 1,
+              "color": "blue",
+              "note": "first"
+            },
+            {
+              "name": "Focused Curse",
+              "tier": 2,
+              "color": "blue",
+              "note": "second"
+            }
+          ],
+          "detail": "Requires 41 Int at gem rank 7; do not overlevel beyond available attributes/mana. Cast only in a safe window and account for activation delay and target-level restrictions. Temporal Chains is the single-curse defensive alternative."
+        },
+        {
+          "name": "Temporal Chains",
+          "tier": 7,
+          "color": "blue",
+          "stage": "Level 22 · optional defensive curse",
+          "level": 22,
+          "supports": [
+            {
+              "name": "Heightened Curse",
+              "tier": 1,
+              "color": "blue",
+              "note": "optional"
+            }
+          ],
+          "detail": "Swap with Elemental Weakness for dangerous enemies. Do not assume both apply at the same time; check actual curse limit and target-level restrictions."
+        }
+      ]
+    }
+  },
+  "wyvern": {
+    "format": "poe2-iron-wyvern-archive-v1",
+    "character": {
+      "label": "Iron Wyvern",
+      "status": "deceased",
+      "deathLevel": null,
+      "lastVerifiedLevel": 18,
+      "plannedAscendancy": "Titan",
+      "deathEvidence": "Player-reported death after believing the game was paused; death level not reported.",
+      "league": "HCSSF Forbidden Rites"
+    },
+    "archive": {
+      "lastVerifiedSnapshot": "IronWyvernWingBlast.xml",
+      "lastReviewed": "2026-11-28",
+      "preservedInDashboard": true
+    }
+  },
+  "activePoE2Build": "stormforged"
 }
