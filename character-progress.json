@@ -19924,13 +19924,16 @@
     },
     "source": {
       "treeVersion": "0_5",
-      "routeValidation": "Unverified: full matching tree export exceeds connector size; no exact IDs or adjacency claimed.",
+      "routeValidation": "99 unique regular nodes; all names and incoming edges verified against GGG and PoB exports. No mastery markers, keystones, ascendancies, jewel sockets or Monk override nodes.",
       "references": [
         "https://poe2db.tw/us/Arc",
         "https://poe2db.tw/us/Orb_of_Storms",
         "https://poe2db.tw/us/Invoker",
         "https://poe2db.tw/us/Lightning_Warp"
-      ]
+      ],
+      "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+      "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+      "startNode": "44683"
     },
     "progress": {
       "completedPassiveIds": [],
@@ -19969,31 +19972,1181 @@
       ],
       "passivePriorities": [
         [
-          "1–12",
-          "From Monk start take generic elemental/spell damage rather than attack/quarterstaff branches; route toward lightning and ES. Intelligence on travel nodes as needed."
+          "1–11",
+          "Early mobility, cast speed and hybrid defenses."
         ],
         [
-          "13–25",
-          "Finish efficient generic lightning or spell damage cluster; take nearby ES/evasion and mana regeneration. Prefer defenses if bosses are threatening."
+          "12–27",
+          "Spell scaling and proactive mana cost reduction."
         ],
         [
-          "26–40",
-          "Build toward spell-side lightning, shock magnitude/chance, ES recharge and mana recovery. No accuracy, attack speed, melee, or quarterstaff-specific investment."
+          "28–41",
+          "Ailment/stun thresholds, shock and damage against shocked enemies."
         ],
         [
-          "41–55",
-          "Increase ES/evasion, recharge and ailment defenses; add spell cast speed only if sustained mana remains positive."
+          "42–59",
+          "Safer infusion pickup, ES, life recoup and recharge."
         ],
         [
-          "56–75",
-          "Finish defensive clusters and nearby jewel sockets only if good jewels exist. Begin crit branch only once crit chance and damage bonus beat noncrit setup."
+          "60–76",
+          "Curse protection, mana efficiency and remnant recovery. If mana is excellent, delay Efficient Casting or Arcane Remnants."
         ],
         [
-          "76+",
-          "Refine spell crit, gem-level scaling where available, mitigation and recovery. Reassess CI only after strong ES gear and a verified stun/ailment solution."
+          "77–88",
+          "Conditional crit conversion. Remove Controlled Destruction before investing; compare actual boss damage and mana first."
+        ],
+        [
+          "89–99",
+          "Shock scaling after reliable critical hits and shock on rares and bosses."
         ]
       ],
-      "passiveMilestones": [],
+      "passiveMilestones": [
+        {
+          "stage": "Act 1",
+          "summary": "Early mobility, cast speed and hybrid defenses.",
+          "firstPoint": 1,
+          "lastPoint": 11,
+          "plannedNodes": [
+            {
+              "point": 1,
+              "id": "10364",
+              "name": "Skill Speed",
+              "effect": "4% increased Skill Speed",
+              "choice": null,
+              "goal": "Flow Like Water",
+              "connectedFrom": "44683",
+              "connectedFromName": "Monk start",
+              "notable": false
+            },
+            {
+              "point": 2,
+              "id": "55342",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Flow Like Water",
+              "connectedFrom": "10364",
+              "connectedFromName": "Skill Speed",
+              "notable": false
+            },
+            {
+              "point": 3,
+              "id": "17248",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Flow Like Water",
+              "connectedFrom": "55342",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 4,
+              "id": "53960",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Flow Like Water",
+              "connectedFrom": "17248",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 5,
+              "id": "49220",
+              "name": "Flow Like Water",
+              "effect": "8% increased Attack and Cast Speed; +5 to Dexterity and Intelligence",
+              "choice": null,
+              "goal": "Flow Like Water",
+              "connectedFrom": "53960",
+              "connectedFromName": "Attribute",
+              "notable": true
+            },
+            {
+              "point": 6,
+              "id": "21336",
+              "name": "Evasion and Energy Shield",
+              "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Step Like Mist",
+              "connectedFrom": "49220",
+              "connectedFromName": "Flow Like Water",
+              "notable": false
+            },
+            {
+              "point": 7,
+              "id": "62984",
+              "name": "Mindful Awareness",
+              "effect": "24% increased Evasion Rating; 24% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Step Like Mist",
+              "connectedFrom": "21336",
+              "connectedFromName": "Evasion and Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 8,
+              "id": "15975",
+              "name": "Evasion and Energy Shield",
+              "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Step Like Mist",
+              "connectedFrom": "62984",
+              "connectedFromName": "Mindful Awareness",
+              "notable": false
+            },
+            {
+              "point": 9,
+              "id": "48198",
+              "name": "Step Like Mist",
+              "effect": "4% increased Movement Speed; 15% increased Mana Regeneration Rate; +5 to Dexterity and Intelligence",
+              "choice": null,
+              "goal": "Step Like Mist",
+              "connectedFrom": "15975",
+              "connectedFromName": "Evasion and Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 10,
+              "id": "36778",
+              "name": "Shock Chance",
+              "effect": "15% increased chance to Shock",
+              "choice": null,
+              "goal": "Essence of the Storm",
+              "connectedFrom": "49220",
+              "connectedFromName": "Flow Like Water",
+              "notable": false
+            },
+            {
+              "point": 11,
+              "id": "36479",
+              "name": "Essence of the Storm",
+              "effect": "Gain 5% of Damage as Extra Lightning Damage; 30% increased chance to Shock",
+              "choice": null,
+              "goal": "Essence of the Storm",
+              "connectedFrom": "36778",
+              "connectedFromName": "Shock Chance",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 1–2",
+          "summary": "Spell scaling and proactive mana cost reduction.",
+          "firstPoint": 12,
+          "lastPoint": 27,
+          "plannedNodes": [
+            {
+              "point": 12,
+              "id": "30555",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Raw Power",
+              "connectedFrom": "53960",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 13,
+              "id": "4203",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Raw Power",
+              "connectedFrom": "30555",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 14,
+              "id": "42736",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Raw Power",
+              "connectedFrom": "4203",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 15,
+              "id": "60685",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Raw Power",
+              "connectedFrom": "42736",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 16,
+              "id": "2254",
+              "name": "Pure Energy",
+              "effect": "30% increased maximum Energy Shield; +10 to Intelligence",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "60685",
+              "connectedFromName": "Attribute",
+              "notable": true
+            },
+            {
+              "point": 17,
+              "id": "13769",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 18,
+              "id": "59636",
+              "name": "Open Mind",
+              "effect": "25% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "13769",
+              "connectedFromName": "Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 19,
+              "id": "3242",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "59636",
+              "connectedFromName": "Open Mind",
+              "notable": false
+            },
+            {
+              "point": 20,
+              "id": "51184",
+              "name": "Raw Power",
+              "effect": "20% increased Spell Damage; +10 to Intelligence",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "3242",
+              "connectedFromName": "Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 21,
+              "id": "8975",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "53960",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 22,
+              "id": "61196",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "8975",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 23,
+              "id": "56045",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "61196",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 24,
+              "id": "11604",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "56045",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 25,
+              "id": "29408",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "11604",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 26,
+              "id": "31888",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "29408",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": false
+            },
+            {
+              "point": 27,
+              "id": "34300",
+              "name": "Conservative Casting",
+              "effect": "20% increased Mana Regeneration Rate; 15% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "31888",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 2–3",
+          "summary": "Ailment/stun thresholds, shock and damage against shocked enemies.",
+          "firstPoint": 28,
+          "lastPoint": 41,
+          "plannedNodes": [
+            {
+              "point": 28,
+              "id": "14666",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 29,
+              "id": "9642",
+              "name": "Dampening Shield",
+              "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "14666",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 30,
+              "id": "58329",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Alternating Current",
+              "connectedFrom": "61196",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 31,
+              "id": "31950",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Alternating Current",
+              "connectedFrom": "58329",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 32,
+              "id": "7405",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "31950",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 33,
+              "id": "4850",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "7405",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 34,
+              "id": "35503",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "4850",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 35,
+              "id": "23764",
+              "name": "Alternating Current",
+              "effect": "25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently; 20% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "35503",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 36,
+              "id": "8569",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Echoing Thunder",
+              "connectedFrom": "31950",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 37,
+              "id": "55507",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Thunder",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 38,
+              "id": "22359",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Thunder",
+              "connectedFrom": "55507",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 39,
+              "id": "35760",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Thunder",
+              "connectedFrom": "22359",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 40,
+              "id": "9141",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Thunder",
+              "connectedFrom": "35760",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 41,
+              "id": "5703",
+              "name": "Echoing Thunder",
+              "effect": "30% increased Elemental Damage if you've Shocked an Enemy Recently",
+              "choice": null,
+              "goal": "Echoing Thunder",
+              "connectedFrom": "9141",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 3–4",
+          "summary": "Safer infusion pickup, ES, life recoup and recharge.",
+          "firstPoint": 42,
+          "lastPoint": 59,
+          "plannedNodes": [
+            {
+              "point": 42,
+              "id": "46034",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Remnant Attraction",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 43,
+              "id": "41029",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Remnant Attraction",
+              "connectedFrom": "46034",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 44,
+              "id": "25557",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Remnant Attraction",
+              "connectedFrom": "41029",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 45,
+              "id": "4059",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Remnant Attraction",
+              "connectedFrom": "25557",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 46,
+              "id": "18744",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Remnant Attraction",
+              "connectedFrom": "4059",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 47,
+              "id": "60324",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Remnant Attraction",
+              "connectedFrom": "18744",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": false
+            },
+            {
+              "point": 48,
+              "id": "1506",
+              "name": "Remnant Attraction",
+              "effect": "10% chance to create an additional Remnant; Remnants can be collected from 50% further away",
+              "choice": null,
+              "goal": "Remnant Attraction",
+              "connectedFrom": "60324",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": true
+            },
+            {
+              "point": 49,
+              "id": "47177",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Insightfulness",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 50,
+              "id": "11672",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Insightfulness",
+              "connectedFrom": "47177",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 51,
+              "id": "48030",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 52,
+              "id": "41372",
+              "name": "Energy Shield and Mana Regeneration",
+              "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "48030",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 53,
+              "id": "6715",
+              "name": "Energy Shield and Mana Regeneration",
+              "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "41372",
+              "connectedFromName": "Energy Shield and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 54,
+              "id": "116",
+              "name": "Insightfulness",
+              "effect": "18% increased maximum Energy Shield; 12% increased Mana Regeneration Rate; 6% increased Intelligence",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "6715",
+              "connectedFromName": "Energy Shield and Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 55,
+              "id": "59603",
+              "name": "Life Recoup",
+              "effect": "3% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "4203",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 56,
+              "id": "62159",
+              "name": "Life Recoup",
+              "effect": "3% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "59603",
+              "connectedFromName": "Life Recoup",
+              "notable": false
+            },
+            {
+              "point": 57,
+              "id": "57110",
+              "name": "Infused Flesh",
+              "effect": "+20 to maximum Life; 8% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "62159",
+              "connectedFromName": "Life Recoup",
+              "notable": true
+            },
+            {
+              "point": 58,
+              "id": "4748",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 59,
+              "id": "17973",
+              "name": "Rapid Recharge",
+              "effect": "12% increased Energy Shield Recharge Rate; 12% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "4748",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 4 / interludes",
+          "summary": "Curse protection, mana efficiency and remnant recovery. If mana is excellent, delay Efficient Casting or Arcane Remnants.",
+          "firstPoint": 60,
+          "lastPoint": 76,
+          "plannedNodes": [
+            {
+              "point": 60,
+              "id": "24165",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Inner Faith",
+              "connectedFrom": "25557",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 61,
+              "id": "8908",
+              "name": "Evasion and Energy Shield",
+              "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Inner Faith",
+              "connectedFrom": "24165",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 62,
+              "id": "13711",
+              "name": "Evasion and Energy Shield",
+              "effect": "12% increased Evasion Rating; 12% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Inner Faith",
+              "connectedFrom": "8908",
+              "connectedFromName": "Evasion and Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 63,
+              "id": "30562",
+              "name": "Inner Faith",
+              "effect": "20% increased Evasion Rating; 20% increased maximum Energy Shield; 25% reduced effect of Curses on you",
+              "choice": null,
+              "goal": "Inner Faith",
+              "connectedFrom": "13711",
+              "connectedFromName": "Evasion and Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 64,
+              "id": "65393",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 65,
+              "id": "2732",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "65393",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": false
+            },
+            {
+              "point": 66,
+              "id": "16790",
+              "name": "Efficient Casting",
+              "effect": "15% increased Mana Regeneration Rate; 20% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "2732",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": true
+            },
+            {
+              "point": 67,
+              "id": "40783",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Arcane Remnants",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 68,
+              "id": "63009",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Arcane Remnants",
+              "connectedFrom": "40783",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 69,
+              "id": "37593",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Arcane Remnants",
+              "connectedFrom": "63009",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": false
+            },
+            {
+              "point": 70,
+              "id": "46124",
+              "name": "Arcane Remnants",
+              "effect": "Recover 3% of Maximum Mana when you collect a Remnant",
+              "choice": null,
+              "goal": "Arcane Remnants",
+              "connectedFrom": "37593",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": true
+            },
+            {
+              "point": 71,
+              "id": "57710",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Empowering Remnants",
+              "connectedFrom": "40783",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 72,
+              "id": "8616",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Empowering Remnants",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 73,
+              "id": "46819",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Empowering Remnants",
+              "connectedFrom": "8616",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 74,
+              "id": "13909",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Empowering Remnants",
+              "connectedFrom": "46819",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 75,
+              "id": "62679",
+              "name": "Remnant Pickup Range",
+              "effect": "Remnants can be collected from 20% further away",
+              "choice": null,
+              "goal": "Empowering Remnants",
+              "connectedFrom": "13909",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": false
+            },
+            {
+              "point": 76,
+              "id": "40985",
+              "name": "Empowering Remnants",
+              "effect": "15% chance for Remnants you create to grant their effects twice",
+              "choice": null,
+              "goal": "Empowering Remnants",
+              "connectedFrom": "62679",
+              "connectedFromName": "Remnant Pickup Range",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Late campaign / early maps",
+          "summary": "Conditional crit conversion. Remove Controlled Destruction before investing; compare actual boss damage and mana first.",
+          "firstPoint": 77,
+          "lastPoint": 88,
+          "plannedNodes": [
+            {
+              "point": 77,
+              "id": "15618",
+              "name": "Spell Critical Damage",
+              "effect": "15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 78,
+              "id": "32404",
+              "name": "Spell Critical Chance",
+              "effect": "10% increased Critical Hit Chance for Spells",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "15618",
+              "connectedFromName": "Spell Critical Damage",
+              "notable": false
+            },
+            {
+              "point": 79,
+              "id": "5501",
+              "name": "Critical Overload",
+              "effect": "15% increased Critical Hit Chance for Spells; 15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "32404",
+              "connectedFromName": "Spell Critical Chance",
+              "notable": true
+            },
+            {
+              "point": 80,
+              "id": "3472",
+              "name": "Spell Critical Chance",
+              "effect": "10% increased Critical Hit Chance for Spells",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "46819",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 81,
+              "id": "56640",
+              "name": "Spell Critical Damage",
+              "effect": "15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "3472",
+              "connectedFromName": "Spell Critical Chance",
+              "notable": false
+            },
+            {
+              "point": 82,
+              "id": "10398",
+              "name": "Sudden Escalation",
+              "effect": "16% increased Critical Hit Chance for Spells; 8% increased Cast Speed if you've dealt a Critical Hit Recently",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "56640",
+              "connectedFromName": "Spell Critical Damage",
+              "notable": true
+            },
+            {
+              "point": 83,
+              "id": "40760",
+              "name": "Critical Chance",
+              "effect": "10% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "47177",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 84,
+              "id": "21779",
+              "name": "Critical Damage",
+              "effect": "15% increased Critical Damage Bonus",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "40760",
+              "connectedFromName": "Critical Chance",
+              "notable": false
+            },
+            {
+              "point": 85,
+              "id": "57204",
+              "name": "Critical Exploit",
+              "effect": "25% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "21779",
+              "connectedFromName": "Critical Damage",
+              "notable": true
+            },
+            {
+              "point": 86,
+              "id": "13419",
+              "name": "Critical Damage",
+              "effect": "15% increased Critical Damage Bonus",
+              "choice": null,
+              "goal": "Moment of Truth",
+              "connectedFrom": "61196",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 87,
+              "id": "630",
+              "name": "Critical Damage",
+              "effect": "15% increased Critical Damage Bonus",
+              "choice": null,
+              "goal": "Moment of Truth",
+              "connectedFrom": "13419",
+              "connectedFromName": "Critical Damage",
+              "notable": false
+            },
+            {
+              "point": 88,
+              "id": "17548",
+              "name": "Moment of Truth",
+              "effect": "25% increased Critical Damage Bonus if you've dealt a Non-Critical Hit Recently; 15% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Moment of Truth",
+              "connectedFrom": "630",
+              "connectedFromName": "Critical Damage",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Early maps extension",
+          "summary": "Shock scaling after reliable critical hits and shock on rares and bosses.",
+          "firstPoint": 89,
+          "lastPoint": 99,
+          "plannedNodes": [
+            {
+              "point": 89,
+              "id": "24647",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Harmonic Generator",
+              "connectedFrom": "56045",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 90,
+              "id": "43691",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Harmonic Generator",
+              "connectedFrom": "24647",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 91,
+              "id": "21746",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Harmonic Generator",
+              "connectedFrom": "43691",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 92,
+              "id": "32701",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Harmonic Generator",
+              "connectedFrom": "21746",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 93,
+              "id": "26598",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Harmonic Generator",
+              "connectedFrom": "32701",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 94,
+              "id": "54176",
+              "name": "Shock Chance",
+              "effect": "15% increased chance to Shock",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "26598",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 95,
+              "id": "55463",
+              "name": "Shock Chance",
+              "effect": "15% increased chance to Shock",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "54176",
+              "connectedFromName": "Shock Chance",
+              "notable": false
+            },
+            {
+              "point": 96,
+              "id": "27875",
+              "name": "General Electric",
+              "effect": "40% increased chance to Shock; 5% increased Attack and Cast Speed with Lightning Skills",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "55463",
+              "connectedFromName": "Shock Chance",
+              "notable": true
+            },
+            {
+              "point": 97,
+              "id": "23905",
+              "name": "Shock Effect",
+              "effect": "15% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "27875",
+              "connectedFromName": "General Electric",
+              "notable": false
+            },
+            {
+              "point": 98,
+              "id": "1953",
+              "name": "Shock Effect",
+              "effect": "15% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "23905",
+              "connectedFromName": "Shock Effect",
+              "notable": false
+            },
+            {
+              "point": 99,
+              "id": "40480",
+              "name": "Harmonic Generator",
+              "effect": "15% increased Critical Hit Chance against Shocked Enemies; 40% increased Magnitude of Shock you inflict with Critical Hits",
+              "choice": null,
+              "goal": "Harmonic Generator",
+              "connectedFrom": "1953",
+              "connectedFromName": "Shock Effect",
+              "notable": true
+            }
+          ]
+        }
+      ],
       "gems": [
         [
           "Spark · temporary",
@@ -20104,7 +21257,15 @@
       ],
       "rotation": "Orb of Storms → Conductivity → Arc; collect Lightning Infusion only when safe, keep casting uninfused between remnants; move during telegraphs. Use Spark before Arc.",
       "mana": "Track actual cost per cast × sustained casts per second versus regeneration. If deficit: mana regen gear/passives, mana flask, Efficiency support; reduce cast speed or expensive supports before adding crit.",
-      "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found."
+      "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found.",
+      "campaignPoints": 76,
+      "totalPoints": 99,
+      "critTransitionPoint": 77,
+      "passiveNotes": [
+        "Act labels approximate; spend points as earned.",
+        "Default Intelligence; adjust for actual requirements.",
+        "Crit conditional; weapon-set and ascendancy points separate. No CI or accuracy investment. Jewel sockets conditional."
+      ]
     }
   }
 }
