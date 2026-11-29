@@ -19931,7 +19931,9 @@
         "https://poe2db.tw/us/Invoker",
         "https://poe2db.tw/us/Lightning_Warp",
         "https://poe2db.tw/us/Elemental_Weakness",
-        "https://poe2db.tw/us/Ghost_Dance"
+        "https://poe2db.tw/us/Ghost_Dance",
+        "https://poe2db.tw/us/Frost_Bomb",
+        "https://poe2db.tw/us/Potent_Exposure"
       ],
       "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
       "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
@@ -19947,7 +19949,11 @@
           "src/Data/Skills/sup_dex.lua",
           "src/Data/Skills/sup_str.lua"
         ],
-        "status": "All listed cuttable skills/supports positive tier; type compatibility reviewed against skill definitions. Live infusion repetition, remnant replacement, actual mana and Spirit thresholds not playtested."
+        "status": "All listed cuttable skills/supports positive tier; type compatibility reviewed against skill definitions. Live infusion repetition, remnant replacement, actual mana and Spirit thresholds not playtested.",
+        "frostBomb": {
+          "verified": "PoB 0_5 Gems.lua and act_int.lua, sup_int.lua, sup_str.lua",
+          "notes": "Cuttable T1 Int gem; Potent Exposure T2 Int, Magnified Area I and Rapid Casting I T1 Int, Efficiency I and Prolonged Duration I T1 Str; compatible by skill types. Pulse stacking and duration support interactions not playtested."
+        }
       }
     },
     "progress": {
@@ -19962,15 +19968,15 @@
       "campaign": [
         [
           "Act 1 · before Arc",
-          "Spark from first uncut skill gem; use any spell wand or caster staff. Add Flame Wall and Orb of Storms as available; retire Flame Wall after Arc to avoid consuming its Lightning Infusions. Keep moving; don't stand in melee to collect remnants. Cut Arc with first tier 5 gem at level 14 and 28 Int. Keep Spark only if useful for tight-room bosses."
+          "Spark from first uncut skill gem; use any spell wand or caster staff. Cut Frost Bomb second for permanent Elemental Exposure and Cold Infusions for Spark; optional Flame Wall third, Orb of Storms at T3; retire Flame Wall after Arc to avoid consuming its Lightning Infusions. Keep moving; don't stand in melee to collect remnants. Cut Arc with first tier 5 gem at level 14 and 28 Int. Keep Spark only if useful for tight-room bosses."
         ],
         [
           "Act 2",
-          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Elemental Weakness at T7 (level 22); keep it manual. Lightning Warp is an optional cull, not an escape. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots."
+          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Elemental Weakness at T7 (level 22); keep it manual. Lightning Warp is an optional cull, not an escape. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots. Keep Frost Bomb leveled and add Potent Exposure (T2) when available."
         ],
         [
           "Act 3",
-          "First lesser jeweller goes to Arc. Add Lightning Penetration or Rapid Casting I according to mana and boss performance. Use Orb of Storms on bosses, collect remnants when safe. Activate Ghost Dance at 30 Spirit (T4, level 10); add Clarity I only with spare 10 Spirit. Prioritize ES recovery and resistance caps. Consider Lightning Warp for safe culls, never warp blindly."
+          "First lesser jeweller goes to Arc. Add Lightning Penetration or Rapid Casting I according to mana and boss performance. Use Frost Bomb and Orb of Storms on bosses, collect remnants when safe. Activate Ghost Dance at 30 Spirit (T4, level 10); add Clarity I only with spare 10 Spirit. Prioritize ES recovery and resistance caps. Consider Lightning Warp for safe culls, never warp blindly."
         ],
         [
           "Act 4",
@@ -21170,6 +21176,12 @@
           "Use until Arc is cut; keep only if useful for enclosed boss arenas. Spark consumes Cold Infusion, not Lightning."
         ],
         [
+          "Frost Bomb",
+          "blue",
+          "Magnified Area I (T1; first T1; easier pulse coverage) · Rapid Casting I (T1; second T1; faster placement) · Potent Exposure (T2; priority T2; replace Rapid Casting I initially; 20% increased exposure effect) · Efficiency I (T1; optional mana alternative) · Prolonged Duration I (T1; optional later test; longer pulsing but delays detonation)",
+          "Cut immediately after Spark, before Flame Wall. Pulses apply 20% initial Elemental Exposure, +2 percentage points per pulse up to 50% base cap; exposure lasts 8 seconds. Six-second cooldown. Detonation produces Cold Infusion for Spark. Keep gem level current: exposure has an enemy-level limit. Default two sockets after T2: Magnified Area I + Potent Exposure; Rapid Casting I is an alternative or later third socket if worthwhile. First lesser jeweller still goes to Arc. Exposure sources do not add together; use the strongest applicable source. Do not assume maximum exposure uptime on moving bosses. Unleash is incompatible with this cooldown skill."
+        ],
+        [
           "Flame Wall",
           "blue",
           "",
@@ -21178,8 +21190,8 @@
         [
           "Orb of Storms",
           "blue",
-          "Overabundance I (T1; first; +1 limit, 50% less duration) · Unleash (T1; second; test simultaneous orb creation) · Lightning Exposure (T4; T4 boss utility; requires shock) · Shock Conduction (T2; optional clear; not single-target priority)",
-          "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested."
+          "Overabundance I (T1; first; +1 limit, 50% less duration) · Unleash (T1; second; test simultaneous orb creation) · Shock Conduction (T2; optional clear; not single-target priority)",
+          "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested. Frost Bomb is the primary exposure source; Lightning Exposure support is only a fallback if Frost Bomb is not being used."
         ],
         [
           "Arc",
@@ -21276,7 +21288,7 @@
         "Verify defensive Spirit and ascendancy choices",
         "Confirm safe T1 mapping with actual PoB"
       ],
-      "rotation": "Orb of Storms → Elemental Weakness → Arc; collect Lightning Infusion only when safe; keep casting uninfused between remnants. Use Spark + Flame Wall before Arc, then retire Flame Wall.",
+      "rotation": "Frost Bomb → Orb of Storms → Elemental Weakness (once unlocked) → Arc; refresh exposure and curse as needed, collect Lightning Infusions only when safe. Before Arc, use Frost Bomb → Spark (Cold Infusion) with optional Flame Wall; retire Flame Wall after Arc.",
       "mana": "Track actual cost per cast × sustained casts per second versus regeneration. If deficit: mana regen gear/passives, mana flask, Efficiency support; reduce cast speed or expensive supports before adding crit.",
       "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found.",
       "campaignPoints": 76,
@@ -21340,6 +21352,81 @@
           "notes": "Use until Arc is cut; keep only if useful for enclosed boss arenas. Spark consumes Cold Infusion, not Lightning."
         },
         {
+          "stage": "Level 1 · permanent exposure utility",
+          "name": "Frost Bomb",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "role": "first T1; easier pulse coverage",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Rapid Casting I",
+              "role": "second T1; faster placement",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Potent Exposure",
+              "role": "priority T2; replace Rapid Casting I initially; 20% increased exposure effect",
+              "tier": 2,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Efficiency I",
+              "role": "optional mana alternative",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Prolonged Duration I",
+              "role": "optional later test; longer pulsing but delays detonation",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Cut immediately after Spark, before Flame Wall. Pulses apply 20% initial Elemental Exposure, +2 percentage points per pulse up to 50% base cap; exposure lasts 8 seconds. Six-second cooldown. Detonation produces Cold Infusion for Spark. Keep gem level current: exposure has an enemy-level limit. Default two sockets after T2: Magnified Area I + Potent Exposure; Rapid Casting I is an alternative or later third socket if worthwhile. First lesser jeweller still goes to Arc. Exposure sources do not add together; use the strongest applicable source. Do not assume maximum exposure uptime on moving bosses. Unleash is incompatible with this cooldown skill."
+        },
+        {
           "stage": "Beach · early combo",
           "name": "Flame Wall",
           "tier": 1,
@@ -21390,18 +21477,6 @@
               "type": "Support"
             },
             {
-              "name": "Lightning Exposure",
-              "role": "T4 boss utility; requires shock",
-              "tier": 4,
-              "color": "g",
-              "attr": [
-                0,
-                100,
-                0
-              ],
-              "type": "Support"
-            },
-            {
               "name": "Shock Conduction",
               "role": "optional clear; not single-target priority",
               "tier": 2,
@@ -21414,7 +21489,7 @@
               "type": "Support"
             }
           ],
-          "notes": "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested."
+          "notes": "Base duration 12 seconds; Overabundance I halves it to 6 seconds and raises limit to 2. Let orbs expire and safely collect remnants. Do not assume replacing an orb generates a remnant. Unleash is compatible but actual remnant output must be tested. Frost Bomb is the primary exposure source; Lightning Exposure support is only a fallback if Frost Bomb is not being used."
         },
         {
           "stage": "Level 14 · MAIN · first lesser jeweller",
@@ -21699,7 +21774,7 @@
         }
       ],
       "gemCuttingOrder": [
-        "T1 Spark, then Flame Wall; first supports Controlled Destruction and Rapid Casting I if available.",
+        "T1 Spark first, Frost Bomb second, Flame Wall optional third. Frost Bomb: Magnified Area I + Rapid Casting I initially; replace Rapid Casting I with Potent Exposure when a T2 support is available.",
         "T3 Orb of Storms; Overabundance I first, Unleash when available.",
         "T4 Spirit: Ghost Dance first; do not add Clarity until spare Spirit.",
         "T5 Arc: Controlled Destruction + Unleash (Efficiency I instead if mana poor). Transfer supports from Spark if needed. First lesser jeweller goes to Arc.",
