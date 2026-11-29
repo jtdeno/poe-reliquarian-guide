@@ -19908,5 +19908,203 @@
       "preservedInDashboard": true
     }
   },
-  "activePoE2Build": "stormforged"
+  "activePoE2Build": "thunderweaver",
+  "thunderweaver": {
+    "format": "poe2-thunderweaver-plan-v1",
+    "publishedAt": "2026-11-29",
+    "character": {
+      "label": "Thunderweaver Invoker",
+      "class": "Monk",
+      "plannedAscendancy": "Invoker",
+      "ascendancy": null,
+      "level": null,
+      "act": null,
+      "status": "planned",
+      "league": "HCSSF Forbidden Rites"
+    },
+    "source": {
+      "treeVersion": "0_5",
+      "routeValidation": "Unverified: full matching tree export exceeds connector size; no exact IDs or adjacency claimed.",
+      "references": [
+        "https://poe2db.tw/us/Arc",
+        "https://poe2db.tw/us/Orb_of_Storms",
+        "https://poe2db.tw/us/Invoker",
+        "https://poe2db.tw/us/Lightning_Warp"
+      ]
+    },
+    "progress": {
+      "completedPassiveIds": [],
+      "completedTaskIds": [],
+      "allocatedPassivePoints": null,
+      "ascendancyPoints": null
+    },
+    "plan": {
+      "mainSkill": "Arc",
+      "weapon": "Wand + focus / caster staff",
+      "campaign": [
+        [
+          "Act 1 · before Arc",
+          "Spark from first uncut skill gem; use any spell wand or caster staff. Add Flame Wall and Orb of Storms as available. Keep moving; don't stand in melee to collect remnants. Cut Arc with first tier 5 gem at level 14 and 28 Int. Keep Spark only if useful for tight-room bosses."
+        ],
+        [
+          "Act 2",
+          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Conductivity and a movement skill when unlocked. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots."
+        ],
+        [
+          "Act 3",
+          "First lesser jeweller goes to Arc. Add Lightning Penetration or Rapid Casting I according to mana and boss performance. Use Orb of Storms on bosses, collect remnants when safe. Add defensive Spirit skill; prioritize ES recovery and resistance caps. Consider Lightning Warp for safe culls, never warp blindly."
+        ],
+        [
+          "Act 4",
+          "Upgrade Arc gem and weapon; cap elemental resists at 75%, build positive chaos resistance. Add a second defensive layer and mana regeneration. Do not commit to critical scaling until gear/tree justify removing Controlled Destruction."
+        ],
+        [
+          "Interludes / end of campaign",
+          "Complete permanent rewards and safe trials; target 75% elemental resistances after penalties, positive chaos resistance, roughly 2,000 life+ES combined as a provisional floor, preferably more, and dependable recovery. No CI transition on weak gear."
+        ],
+        [
+          "Early maps",
+          "Start normal or lightly rolled T1 maps. Avoid reduced recovery, resistance penalties, dangerous extra damage, crit, and ailment combinations. Scale gem levels, ES, shock and mana; test sustained uninfused boss DPS before escalating."
+        ]
+      ],
+      "passivePriorities": [
+        [
+          "1–12",
+          "From Monk start take generic elemental/spell damage rather than attack/quarterstaff branches; route toward lightning and ES. Intelligence on travel nodes as needed."
+        ],
+        [
+          "13–25",
+          "Finish efficient generic lightning or spell damage cluster; take nearby ES/evasion and mana regeneration. Prefer defenses if bosses are threatening."
+        ],
+        [
+          "26–40",
+          "Build toward spell-side lightning, shock magnitude/chance, ES recharge and mana recovery. No accuracy, attack speed, melee, or quarterstaff-specific investment."
+        ],
+        [
+          "41–55",
+          "Increase ES/evasion, recharge and ailment defenses; add spell cast speed only if sustained mana remains positive."
+        ],
+        [
+          "56–75",
+          "Finish defensive clusters and nearby jewel sockets only if good jewels exist. Begin crit branch only once crit chance and damage bonus beat noncrit setup."
+        ],
+        [
+          "76+",
+          "Refine spell crit, gem-level scaling where available, mitigation and recovery. Reassess CI only after strong ES gear and a verified stun/ailment solution."
+        ]
+      ],
+      "passiveMilestones": [],
+      "gems": [
+        [
+          "Spark · temporary",
+          "blue",
+          "Controlled Destruction (T1) · Rapid Casting I (if available)",
+          "Before Arc; remove when Arc handles encounters."
+        ],
+        [
+          "Arc · main",
+          "blue",
+          "Controlled Destruction (T1) · Unleash (T1) → Lightning Penetration (T2) → Rapid Casting I/II or Efficiency I as needed",
+          "First lesser jeweller; remove Controlled Destruction before crit transition. Avoid stacking penetration for crits that ignore positive resistance. Later test Lightning Mastery (T5), Deliberation (T3) only if safe."
+        ],
+        [
+          "Orb of Storms · infusion",
+          "blue",
+          "Overabundance I (if compatible/available) · Shock Conduction (T2)",
+          "Place near boss, cast from safe range, collect remnant on expiry; test replacement timing rather than assuming it generates remnants."
+        ],
+        [
+          "Conductivity · boss curse",
+          "blue",
+          "Heightened Curse / area support if available and compatible",
+          "Manual cast before damage; do not reserve Spirit for Blasphemy until affordable."
+        ],
+        [
+          "Lightning Warp · optional",
+          "blue",
+          "Efficiency I if compatible",
+          "Use for safe culls and infusion, not as mandatory boss movement."
+        ],
+        [
+          "Flame Wall · early",
+          "blue",
+          "Optional duration support",
+          "Spark leveling only; drop once Arc is main unless another skill benefits."
+        ],
+        [
+          "Discipline / defensive Spirit",
+          "blue",
+          "Clarity if compatible and Spirit permits",
+          "Select a self-benefiting defensive persistent skill from available gems; do not assume Discipline grants self ES. Prefer Ghost Dance on hybrid evasion/ES if available."
+        ],
+        [
+          "Ghost Dance · preferred defensive Spirit",
+          "green",
+          "Clarity or other compatible utility if affordable",
+          "Prioritize over offensive reservation; check current Spirit requirements."
+        ]
+      ],
+      "gear": [
+        [
+          "Weapon",
+          "Wand + focus default; caster staff if substantially stronger. +levels to lightning/spell skills, spell/lightning damage, cast speed, mana regen. Ignore local attack damage and accuracy."
+        ],
+        [
+          "Body armour",
+          "Evasion/ES hybrid by default; high ES base acceptable if better survival. High base defenses important for Invoker Spirit scaling."
+        ],
+        [
+          "Helmet / gloves / boots",
+          "Evasion/ES or ES, life, resistances, flat ES, movement speed on boots. Use strongest actual defensive item, not base label."
+        ],
+        [
+          "Jewellery",
+          "Life, resistances, mana/regen, spell or lightning damage; +spell skill levels on eligible slots; chaos resistance. Crit only later."
+        ],
+        [
+          "Belt / charms",
+          "Life, resists, flask modifiers and relevant freeze/stun/poison protection; choose based on current threats."
+        ],
+        [
+          "Flasks / crafting",
+          "Current-tier life and mana flasks; prefer dependable recovery. Check vendors at level-up; augment/transmute strong bases, regal good two-mod rares and exalt only worthwhile items. Use resistance runes to cover urgent gaps."
+        ]
+      ],
+      "ascendancy": [
+        [
+          "1st trial",
+          "I am the Thunder...",
+          "Generic extra lightning damage; helps spell damage without weapon dependency."
+        ],
+        [
+          "2nd trial",
+          "Lead me through Grace...",
+          "Choose once equipped body armour yields useful Spirit; compare current Spirit before committing."
+        ],
+        [
+          "3rd trial",
+          "Faith is a Choice",
+          "Meditate as an optional pre-fight ES buffer; never channel under threat."
+        ],
+        [
+          "4th trial",
+          "Sunder my Enemies...",
+          "Only prioritize once crit setup is established. If weak crit, reconsider order with actual snapshot. Exact ascendancy connection order to verify in game."
+        ]
+      ],
+      "checklist": [
+        "Reach level 14 and cut Arc",
+        "Acquire Orb of Storms and verify infusion loop",
+        "First lesser jeweller on Arc",
+        "Upgrade life/mana flasks and movement boots",
+        "Cap elemental resists before maps",
+        "Establish sustainable boss mana",
+        "Verify defensive Spirit and ascendancy choices",
+        "Confirm safe T1 mapping with actual PoB"
+      ],
+      "rotation": "Orb of Storms → Conductivity → Arc; collect Lightning Infusion only when safe, keep casting uninfused between remnants; move during telegraphs. Use Spark before Arc.",
+      "mana": "Track actual cost per cast × sustained casts per second versus regeneration. If deficit: mana regen gear/passives, mana flask, Efficiency support; reduce cast speed or expensive supports before adding crit.",
+      "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found."
+    }
+  }
 }
