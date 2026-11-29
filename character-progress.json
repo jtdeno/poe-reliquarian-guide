@@ -19917,9 +19917,9 @@
       "class": "Monk",
       "plannedAscendancy": "Invoker",
       "ascendancy": null,
-      "level": null,
-      "act": null,
-      "status": "planned",
+      "level": 15,
+      "act": 2,
+      "status": "active",
       "league": "HCSSF Forbidden Rites"
     },
     "source": {
@@ -19933,7 +19933,9 @@
         "https://poe2db.tw/us/Elemental_Weakness",
         "https://poe2db.tw/us/Ghost_Dance",
         "https://poe2db.tw/us/Frost_Bomb",
-        "https://poe2db.tw/us/Potent_Exposure"
+        "https://poe2db.tw/us/Potent_Exposure",
+        "https://poe2db.tw/us/Thunderstorm",
+        "https://poe2db.tw/us/Lightning_Penetration"
       ],
       "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
       "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
@@ -19954,13 +19956,39 @@
           "verified": "PoB 0_5 Gems.lua and act_int.lua, sup_int.lua, sup_str.lua",
           "notes": "Cuttable T1 Int gem; Potent Exposure T2 Int, Magnified Area I and Rapid Casting I T1 Int, Efficiency I and Prolonged Duration I T1 Str; compatible by skill types. Pulse stacking and duration support interactions not playtested."
         }
-      }
+      },
+      "kind": "Reviewed active PoB 0_5 export and player-reported Act 2",
+      "file": "ThunderweaverInvoker(1).xml",
+      "previousFile": "ThunderweaverInvoker.xml",
+      "reviewedAt": "2026-11-29",
+      "comparison": "Both exports have identical selected level, stats, active node IDs, equipment, skills and configuration. No progression between these two exports."
     },
     "progress": {
-      "completedPassiveIds": [],
+      "completedPassiveIds": [
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "49220",
+        "21336",
+        "62984",
+        "15975",
+        "48198",
+        "36778",
+        "36479",
+        "30555",
+        "4203",
+        "42736",
+        "60685",
+        "2254",
+        "13769"
+      ],
       "completedTaskIds": [],
-      "allocatedPassivePoints": null,
-      "ascendancyPoints": null
+      "allocatedPassivePoints": 17,
+      "ascendancyPoints": 0,
+      "exportedUnmappedIds": [
+        "52980"
+      ]
     },
     "plan": {
       "mainSkill": "Arc",
@@ -19972,7 +20000,7 @@
         ],
         [
           "Act 2",
-          "Arc + Controlled Destruction + Unleash initially; test Lightning Penetration as tier 2 becomes available. Add Elemental Weakness at T7 (level 22); keep it manual. Lightning Warp is an optional cull, not an escape. First trial only once defenses and boss damage are comfortable. Target 60–75% relevant elemental resists, upgraded flask and boots. Keep Frost Bomb leveled and add Potent Exposure (T2) when available."
+          "Level 15 damage checkpoint: Arc + Controlled Destruction + Unleash initially. Next T5 skill gem: Thunderstorm (17 Str/Int) + Magnified Area I + Prolonged Duration I as available. Use alongside Frost Bomb and Orb of Storms. First T2 Lightning Penetration on Arc (swap Unleash for bossing if no third socket); next Potent Exposure on Frost Bomb. Level 18 upgrade Arc to 6. At T7 level 22 add manual Elemental Weakness if mana allows. Finish Raw Power then Echoing Thunder route; prioritize mana/defense sooner if needed. Seek +1 lightning/spell wand, upgraded body and mana flask. First trial only once defenses and damage comfortable; confirm in-game relevant resistance and target 60–75%."
         ],
         [
           "Act 3",
@@ -19997,12 +20025,16 @@
           "Early mobility, cast speed and hybrid defenses."
         ],
         [
-          "12–27",
-          "Spell scaling and proactive mana cost reduction."
+          "12–20",
+          "Finish Raw Power via Open Mind; already at point 17."
         ],
         [
-          "28–41",
-          "Ailment/stun thresholds, shock and damage against shocked enemies."
+          "21–30",
+          "Travel directly to Echoing Thunder; 40% elemental damage from small nodes and 30% conditional notable."
+        ],
+        [
+          "31–41",
+          "Return to Conservative Casting, Dampening Shield and Alternating Current. If mana or survival becomes urgent, bring the relevant connected branch forward."
         ],
         [
           "42–59",
@@ -20010,11 +20042,11 @@
         ],
         [
           "60–76",
-          "Curse protection, mana efficiency and remnant recovery. If mana is excellent, delay Efficient Casting or Arcane Remnants."
+          "Curse protection, mana efficiency and remnant recovery."
         ],
         [
           "77–88",
-          "Conditional crit conversion. Remove Controlled Destruction before investing; compare actual boss damage and mana first."
+          "Remove Controlled Destruction before investing in crit; test actual boss damage."
         ],
         [
           "89–99",
@@ -20153,9 +20185,9 @@
         },
         {
           "stage": "Act 1–2",
-          "summary": "Spell scaling and proactive mana cost reduction.",
+          "summary": "Finish Raw Power via Open Mind; already at point 17.",
           "firstPoint": 12,
-          "lastPoint": 27,
+          "lastPoint": 20,
           "plannedNodes": [
             {
               "point": 12,
@@ -20255,7 +20287,15 @@
               "connectedFrom": "3242",
               "connectedFromName": "Mana Regeneration",
               "notable": true
-            },
+            }
+          ]
+        },
+        {
+          "stage": "Act 2 damage push",
+          "summary": "Travel directly to Echoing Thunder; 40% elemental damage from small nodes and 30% conditional notable.",
+          "firstPoint": 21,
+          "lastPoint": 30,
+          "plannedNodes": [
             {
               "point": 21,
               "id": "8975",
@@ -20280,91 +20320,6 @@
             },
             {
               "point": 23,
-              "id": "56045",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Dexterity or Strength for requirements",
-              "goal": "Conservative Casting",
-              "connectedFrom": "61196",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 24,
-              "id": "11604",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Dexterity or Strength for requirements",
-              "goal": "Conservative Casting",
-              "connectedFrom": "56045",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 25,
-              "id": "29408",
-              "name": "Mana Cost Efficiency",
-              "effect": "8% increased Mana Cost Efficiency",
-              "choice": null,
-              "goal": "Conservative Casting",
-              "connectedFrom": "11604",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 26,
-              "id": "31888",
-              "name": "Mana Cost Efficiency",
-              "effect": "8% increased Mana Cost Efficiency",
-              "choice": null,
-              "goal": "Conservative Casting",
-              "connectedFrom": "29408",
-              "connectedFromName": "Mana Cost Efficiency",
-              "notable": false
-            },
-            {
-              "point": 27,
-              "id": "34300",
-              "name": "Conservative Casting",
-              "effect": "20% increased Mana Regeneration Rate; 15% increased Mana Cost Efficiency",
-              "choice": null,
-              "goal": "Conservative Casting",
-              "connectedFrom": "31888",
-              "connectedFromName": "Mana Cost Efficiency",
-              "notable": true
-            }
-          ]
-        },
-        {
-          "stage": "Act 2–3",
-          "summary": "Ailment/stun thresholds, shock and damage against shocked enemies.",
-          "firstPoint": 28,
-          "lastPoint": 41,
-          "plannedNodes": [
-            {
-              "point": 28,
-              "id": "14666",
-              "name": "Stun and Ailment Threshold from Energy Shield",
-              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
-              "choice": null,
-              "goal": "Dampening Shield",
-              "connectedFrom": "2254",
-              "connectedFromName": "Pure Energy",
-              "notable": false
-            },
-            {
-              "point": 29,
-              "id": "9642",
-              "name": "Dampening Shield",
-              "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
-              "choice": null,
-              "goal": "Dampening Shield",
-              "connectedFrom": "14666",
-              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
-              "notable": true
-            },
-            {
-              "point": 30,
               "id": "58329",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20375,7 +20330,7 @@
               "notable": false
             },
             {
-              "point": 31,
+              "point": 24,
               "id": "31950",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20386,51 +20341,7 @@
               "notable": false
             },
             {
-              "point": 32,
-              "id": "7405",
-              "name": "Shock Effect and Mana Regeneration",
-              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
-              "choice": null,
-              "goal": "Alternating Current",
-              "connectedFrom": "31950",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 33,
-              "id": "4850",
-              "name": "Shock Effect and Mana Regeneration",
-              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
-              "choice": null,
-              "goal": "Alternating Current",
-              "connectedFrom": "7405",
-              "connectedFromName": "Shock Effect and Mana Regeneration",
-              "notable": false
-            },
-            {
-              "point": 34,
-              "id": "35503",
-              "name": "Shock Effect and Mana Regeneration",
-              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
-              "choice": null,
-              "goal": "Alternating Current",
-              "connectedFrom": "4850",
-              "connectedFromName": "Shock Effect and Mana Regeneration",
-              "notable": false
-            },
-            {
-              "point": 35,
-              "id": "23764",
-              "name": "Alternating Current",
-              "effect": "25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently; 20% increased Magnitude of Shock you inflict",
-              "choice": null,
-              "goal": "Alternating Current",
-              "connectedFrom": "35503",
-              "connectedFromName": "Shock Effect and Mana Regeneration",
-              "notable": true
-            },
-            {
-              "point": 36,
+              "point": 25,
               "id": "8569",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
@@ -20441,7 +20352,7 @@
               "notable": false
             },
             {
-              "point": 37,
+              "point": 26,
               "id": "55507",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20452,7 +20363,7 @@
               "notable": false
             },
             {
-              "point": 38,
+              "point": 27,
               "id": "22359",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20463,7 +20374,7 @@
               "notable": false
             },
             {
-              "point": 39,
+              "point": 28,
               "id": "35760",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20474,7 +20385,7 @@
               "notable": false
             },
             {
-              "point": 40,
+              "point": 29,
               "id": "9141",
               "name": "Elemental Damage",
               "effect": "10% increased Elemental Damage",
@@ -20485,7 +20396,7 @@
               "notable": false
             },
             {
-              "point": 41,
+              "point": 30,
               "id": "5703",
               "name": "Echoing Thunder",
               "effect": "30% increased Elemental Damage if you've Shocked an Enemy Recently",
@@ -20493,6 +20404,135 @@
               "goal": "Echoing Thunder",
               "connectedFrom": "9141",
               "connectedFromName": "Elemental Damage",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Act 2–3",
+          "summary": "Return to Conservative Casting, Dampening Shield and Alternating Current. If mana or survival becomes urgent, bring the relevant connected branch forward.",
+          "firstPoint": 31,
+          "lastPoint": 41,
+          "plannedNodes": [
+            {
+              "point": 31,
+              "id": "56045",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "61196",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 32,
+              "id": "11604",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Dexterity or Strength for requirements",
+              "goal": "Conservative Casting",
+              "connectedFrom": "56045",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 33,
+              "id": "29408",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "11604",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 34,
+              "id": "31888",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "29408",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": false
+            },
+            {
+              "point": 35,
+              "id": "34300",
+              "name": "Conservative Casting",
+              "effect": "20% increased Mana Regeneration Rate; 15% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Conservative Casting",
+              "connectedFrom": "31888",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": true
+            },
+            {
+              "point": 36,
+              "id": "14666",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 37,
+              "id": "9642",
+              "name": "Dampening Shield",
+              "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "14666",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 38,
+              "id": "7405",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "31950",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 39,
+              "id": "4850",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "7405",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 40,
+              "id": "35503",
+              "name": "Shock Effect and Mana Regeneration",
+              "effect": "6% increased Mana Regeneration Rate; 10% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "4850",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 41,
+              "id": "23764",
+              "name": "Alternating Current",
+              "effect": "25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently; 20% increased Magnitude of Shock you inflict",
+              "choice": null,
+              "goal": "Alternating Current",
+              "connectedFrom": "35503",
+              "connectedFromName": "Shock Effect and Mana Regeneration",
               "notable": true
             }
           ]
@@ -20704,8 +20744,8 @@
           ]
         },
         {
-          "stage": "Act 4 / interludes",
-          "summary": "Curse protection, mana efficiency and remnant recovery. If mana is excellent, delay Efficient Casting or Arcane Remnants.",
+          "stage": "End of campaign",
+          "summary": "Curse protection, mana efficiency and remnant recovery.",
           "firstPoint": 60,
           "lastPoint": 76,
           "plannedNodes": [
@@ -20899,8 +20939,8 @@
           ]
         },
         {
-          "stage": "Late campaign / early maps",
-          "summary": "Conditional crit conversion. Remove Controlled Destruction before investing; compare actual boss damage and mana first.",
+          "stage": "Conditional crit transition",
+          "summary": "Remove Controlled Destruction before investing in crit; test actual boss damage.",
           "firstPoint": 77,
           "lastPoint": 88,
           "plannedNodes": [
@@ -21196,8 +21236,14 @@
         [
           "Arc",
           "blue",
-          "Controlled Destruction (T1; first; noncrit only) · Unleash (T1; second; burst / +50% mana cost) · Lightning Penetration (T2; third socket; boss damage) · Efficiency I (T1; mana alternative; 30% less cost) · Rapid Casting I (T1; alternative / later socket) · Considered Casting (T2; optional T2 boss damage; slower cast) · Rapid Casting II (T4; replace rank I at T4) · Lightning Mastery (T5; late upgrade; +1 level)",
-          "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family."
+          "Controlled Destruction (T1; first; noncrit only) · Unleash (T1; second; burst / +50% mana cost) · Lightning Penetration (T2; first T2; third socket or replace Unleash for bossing) · Efficiency I (T1; mana alternative; 30% less cost) · Rapid Casting I (T1; alternative / later socket) · Considered Casting (T2; optional T2 boss damage; slower cast) · Rapid Casting II (T4; replace rank I at T4) · Lightning Mastery (T5; late upgrade; +1 level)",
+          "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family. At level 18 upgrade to gem level 6 first; first T2 support Lightning Penetration, temporarily swap Unleash for bossing if only two sockets."
+        ],
+        [
+          "Thunderstorm",
+          "hybrid",
+          "Magnified Area I (T1; coverage) · Prolonged Duration I (T1; sustained uptime) · Lightning Penetration (T2; later alternative)",
+          "Next level 5 skill gem; 17 Strength and Intelligence at level 14. Sustained lightning damage and Drenched makes enemies easier to shock. Base storm duration 12 seconds; one storm limit. Do not recast unnecessarily. Check support attribute requirements separately."
         ],
         [
           "Elemental Weakness",
@@ -21233,7 +21279,7 @@
       "gear": [
         [
           "Weapon",
-          "Wand + focus default; caster staff if substantially stronger. +levels to lightning/spell skills, spell/lightning damage, cast speed, mana regen. Ignore local attack damage and accuracy."
+          "Wand + focus default; caster staff if substantially stronger. +levels to lightning/spell skills, spell/lightning damage, cast speed, mana regen. Ignore local attack damage and accuracy. At level 15 keep the 35% lightning focus; prioritize +1 skill-level wand over unused crit damage. Compare actual Arc damage before replacing."
         ],
         [
           "Body armour",
@@ -21288,8 +21334,8 @@
         "Verify defensive Spirit and ascendancy choices",
         "Confirm safe T1 mapping with actual PoB"
       ],
-      "rotation": "Frost Bomb → Orb of Storms → Elemental Weakness (once unlocked) → Arc; refresh exposure and curse as needed, collect Lightning Infusions only when safe. Before Arc, use Frost Bomb → Spark (Cold Infusion) with optional Flame Wall; retire Flame Wall after Arc.",
-      "mana": "Track actual cost per cast × sustained casts per second versus regeneration. If deficit: mana regen gear/passives, mana flask, Efficiency support; reduce cast speed or expensive supports before adding crit.",
+      "rotation": "Frost Bomb → Orb of Storms → Thunderstorm (once cut) → Elemental Weakness (once unlocked) → Arc within orb radius; let orbs expire or exhaust bolts, then safely collect Lightning Infusion and cast infused Arc (200% more damage). Refresh exposure, storm and curse as needed. Before Arc use Frost Bomb → Spark; retire Flame Wall after Arc.",
+      "mana": "Current PoB: 21.4 mana/s Arc vs 14.3 regen (7.1/s deficit before utility). Finish Open Mind and use upgraded mana flask. If sustained mana is poor, swap Unleash for Efficiency I; advance Conservative Casting sooner. Do not add cast speed or costly curses if unsustainable.",
       "chase": "No mandatory uniques. Evaluate high-level lightning/spell wands, exceptional hybrid body armour, useful jewels and high-level Arc gems; test lineage supports only if found.",
       "campaignPoints": 76,
       "totalPoints": 99,
@@ -21297,7 +21343,8 @@
       "passiveNotes": [
         "Act labels approximate; spend points as earned.",
         "Default Intelligence; adjust for actual requirements.",
-        "Crit conditional; weapon-set and ascendancy points separate. No CI or accuracy investment. Jewel sockets conditional."
+        "Crit conditional; weapon-set and ascendancy points separate. No CI or accuracy investment. Jewel sockets conditional.",
+        "Act 2 damage adjustment: points 18–20 finish Raw Power; 21–30 rush Echoing Thunder on verified incoming edges. Mana/defense branches remain in points 31–41 and can be advanced conditionally."
       ],
       "gemCards": [
         {
@@ -21529,7 +21576,7 @@
             },
             {
               "name": "Lightning Penetration",
-              "role": "third socket; boss damage",
+              "role": "first T2; third socket or replace Unleash for bossing",
               "tier": 2,
               "color": "g",
               "attr": [
@@ -21600,7 +21647,58 @@
               "type": "Support"
             }
           ],
-          "notes": "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family."
+          "notes": "Default two supports are Controlled Destruction + Unleash; use Efficiency I instead of Unleash if mana is poor. First lesser jeweller goes here. Unleash repeats deal 50% less damage; do not assume every repeat receives infusion. Remove Controlled Destruction before crit investment. Test Considered Casting only if slower casting is safe. Do not stack ranks of a family. At level 18 upgrade to gem level 6 first; first T2 support Lightning Penetration, temporarily swap Unleash for bossing if only two sockets."
+        },
+        {
+          "stage": "Level 14 · next T5 · sustained boss damage",
+          "name": "Thunderstorm",
+          "tier": 5,
+          "color": "white",
+          "attr": [
+            50,
+            0,
+            50
+          ],
+          "type": "Spell",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "role": "first; coverage",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Prolonged Duration I",
+              "role": "second; uptime",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support"
+            },
+            {
+              "name": "Lightning Penetration",
+              "role": "later damage alternative",
+              "tier": 2,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support"
+            }
+          ],
+          "notes": "Next level 5 skill gem; 17 Strength and Intelligence at level 14. Sustained lightning damage and Drenched makes enemies easier to shock. Base storm duration 12 seconds; one storm limit. Do not recast unnecessarily. Check support attribute requirements separately."
         },
         {
           "stage": "Level 22 · manual boss curse",
@@ -21778,9 +21876,129 @@
         "T3 Orb of Storms; Overabundance I first, Unleash when available.",
         "T4 Spirit: Ghost Dance first; do not add Clarity until spare Spirit.",
         "T5 Arc: Controlled Destruction + Unleash (Efficiency I instead if mana poor). Transfer supports from Spark if needed. First lesser jeweller goes to Arc.",
+        "Next T5 Thunderstorm for boss damage (17 Strength and Intelligence); Magnified Area I + Prolonged Duration I as available. Level 18 T6 Arc upgrade first. First T2 support Lightning Penetration for Arc; next Potent Exposure for Frost Bomb.",
         "T7 Elemental Weakness for bossing; Lightning Penetration is T2 support, not skill tier.",
         "T8 Spirit Blasphemy optional; T9 Lightning Warp optional. Mana Remnants only with spare Spirit or deliberate swap."
       ]
+    },
+    "stats": {
+      "level": 15,
+      "life": 264,
+      "energyShield": 187,
+      "evasion": 101,
+      "armour": 0,
+      "mana": 263,
+      "manaRegen": 14.3,
+      "spirit": 30,
+      "unreservedSpirit": 0,
+      "str": 12,
+      "dex": 26,
+      "int": 64,
+      "arcLevel": 5,
+      "arcDpsPoB": 35.188363636364,
+      "averageHit": 28.8,
+      "castRate": 1.0181818181818,
+      "manaCost": 21,
+      "manaPerSecondCost": 21.381818181818,
+      "energyShieldIncrease": 78,
+      "evasionIncrease": 48,
+      "fireResistPoB": -28,
+      "coldResistPoB": -34,
+      "lightningResistPoB": -36,
+      "chaosResistPoB": 0,
+      "estimatedGearResist": {
+        "fire": 32,
+        "cold": 16,
+        "lightning": 24
+      },
+      "notes": "PoB shows endgame-style resistance penalties and enemy placeholders; in-game resistances and evasion chance need confirmation. 35.2 export DPS is not measured Act 2 boss DPS; Frost Bomb appears in PoB buff list; no verified infused uptime. Mana deficit about 7.1/s before utility spells, flask and pauses."
+    },
+    "findings": [
+      "Player reports painful damage but surviving, just entered Act 2.",
+      "17 named route allocations match verified IDs; Monk start and one unclassified ID excluded from regular point count. No unverified node marked complete.",
+      "Arc has zero crit under Controlled Destruction. Current focus is good; wand has no gem levels and unused crit bonus.",
+      "451 combined life and ES; low resistance gear, 43 evasion body and basic boots warrant upgrades. Do not sacrifice defenses or rush trial.",
+      "Current and previous exports match; no confirmed progression or equipment swaps."
+    ],
+    "skills": [
+      [
+        "Arc",
+        5,
+        "Controlled Destruction + Unleash"
+      ],
+      [
+        "Orb of Storms",
+        5,
+        "Overabundance I + Unleash"
+      ],
+      [
+        "Frost Bomb",
+        5,
+        "Magnified Area I"
+      ],
+      [
+        "Ghost Dance",
+        4,
+        "30 Spirit reserved"
+      ],
+      [
+        "Chaos Bolt",
+        4,
+        "Wand-granted; fallback only"
+      ]
+    ],
+    "gear": [
+      [
+        "Wand",
+        "42% spell damage, 14% critical spell damage bonus; seek +1 lightning/spell skill levels"
+      ],
+      [
+        "Focus",
+        "18 ES, 35% lightning damage, 11% mana regen; keep"
+      ],
+      [
+        "Body",
+        "43 evasion, 9% lightning resist; replace with stronger hybrid or ES item"
+      ],
+      [
+        "Boots",
+        "14 ES, 10% movement speed, 1.7 life regen; seek upgrade"
+      ],
+      [
+        "Helmet",
+        "52 ES, 14 life, 7% fire and cold resist"
+      ],
+      [
+        "Gloves",
+        "10 evasion, 6 ES, 10 life, 7% lightning resist"
+      ],
+      [
+        "Belt",
+        "21% increased flask life recovery, 12 mana"
+      ],
+      [
+        "Jewellery",
+        "25% fire on ruby ring; 9% cold on lazuli ring; amulet 8% lightning, 10 ES and 3.8 life regen"
+      ],
+      [
+        "Flasks",
+        "Greater life 43% increased amount, passive charge gain; medium mana 44% increased amount and 27% charges; upgrade mana flask"
+      ]
+    ],
+    "nextActions": [
+      "Next available T5 skill gem: Thunderstorm; allocate +5 Strength from a travel node or gear (17 Str/Int needed; check supports separately).",
+      "Complete Open Mind → Mana Regeneration → Raw Power (points 18–20). Then directly advance to Echoing Thunder before optional extra mana/defense branches.",
+      "First T2 support: Lightning Penetration for Arc; swap Unleash for bossing before jeweller if necessary. Next T2 Potent Exposure for Frost Bomb.",
+      "At level 18 upgrade Arc to level 6 (+24% base average damage); keep Frost Bomb current for enemy-level limit.",
+      "Check vendors on level-up for +1 lightning or all spell levels and life/resistance upgrades. Confirm actual in-game resists; aim 60–75% relevant resist before first trial.",
+      "First lesser jeweller: Arc. T7 Elemental Weakness manual boss curse at level 22, if mana allows."
+    ],
+    "comparison": {
+      "previousFile": "ThunderweaverInvoker.xml",
+      "currentFile": "ThunderweaverInvoker(1).xml",
+      "previousLevel": 15,
+      "currentLevel": 15,
+      "summary": "Identical active tree, gear, gem setup, configuration and exported stats; act 2 confirmed by player only."
     }
   }
 }
