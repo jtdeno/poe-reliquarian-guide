@@ -19908,7 +19908,7 @@
       "preservedInDashboard": true
     }
   },
-  "activePoE2Build": "ossuary",
+  "activePoE2Build": "gravekeeper",
   "thunderweaver": {
     "format": "poe2-thunderweaver-plan-v1",
     "publishedAt": "2026-11-29",
@@ -22057,6 +22057,1922 @@
       "lastReviewed": "2026-11-29",
       "lastVerifiedLevel": 15,
       "preservedInDashboard": true
+    }
+  },
+  "gravekeeper": {
+    "format": "poe2-gravekeeper-plan-v1",
+    "publishedAt": "2026-11-29",
+    "character": {
+      "label": "Gravekeeper Chronomancer",
+      "class": "Sorceress",
+      "plannedAscendancy": "Chronomancer",
+      "ascendancy": null,
+      "level": null,
+      "act": null,
+      "status": "planned",
+      "league": "HCSSF Forbidden Rites",
+      "stage": "Planning · no character snapshot"
+    },
+    "source": {
+      "treeVersion": "0_5",
+      "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+      "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+      "startNode": "54447",
+      "routeValidation": "104 unique planned regular nodes; names and every incoming edge checked in both GGG and PoB 0_5 data. No completion inferred.",
+      "references": [
+        "https://poe2db.tw/us/Raise_Zombie",
+        "https://poe2db.tw/us/Chronomancer",
+        "https://poe2db.tw/us/Lingering_Illusion",
+        "https://poe2db.tw/us/Profane_Ritual",
+        "https://poe2db.tw/us/Sacrifice"
+      ]
+    },
+    "progress": {
+      "completedPassiveIds": [],
+      "completedTaskIds": [],
+      "allocatedPassivePoints": null,
+      "ascendancyPoints": null
+    },
+    "stats": {},
+    "findings": [
+      "Random roll: Sorceress + Raise Zombie; no reroll.",
+      "No current character snapshot."
+    ],
+    "skills": [],
+    "gear": [],
+    "nextActions": [
+      "Acquire sceptre and permanent minions",
+      "Cut Raise Zombie at level 14",
+      "First lesser jeweller on Raise Zombie",
+      "Unlock Infusion of Power and verify charge loop on a corpse-less boss"
+    ],
+    "plan": {
+      "mainSkill": "Raise Zombie",
+      "campaign": [
+        [
+          "Act 1 · levels 1–13",
+          "Spark + Frost Bomb for early kills; seek a sceptre with Spirit and skeletal warriors. Unearth for corpse packs. Cut Skeletal Arsonist at T3; use permanent minions for bosses. Skeletal Sniper is not a normal cuttable T1 in current PoB data. Keep a wand with useful spell skill for opening if needed, and do not rely on corpses for bosses."
+        ],
+        [
+          "Act 1 late / Act 2 · level 14+",
+          "First T5 Raise Zombie; combine corpse zombies with permanent minions until charges work. Perpetual Charge + Brutality I; duration if uptime poor. Upgrade zombies at level 18 with T6. Level 22 T7 Profane Ritual and Vulnerability. At level 26, optional T8 Lingering Illusion; retain Spirit for minions. Prioritize infusion path; after Infusion of Power, Frost Bomb → collect cold infusion → Spark → Raise Zombie."
+        ],
+        [
+          "Act 3",
+          "First lesser jeweller to Raise Zombie; add Prolonged Duration I. Upgrade main skill every eligible tier. At T9 try Reavers as permanent physical damage. Confirm sustained boss charge generation before reducing permanent minions."
+        ],
+        [
+          "Act 4",
+          "Scale minion gem levels, Spirit, personal ES, resists and recovery. Keep permanent minions for corpse-less bosses. Test actual zombie duration, limit and charge cadence."
+        ],
+        [
+          "Interludes / end campaign",
+          "At level 58 evaluate Sacrifice only if Spirit and minion revive allow. Finish safe permanent rewards; aim for capped elemental resists after penalties, positive chaos resistance, strong life+ES and recovery. No forced CI transition."
+        ],
+        [
+          "Early maps",
+          "Start normal or lightly rolled T1. Avoid reduced recovery, additional elemental damage, crit, lowered resistances and dangerous ailment combinations. Advance only after a safe sustained boss test."
+        ]
+      ],
+      "gear": [
+        [
+          "Weapon",
+          "Sceptre with Spirit, +minion skill levels and minion damage; retain permanent skeletons. Pair with shield for block/defenses or focus for ES; wand + sceptre early if viable and damage needs help. No personal spell damage priority after pivot."
+        ],
+        [
+          "Body armour",
+          "Pure Energy Shield target; armour/ES acceptable with better life and resistances. Prioritize actual defensive values and Spirit if available."
+        ],
+        [
+          "Helmet / gloves / boots",
+          "ES, life, elemental resists, chaos resistance; movement speed on boots. Minion levels on eligible slots."
+        ],
+        [
+          "Jewellery",
+          "Life, resists, mana regen, attributes (Strength for red supports, Dex for Lingering Illusion), minion levels or Spirit where available."
+        ],
+        [
+          "Belt / charms",
+          "Life/resists, flask recovery; freeze, stun or poison protection according to threats."
+        ],
+        [
+          "Flasks / crafting",
+          "Upgrade life and mana flask base; inspect vendors each level. Use resistance runes and craft high ES bases. Do not sacrifice resists for a minion damage sidegrade."
+        ]
+      ],
+      "ascendancy": [
+        [
+          "1st trial",
+          "Slow Effect (27990) → Apex of the Moment (49049)",
+          "20% slow to enemies in Presence; defensive support for minions."
+        ],
+        [
+          "2nd trial",
+          "Buff Expiry Rate (18678) → Phased Form (28153)",
+          "30% less immediate damage with delayed damage after enemy hits. Do not treat delay as permanent mitigation; keep recovery ready."
+        ],
+        [
+          "3rd trial",
+          "Cooldown Recovery Rate (1579) → Unbound Encore (3605)",
+          "Time Snap allows cooldown reset utility."
+        ],
+        [
+          "4th trial",
+          "Cooldown Recovery Rate (32856) → Ultimate Command (58747)",
+          "Time Freeze for dangerous boss windows; connected from Unbound Encore."
+        ]
+      ],
+      "rotation": "Clear: permanent minions kill first targets → Profane Ritual on corpse → spend Power Charge on Raise Zombie → repeat as needed. Boss: Frost Bomb → safely collect Cold Infusion → Spark consumes infusion (Infusion of Power) → Raise Zombie → Vulnerability or Enfeeble → move and refresh. Alternate Orb of Storms + Arc or Lingering Illusion; keep permanent minions attacking between charge cycles.",
+      "gemCards": [
+        {
+          "name": "Spark",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "Beach · temporary opener / permanent charge utility",
+          "notes": "With Frost Bomb, consume Cold Infusions for damage and later Power Charges. Retain after pivot for triggering Infusion of Power and Emboldening Lead. Prioritize survival over spell damage.",
+          "supports": [
+            {
+              "name": "Controlled Destruction",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "early damage"
+            },
+            {
+              "name": "Rapid Casting I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "early; if mana allows"
+            }
+          ]
+        },
+        {
+          "name": "Frost Bomb",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T1 · charge engine",
+          "notes": "Provides Cold Infusion on detonation; exposure helps elemental temporary damage, not physical zombies. Use Spark to consume the infusion once Infusion of Power is allocated.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            },
+            {
+              "name": "Rapid Casting I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "optional placement"
+            }
+          ]
+        },
+        {
+          "name": "Unearth",
+          "tier": 1,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T1 · temporary minions",
+          "notes": "Use on corpse-rich packs; cannot be your only boss plan. Retire if competing for corpses.",
+          "supports": [
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "temporary, transfer to zombies if scarce"
+            },
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "optional duration"
+            }
+          ]
+        },
+        {
+          "name": "Skeletal Arsonist",
+          "tier": 3,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Minion",
+          "stage": "T3 · permanent leveling backbone",
+          "notes": "Reserve with sceptre Spirit. Fire damage; do not use Brutality. Keep enough permanent minions to kill the first pack and fight corpse-less bosses.",
+          "supports": [
+            {
+              "name": "Rapid Attacks I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "attack speed"
+            },
+            {
+              "name": "Elemental Army",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "minion survival"
+            }
+          ]
+        },
+        {
+          "name": "Raise Zombie",
+          "tier": 5,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Minion",
+          "stage": "T5 · main skill",
+          "notes": "Level 14 and 28 Int. Up to ten, 20-second base duration; consuming a Power Charge creates one empowered and two ordinary zombies. First lesser jeweller here. First two supports Perpetual Charge and Brutality I; swap Brutality for duration if uptime is poor. Add duration in third socket. Higher Brutality ranks replace lower ones.",
+          "supports": [
+            {
+              "name": "Perpetual Charge",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "first · preserves charges"
+            },
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "second · physical damage"
+            },
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "third · uptime"
+            },
+            {
+              "name": "Brutality II",
+              "tier": 2,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "T2 upgrade"
+            },
+            {
+              "name": "Feeding Frenzy I",
+              "tier": 3,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "later optional if minions survive"
+            },
+            {
+              "name": "Minion Mastery",
+              "tier": 5,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "late +level"
+            }
+          ]
+        },
+        {
+          "name": "Profane Ritual",
+          "tier": 7,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T7 · corpse-to-charge utility",
+          "notes": "Use a corpse to gain a Power Charge when the ritual completes. Do not rely on this for bosses without adds.",
+          "supports": [
+            {
+              "name": "Charge Profusion I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "priority extra charge"
+            },
+            {
+              "name": "Rapid Casting I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "optional"
+            }
+          ]
+        },
+        {
+          "name": "Vulnerability",
+          "tier": 7,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T7 · physical boss curse",
+          "notes": "Manual curse for physical zombie hits. Do not assume elemental exposure increases physical damage.",
+          "supports": [
+            {
+              "name": "Heightened Curse",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "more curse effect if mana permits"
+            },
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            }
+          ]
+        },
+        {
+          "name": "Enfeeble",
+          "tier": 3,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T3 · defensive alternative",
+          "notes": "Use instead of Vulnerability against dangerous foes; do not assume two curses simultaneously.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            }
+          ]
+        },
+        {
+          "name": "Lingering Illusion",
+          "tier": 8,
+          "color": "hybrid",
+          "attr": [
+            0,
+            50,
+            50
+          ],
+          "type": "Buff",
+          "stage": "T8 Spirit · optional charge engine",
+          "notes": "30 Spirit; requires 28 Dex and Int at level 26. Dodge creates an illusion; enemies must kill it and you must pick up the remnant. Do not dodge into danger to generate charges.",
+          "supports": [
+            {
+              "name": "Charge Profusion I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "extra charges"
+            }
+          ]
+        },
+        {
+          "name": "Skeletal Reaver",
+          "tier": 9,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Minion",
+          "stage": "T9 · physical permanent fallback",
+          "notes": "Switch some permanent minion Spirit from Arsonists to Reavers when their boss damage and durability are better. Keep enough Spirit for defensive utilities.",
+          "supports": [
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "physical damage"
+            },
+            {
+              "name": "Rapid Attacks I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "attack speed"
+            },
+            {
+              "name": "Elemental Army",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "optional defensive support"
+            }
+          ]
+        },
+        {
+          "name": "Sacrifice",
+          "tier": 14,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Buff",
+          "stage": "T14 Spirit · optional corpse engine",
+          "notes": "At level 58, allows undead reviving minions to be used as corpses; slows revive. Evaluate reservation and revival times before switching; do not sacrifice the entire frontline.",
+          "supports": []
+        },
+        {
+          "name": "Orb of Storms",
+          "tier": 3,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T3 · alternate infusion source",
+          "notes": "Let orb expire or exhaust bolts; safely collect lightning infusion. Optional Arc at T5 consumes Lightning Infusion for charge generation; Spark instead consumes Cold Infusion.",
+          "supports": []
+        },
+        {
+          "name": "Arc",
+          "tier": 5,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T5 · optional charge utility",
+          "notes": "Consume Lightning Infusion generated by Orb of Storms. Keep Spark/Frost Bomb as primary charge pair to avoid overloading mana.",
+          "supports": []
+        }
+      ],
+      "gems": [
+        [
+          "Spark",
+          "b",
+          "Controlled Destruction (early damage) · Rapid Casting I (early; if mana allows)",
+          "With Frost Bomb, consume Cold Infusions for damage and later Power Charges. Retain after pivot for triggering Infusion of Power and Emboldening Lead. Prioritize survival over spell damage."
+        ],
+        [
+          "Frost Bomb",
+          "b",
+          "Magnified Area I (coverage) · Rapid Casting I (optional placement)",
+          "Provides Cold Infusion on detonation; exposure helps elemental temporary damage, not physical zombies. Use Spark to consume the infusion once Infusion of Power is allocated."
+        ],
+        [
+          "Unearth",
+          "b",
+          "Brutality I (temporary, transfer to zombies if scarce) · Prolonged Duration I (optional duration)",
+          "Use on corpse-rich packs; cannot be your only boss plan. Retire if competing for corpses."
+        ],
+        [
+          "Skeletal Arsonist",
+          "b",
+          "Rapid Attacks I (attack speed) · Elemental Army (minion survival)",
+          "Reserve with sceptre Spirit. Fire damage; do not use Brutality. Keep enough permanent minions to kill the first pack and fight corpse-less bosses."
+        ],
+        [
+          "Raise Zombie",
+          "b",
+          "Perpetual Charge (first · preserves charges) · Brutality I (second · physical damage) · Prolonged Duration I (third · uptime) · Brutality II (T2 upgrade) · Feeding Frenzy I (later optional if minions survive) · Minion Mastery (late +level)",
+          "Level 14 and 28 Int. Up to ten, 20-second base duration; consuming a Power Charge creates one empowered and two ordinary zombies. First lesser jeweller here. First two supports Perpetual Charge and Brutality I; swap Brutality for duration if uptime is poor. Add duration in third socket. Higher Brutality ranks replace lower ones."
+        ],
+        [
+          "Profane Ritual",
+          "b",
+          "Charge Profusion I (priority extra charge) · Rapid Casting I (optional)",
+          "Use a corpse to gain a Power Charge when the ritual completes. Do not rely on this for bosses without adds."
+        ],
+        [
+          "Vulnerability",
+          "b",
+          "Heightened Curse (more curse effect if mana permits) · Magnified Area I (coverage)",
+          "Manual curse for physical zombie hits. Do not assume elemental exposure increases physical damage."
+        ],
+        [
+          "Enfeeble",
+          "b",
+          "Magnified Area I (coverage)",
+          "Use instead of Vulnerability against dangerous foes; do not assume two curses simultaneously."
+        ],
+        [
+          "Lingering Illusion",
+          "hybrid",
+          "Charge Profusion I (extra charges)",
+          "30 Spirit; requires 28 Dex and Int at level 26. Dodge creates an illusion; enemies must kill it and you must pick up the remnant. Do not dodge into danger to generate charges."
+        ],
+        [
+          "Skeletal Reaver",
+          "b",
+          "Brutality I (physical damage) · Rapid Attacks I (attack speed) · Elemental Army (optional defensive support)",
+          "Switch some permanent minion Spirit from Arsonists to Reavers when their boss damage and durability are better. Keep enough Spirit for defensive utilities."
+        ],
+        [
+          "Sacrifice",
+          "b",
+          "",
+          "At level 58, allows undead reviving minions to be used as corpses; slows revive. Evaluate reservation and revival times before switching; do not sacrifice the entire frontline."
+        ],
+        [
+          "Orb of Storms",
+          "b",
+          "",
+          "Let orb expire or exhaust bolts; safely collect lightning infusion. Optional Arc at T5 consumes Lightning Infusion for charge generation; Spark instead consumes Cold Infusion."
+        ],
+        [
+          "Arc",
+          "b",
+          "",
+          "Consume Lightning Infusion generated by Orb of Storms. Keep Spark/Frost Bomb as primary charge pair to avoid overloading mana."
+        ]
+      ],
+      "passiveMilestones": [
+        {
+          "stage": "Act 1",
+          "summary": "ES and route toward minion scaling",
+          "firstPoint": 1,
+          "lastPoint": 11,
+          "plannedNodes": [
+            {
+              "point": 1,
+              "id": "44871",
+              "name": "Energy Shield",
+              "effect": "+10 to maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "54447",
+              "connectedFromName": "Sorceress start",
+              "notable": false
+            },
+            {
+              "point": 2,
+              "id": "30346",
+              "name": "Energy Shield",
+              "effect": "+10 to maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "44871",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 3,
+              "id": "34006",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "30346",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 4,
+              "id": "15408",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "34006",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 5,
+              "id": "2254",
+              "name": "Pure Energy",
+              "effect": "30% increased maximum Energy Shield; +10 to Intelligence",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "15408",
+              "connectedFromName": "Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 6,
+              "id": "60685",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 7,
+              "id": "1826",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "60685",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 8,
+              "id": "39037",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "1826",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 9,
+              "id": "57710",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "39037",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 10,
+              "id": "4456",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 11,
+              "id": "34058",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "4456",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 2",
+          "summary": "Minion damage and charge engine",
+          "firstPoint": 12,
+          "lastPoint": 25,
+          "plannedNodes": [
+            {
+              "point": 12,
+              "id": "36286",
+              "name": "Spell and Minion Damage",
+              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Emboldening Lead",
+              "connectedFrom": "34058",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 13,
+              "id": "14033",
+              "name": "Spell and Minion Damage",
+              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Emboldening Lead",
+              "connectedFrom": "36286",
+              "connectedFromName": "Spell and Minion Damage",
+              "notable": false
+            },
+            {
+              "point": 14,
+              "id": "34553",
+              "name": "Emboldening Lead",
+              "effect": "Minions deal 30% increased Damage if you've Hit Recently",
+              "choice": null,
+              "goal": "Emboldening Lead",
+              "connectedFrom": "14033",
+              "connectedFromName": "Spell and Minion Damage",
+              "notable": true
+            },
+            {
+              "point": 15,
+              "id": "14666",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 16,
+              "id": "9642",
+              "name": "Dampening Shield",
+              "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "14666",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 17,
+              "id": "11672",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "39037",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 18,
+              "id": "47177",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 19,
+              "id": "8569",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "47177",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 20,
+              "id": "46034",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 21,
+              "id": "41029",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "46034",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 22,
+              "id": "25557",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "41029",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 23,
+              "id": "55668",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "25557",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 24,
+              "id": "35896",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "55668",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 25,
+              "id": "17672",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Infusion of Power",
+              "connectedFrom": "35896",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 3",
+          "summary": "Minion damage and duration",
+          "firstPoint": 26,
+          "lastPoint": 40,
+          "plannedNodes": [
+            {
+              "point": 26,
+              "id": "64427",
+              "name": "Infusion and Power Charge Duration",
+              "effect": "6% increased Power Charge Duration; 6% increased Elemental Infusion duration",
+              "choice": null,
+              "goal": "Infusion of Power",
+              "connectedFrom": "17672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 27,
+              "id": "51892",
+              "name": "Infusion and Power Charge Duration",
+              "effect": "6% increased Power Charge Duration; 6% increased Elemental Infusion duration",
+              "choice": null,
+              "goal": "Infusion of Power",
+              "connectedFrom": "64427",
+              "connectedFromName": "Infusion and Power Charge Duration",
+              "notable": false
+            },
+            {
+              "point": 28,
+              "id": "59387",
+              "name": "Infusion of Power",
+              "effect": "Gain a Power Charge when you consume an Elemental Infusion",
+              "choice": null,
+              "goal": "Infusion of Power",
+              "connectedFrom": "51892",
+              "connectedFromName": "Infusion and Power Charge Duration",
+              "notable": true
+            },
+            {
+              "point": 29,
+              "id": "59376",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Deadly Swarm",
+              "connectedFrom": "34058",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 30,
+              "id": "46358",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Deadly Swarm",
+              "connectedFrom": "59376",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 31,
+              "id": "50423",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Deadly Swarm",
+              "connectedFrom": "46358",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 32,
+              "id": "38856",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Deadly Swarm",
+              "connectedFrom": "50423",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 33,
+              "id": "49357",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Deadly Swarm",
+              "connectedFrom": "38856",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 34,
+              "id": "58651",
+              "name": "Minion Damage",
+              "effect": "Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Deadly Swarm",
+              "connectedFrom": "49357",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 35,
+              "id": "5777",
+              "name": "Deadly Swarm",
+              "effect": "Minions deal 15% increased Damage; Minions have 20% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Deadly Swarm",
+              "connectedFrom": "58651",
+              "connectedFromName": "Minion Damage",
+              "notable": true
+            },
+            {
+              "point": 36,
+              "id": "47155",
+              "name": "Minion Damage",
+              "effect": "Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Relentless Fallen",
+              "connectedFrom": "35896",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 37,
+              "id": "17394",
+              "name": "Minion Stun Buildup",
+              "effect": "Minions cause 15% increased Stun Buildup",
+              "choice": null,
+              "goal": "Relentless Fallen",
+              "connectedFrom": "47155",
+              "connectedFromName": "Minion Damage",
+              "notable": false
+            },
+            {
+              "point": 38,
+              "id": "45530",
+              "name": "Minion Stun Buildup",
+              "effect": "Minions cause 15% increased Stun Buildup",
+              "choice": null,
+              "goal": "Relentless Fallen",
+              "connectedFrom": "17394",
+              "connectedFromName": "Minion Stun Buildup",
+              "notable": false
+            },
+            {
+              "point": 39,
+              "id": "55180",
+              "name": "Relentless Fallen",
+              "effect": "3% increased Movement Speed; Minions have 20% increased Movement Speed; Minions have 8% increased Attack and Cast Speed",
+              "choice": null,
+              "goal": "Relentless Fallen",
+              "connectedFrom": "45530",
+              "connectedFromName": "Minion Stun Buildup",
+              "notable": true
+            },
+            {
+              "point": 40,
+              "id": "30979",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Expendable Army",
+              "connectedFrom": "46358",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 4",
+          "summary": "Zombie uptime and armor break",
+          "firstPoint": 41,
+          "lastPoint": 54,
+          "plannedNodes": [
+            {
+              "point": 41,
+              "id": "44733",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Expendable Army",
+              "connectedFrom": "30979",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 42,
+              "id": "1433",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Expendable Army",
+              "connectedFrom": "44733",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 43,
+              "id": "43893",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 44,
+              "id": "55101",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "43893",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 45,
+              "id": "58016",
+              "name": "All Natural",
+              "effect": "+5% to all Elemental Resistances; 30% increased Elemental Damage",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "55101",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            },
+            {
+              "point": 46,
+              "id": "49537",
+              "name": "Speed with Elemental Skills",
+              "effect": "3% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "58016",
+              "connectedFromName": "All Natural",
+              "notable": false
+            },
+            {
+              "point": 47,
+              "id": "5088",
+              "name": "Elemental",
+              "effect": "3% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "49537",
+              "connectedFromName": "Speed with Elemental Skills",
+              "notable": false
+            },
+            {
+              "point": 48,
+              "id": "59093",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Expendable Army",
+              "connectedFrom": "5088",
+              "connectedFromName": "Elemental",
+              "notable": false
+            },
+            {
+              "point": 49,
+              "id": "53444",
+              "name": "Minion Duration",
+              "effect": "12% increased Minion Duration",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "59093",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 50,
+              "id": "752",
+              "name": "Minion Damage and Duration",
+              "effect": "Minions deal 6% increased Damage; 6% increased Minion Duration",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "53444",
+              "connectedFromName": "Minion Duration",
+              "notable": false
+            },
+            {
+              "point": 51,
+              "id": "47420",
+              "name": "Expendable Army",
+              "effect": "20% increased Minion Duration; Temporary Minion Skills have +2 to Limit of Minions summoned",
+              "choice": null,
+              "goal": "Expendable Army",
+              "connectedFrom": "752",
+              "connectedFromName": "Minion Damage and Duration",
+              "notable": true
+            },
+            {
+              "point": 52,
+              "id": "49088",
+              "name": "Splintering Force",
+              "effect": "Minions Break Armour equal to 3% of Physical damage dealt",
+              "choice": null,
+              "goal": "Splintering Force",
+              "connectedFrom": "17394",
+              "connectedFromName": "Minion Stun Buildup",
+              "notable": true
+            },
+            {
+              "point": 53,
+              "id": "15782",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Licking Wounds",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 54,
+              "id": "46628",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Licking Wounds",
+              "connectedFrom": "15782",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Interludes",
+          "summary": "Personal recovery and minion durability",
+          "firstPoint": 55,
+          "lastPoint": 74,
+          "plannedNodes": [
+            {
+              "point": 55,
+              "id": "44872",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Licking Wounds",
+              "connectedFrom": "46628",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 56,
+              "id": "3363",
+              "name": "Minion Life",
+              "effect": "Minions have 10% increased maximum Life",
+              "choice": null,
+              "goal": "Licking Wounds",
+              "connectedFrom": "44872",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 57,
+              "id": "38433",
+              "name": "Minion Life",
+              "effect": "Minions have 10% increased maximum Life",
+              "choice": null,
+              "goal": "Licking Wounds",
+              "connectedFrom": "3363",
+              "connectedFromName": "Minion Life",
+              "notable": false
+            },
+            {
+              "point": 58,
+              "id": "55375",
+              "name": "Licking Wounds",
+              "effect": "Minions have 15% increased maximum Life; 5% increased Life and Mana Regeneration Rate for each Minion in your Presence, up to a maximum of 40%",
+              "choice": null,
+              "goal": "Licking Wounds",
+              "connectedFrom": "38433",
+              "connectedFromName": "Minion Life",
+              "notable": true
+            },
+            {
+              "point": 59,
+              "id": "13769",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Open Mind",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 60,
+              "id": "59636",
+              "name": "Open Mind",
+              "effect": "25% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Open Mind",
+              "connectedFrom": "13769",
+              "connectedFromName": "Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 61,
+              "id": "31238",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Dependable Ward",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 62,
+              "id": "42825",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "31238",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 63,
+              "id": "21404",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "42825",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": false
+            },
+            {
+              "point": 64,
+              "id": "4931",
+              "name": "Dependable Ward",
+              "effect": "+8% to Chaos Resistance; 12% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "21404",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": true
+            },
+            {
+              "point": 65,
+              "id": "10742",
+              "name": "Minion Attack and Cast Speed",
+              "effect": "Minions have 3% increased Attack and Cast Speed",
+              "choice": null,
+              "goal": "Crystalline Flesh",
+              "connectedFrom": "44733",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 66,
+              "id": "41991",
+              "name": "Minion Attack and Cast Speed",
+              "effect": "Minions have 3% increased Attack and Cast Speed",
+              "choice": null,
+              "goal": "Crystalline Flesh",
+              "connectedFrom": "10742",
+              "connectedFromName": "Minion Attack and Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 67,
+              "id": "61026",
+              "name": "Crystalline Flesh",
+              "effect": "Minions have +20% to all Elemental Resistances; Minions have +5% to all Maximum Elemental Resistances",
+              "choice": null,
+              "goal": "Crystalline Flesh",
+              "connectedFrom": "41991",
+              "connectedFromName": "Minion Attack and Cast Speed",
+              "notable": true
+            },
+            {
+              "point": 68,
+              "id": "40783",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Gravedigger",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 69,
+              "id": "15358",
+              "name": "Minion Life and Minion Revive Speed",
+              "effect": "Minions have 10% increased maximum Life; Minions Revive 8% faster",
+              "choice": null,
+              "goal": "Gravedigger",
+              "connectedFrom": "40783",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 70,
+              "id": "44255",
+              "name": "Minion Revive Speed",
+              "effect": "Minions Revive 5% faster",
+              "choice": null,
+              "goal": "Gravedigger",
+              "connectedFrom": "15358",
+              "connectedFromName": "Minion Life and Minion Revive Speed",
+              "notable": false
+            },
+            {
+              "point": 71,
+              "id": "41905",
+              "name": "Gravedigger",
+              "effect": "Minions Revive 15% faster; Recover 2% of maximum Life when one of your Minions is Revived",
+              "choice": null,
+              "goal": "Gravedigger",
+              "connectedFrom": "44255",
+              "connectedFromName": "Minion Revive Speed",
+              "notable": true
+            },
+            {
+              "point": 72,
+              "id": "8357",
+              "name": "Minion Attack and Cast Speed",
+              "effect": "Minions have 3% increased Attack and Cast Speed",
+              "choice": null,
+              "goal": "Restless Dead",
+              "connectedFrom": "10742",
+              "connectedFromName": "Minion Attack and Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 73,
+              "id": "38972",
+              "name": "Restless Dead",
+              "effect": "Minions Revive 25% faster",
+              "choice": null,
+              "goal": "Restless Dead",
+              "connectedFrom": "8357",
+              "connectedFromName": "Minion Attack and Cast Speed",
+              "notable": true
+            },
+            {
+              "point": 74,
+              "id": "34840",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Regenerative Flesh",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Early maps",
+          "summary": "Damage, ES, extra charges and duration",
+          "firstPoint": 75,
+          "lastPoint": 104,
+          "plannedNodes": [
+            {
+              "point": 75,
+              "id": "29148",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Regenerative Flesh",
+              "connectedFrom": "34840",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 76,
+              "id": "21606",
+              "name": "Minion Life",
+              "effect": "Minions have 10% increased maximum Life",
+              "choice": null,
+              "goal": "Regenerative Flesh",
+              "connectedFrom": "29148",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 77,
+              "id": "2606",
+              "name": "Minion Life",
+              "effect": "Minions have 10% increased maximum Life",
+              "choice": null,
+              "goal": "Regenerative Flesh",
+              "connectedFrom": "21606",
+              "connectedFromName": "Minion Life",
+              "notable": false
+            },
+            {
+              "point": 78,
+              "id": "20388",
+              "name": "Regenerative Flesh",
+              "effect": "6% of Damage taken Recouped as Life; Minions Recoup 15% of Damage taken as Life",
+              "choice": null,
+              "goal": "Regenerative Flesh",
+              "connectedFrom": "2606",
+              "connectedFromName": "Minion Life",
+              "notable": true
+            },
+            {
+              "point": 79,
+              "id": "32194",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Comradery",
+              "connectedFrom": "49357",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 80,
+              "id": "28002",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Comradery",
+              "connectedFrom": "32194",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 81,
+              "id": "49938",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Comradery",
+              "connectedFrom": "28002",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 82,
+              "id": "15580",
+              "name": "Damage and Minion Damage",
+              "effect": "15% increased Damage; Minions deal 15% increased Damage",
+              "choice": null,
+              "goal": "Comradery",
+              "connectedFrom": "49938",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 83,
+              "id": "61977",
+              "name": "Damage and Minion Damage",
+              "effect": "15% increased Damage; Minions deal 15% increased Damage",
+              "choice": null,
+              "goal": "Comradery",
+              "connectedFrom": "15580",
+              "connectedFromName": "Damage and Minion Damage",
+              "notable": false
+            },
+            {
+              "point": 84,
+              "id": "61471",
+              "name": "Damage and Minion Damage",
+              "effect": "15% increased Damage; Minions deal 15% increased Damage",
+              "choice": null,
+              "goal": "Comradery",
+              "connectedFrom": "61977",
+              "connectedFromName": "Damage and Minion Damage",
+              "notable": false
+            },
+            {
+              "point": 85,
+              "id": "49153",
+              "name": "Comradery",
+              "effect": "30% increased Damage; Minions deal 30% increased Damage",
+              "choice": null,
+              "goal": "Comradery",
+              "connectedFrom": "61471",
+              "connectedFromName": "Damage and Minion Damage",
+              "notable": true
+            },
+            {
+              "point": 86,
+              "id": "4748",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 87,
+              "id": "17973",
+              "name": "Rapid Recharge",
+              "effect": "12% increased Energy Shield Recharge Rate; 12% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "4748",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": true
+            },
+            {
+              "point": 88,
+              "id": "4140",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Thirst for Power",
+              "connectedFrom": "59093",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 89,
+              "id": "33722",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Thirst for Power",
+              "connectedFrom": "4140",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 90,
+              "id": "47931",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Thirst for Power",
+              "connectedFrom": "33722",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 91,
+              "id": "39131",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Thirst for Power",
+              "connectedFrom": "47931",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 92,
+              "id": "11741",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Thirst for Power",
+              "connectedFrom": "39131",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 93,
+              "id": "20791",
+              "name": "Power Charge Duration and Energy Shield",
+              "effect": "10% increased Power Charge Duration; 10% increased maximum Energy Shield if you've consumed a Power Charge Recently",
+              "choice": null,
+              "goal": "Thirst for Power",
+              "connectedFrom": "11741",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 94,
+              "id": "13777",
+              "name": "Power Charge Duration and Energy Shield",
+              "effect": "10% increased Power Charge Duration; 10% increased maximum Energy Shield if you've consumed a Power Charge Recently",
+              "choice": null,
+              "goal": "Thirst for Power",
+              "connectedFrom": "20791",
+              "connectedFromName": "Power Charge Duration and Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 95,
+              "id": "38532",
+              "name": "Thirst for Power",
+              "effect": "25% chance when you gain a Power Charge to gain an additional Power Charge",
+              "choice": null,
+              "goal": "Thirst for Power",
+              "connectedFrom": "13777",
+              "connectedFromName": "Power Charge Duration and Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 96,
+              "id": "25890",
+              "name": "Recover Mana on consuming Power Charge",
+              "effect": "Recover 2% of maximum Mana when you consume a Power Charge",
+              "choice": null,
+              "goal": "Well of Power",
+              "connectedFrom": "59093",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 97,
+              "id": "26863",
+              "name": "Recover Mana on consuming Power Charge",
+              "effect": "Recover 2% of maximum Mana when you consume a Power Charge",
+              "choice": null,
+              "goal": "Well of Power",
+              "connectedFrom": "25890",
+              "connectedFromName": "Recover Mana on consuming Power Charge",
+              "notable": false
+            },
+            {
+              "point": 98,
+              "id": "58198",
+              "name": "Well of Power",
+              "effect": "20% increased Critical Damage Bonus if you've consumed a Power Charge Recently; Recover 5% of maximum Mana when you consume a Power Charge",
+              "choice": null,
+              "goal": "Well of Power",
+              "connectedFrom": "26863",
+              "connectedFromName": "Recover Mana on consuming Power Charge",
+              "notable": true
+            },
+            {
+              "point": 99,
+              "id": "20718",
+              "name": "Duration",
+              "effect": "10% increased Skill Effect Duration",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "30979",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 100,
+              "id": "13294",
+              "name": "Duration",
+              "effect": "10% increased Skill Effect Duration",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "20718",
+              "connectedFromName": "Duration",
+              "notable": false
+            },
+            {
+              "point": 101,
+              "id": "39990",
+              "name": "Chronomancy",
+              "effect": "20% increased Skill Effect Duration; Debuffs you inflict have 10% increased Slow Magnitude",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "13294",
+              "connectedFromName": "Duration",
+              "notable": true
+            },
+            {
+              "point": 102,
+              "id": "48030",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Melding",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 103,
+              "id": "62436",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Melding",
+              "connectedFrom": "48030",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 104,
+              "id": "3215",
+              "name": "Melding",
+              "effect": "40% increased maximum Energy Shield; 10% reduced maximum Mana",
+              "choice": null,
+              "goal": "Melding",
+              "connectedFrom": "62436",
+              "connectedFromName": "Energy Shield",
+              "notable": true
+            }
+          ]
+        }
+      ],
+      "totalPoints": 104,
+      "passivePriorities": [
+        "Pure Energy",
+        "Emboldening Lead",
+        "Dampening Shield",
+        "Infusion of Power",
+        "Deadly Swarm",
+        "Relentless Fallen",
+        "Expendable Army",
+        "Splintering Force",
+        "Licking Wounds",
+        "Open Mind",
+        "Dependable Ward",
+        "Crystalline Flesh",
+        "Gravedigger",
+        "Restless Dead",
+        "Regenerative Flesh",
+        "Comradery",
+        "Rapid Recharge",
+        "Thirst for Power",
+        "Well of Power",
+        "Chronomancy",
+        "Melding"
+      ],
+      "chase": "Hand of Weeping (Black Rattling Sceptre): infinite-duration empowered zombies without corpse/charge costs; each summon deals physical self-damage equal to 20% of maximum life plus maximum ES and the sceptre has no Spirit. Not mandatory; do not equip without testing damage and recovery safely. Avoid rapid summons in HC.",
+      "checklist": [
+        "Acquire sceptre and permanent minions",
+        "Cut Raise Zombie at level 14",
+        "First lesser jeweller on Raise Zombie",
+        "Unlock Infusion of Power and verify charge loop on a corpse-less boss",
+        "Confirm mana and Spirit sustain",
+        "Cap elemental resists before maps",
+        "Complete trials when safe",
+        "Test sustained T1 boss before escalating"
+      ],
+      "mana": "Measure mana after several charge cycles; upgrade flask and regeneration, use fewer utility casts. No charge-independent boss uptime assumption.",
+      "weapon": "Sceptre + shield; focus or wand only if superior for current stage",
+      "gemCuttingOrder": [
+        "T1 Spark, Frost Bomb, Unearth",
+        "T3 Skeletal Arsonist, Enfeeble, optional Orb of Storms",
+        "T5 Raise Zombie; optional Arc",
+        "T7 Profane Ritual and Vulnerability",
+        "T8 Spirit Lingering Illusion conditional",
+        "T9 Skeletal Reaver",
+        "T14 Spirit Sacrifice conditional"
+      ]
     }
   }
 }
