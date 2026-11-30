@@ -19908,7 +19908,7 @@
       "preservedInDashboard": true
     }
   },
-  "activePoE2Build": "thunderweaver",
+  "activePoE2Build": "ossuary",
   "thunderweaver": {
     "format": "poe2-thunderweaver-plan-v1",
     "publishedAt": "2026-11-29",
@@ -19919,8 +19919,14 @@
       "ascendancy": null,
       "level": 15,
       "act": 2,
-      "status": "active",
-      "league": "HCSSF Forbidden Rites"
+      "status": "deceased",
+      "league": "HCSSF Forbidden Rites",
+      "stage": "Archived · Hardcore death in Act 2",
+      "deathLevel": null,
+      "lastVerifiedLevel": 15,
+      "deathReportedOn": "2026-11-29",
+      "deathEvidence": "Player-reported death to a clump of spiders in Traitor's Passage (Act 2). Exact death level not reported.",
+      "deathArea": "Traitor's Passage"
     },
     "source": {
       "treeVersion": "0_5",
@@ -21963,7 +21969,8 @@
       "17 named route allocations match verified IDs; Monk start and one unclassified ID excluded from regular point count. No unverified node marked complete.",
       "Arc has zero crit under Controlled Destruction. Current focus is good; wand has no gem levels and unused crit bonus.",
       "451 combined life and ES; low resistance gear, 43 evasion body and basic boots warrant upgrades. Do not sacrifice defenses or rush trial.",
-      "Current and previous exports match; no confirmed progression or equipment swaps."
+      "Current and previous exports match; no confirmed progression or equipment swaps.",
+      "Player subsequently reported a Hardcore death in Traitor's Passage to a clump of spiders. Exact level at death unknown; preserved level-15 PoB is not a death snapshot."
     ],
     "skills": [
       [
@@ -22044,6 +22051,12 @@
       "previousLevel": 15,
       "currentLevel": 15,
       "summary": "Identical active tree, gear, gem setup, configuration and exported stats; act 2 confirmed by player only."
+    },
+    "archive": {
+      "lastVerifiedSnapshot": "ThunderweaverInvoker(1).xml",
+      "lastReviewed": "2026-11-29",
+      "lastVerifiedLevel": 15,
+      "preservedInDashboard": true
     }
   }
 }
