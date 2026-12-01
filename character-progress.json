@@ -1,6 +1,6 @@
 {
   "format": "reliquarian-character-progress-v1",
-  "publishedAt": "2026-11-29",
+  "publishedAt": "2026-11-30",
   "source": {
     "kind": "reviewed PoB XML",
     "file": "3.29 ReliMinesHCSSF(8).xml",
@@ -19908,7 +19908,7 @@
       "preservedInDashboard": true
     }
   },
-  "activePoE2Build": "gravekeeper",
+  "activePoE2Build": "crimson",
   "thunderweaver": {
     "format": "poe2-thunderweaver-plan-v1",
     "publishedAt": "2026-11-29",
@@ -22069,9 +22069,10 @@
       "ascendancy": null,
       "level": null,
       "act": null,
-      "status": "planned",
+      "status": "deceased",
       "league": "HCSSF Forbidden Rites",
-      "stage": "Planning · no character snapshot"
+      "stage": "Archived · reported death at level 32",
+      "deathLevel": 32
     },
     "source": {
       "treeVersion": "0_5",
@@ -22096,7 +22097,8 @@
     "stats": {},
     "findings": [
       "Random roll: Sorceress + Raise Zombie; no reroll.",
-      "No current character snapshot."
+      "No current character snapshot.",
+      "Player reported a hardcore death to the monkey at level 32; no final verified snapshot in this repository."
     ],
     "skills": [],
     "gear": [],
@@ -23972,6 +23974,1767 @@
         "T8 Spirit Lingering Illusion conditional",
         "T9 Skeletal Reaver",
         "T14 Spirit Sacrifice conditional"
+      ]
+    }
+  },
+  "crimson": {
+    "format": "poe2-crimson-plan-v1",
+    "publishedAt": "2026-11-30",
+    "character": {
+      "label": "Crimson Mercenary",
+      "plannedAscendancy": "Witchhunter",
+      "ascendancy": null,
+      "level": null,
+      "act": null,
+      "status": "planned",
+      "league": "HCSSF Forbidden Rites",
+      "stage": "Planning · no character snapshot",
+      "class": "Mercenary"
+    },
+    "source": {
+      "treeVersion": "0_5",
+      "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+      "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+      "startNode": "50986",
+      "routeValidation": "104 unique regular nodes; names and every incoming edge verified in GGG and PoB 0_5 data.",
+      "references": [
+        "https://poe2db.tw/us/Explosive_Spear",
+        "https://poe2db.tw/us/Disengage",
+        "https://poe2db.tw/us/Rake",
+        "https://poe2db.tw/us/Rapid_Assault",
+        "https://poe2db.tw/us/Herald_of_Blood",
+        "https://poe2db.tw/us/Wind_Dancer",
+        "https://poe2db.tw/us/Blood_Hunt",
+        "https://poe2db.tw/us/Vulnerability",
+        "https://poe2db.tw/us/Enfeeble",
+        "https://poe2db.tw/us/Thunderous_Leap"
+      ]
+    },
+    "progress": {
+      "completedPassiveIds": [],
+      "completedTaskIds": [],
+      "allocatedPassivePoints": null,
+      "ascendancyPoints": null
+    },
+    "stats": {},
+    "findings": [
+      "Random roll: Mercenary + Rapid Assault; Warrior excluded.",
+      "No current character snapshot."
+    ],
+    "skills": [],
+    "gear": [],
+    "nextActions": [
+      "Acquire physical spear and shield",
+      "Cut Rapid Assault at T5",
+      "Verify detonator triggers embedded spearheads",
+      "First lesser jeweller on Rapid Assault"
+    ],
+    "plan": {
+      "mainSkill": "Rapid Assault",
+      "weapon": "Physical spear + shield",
+      "campaign": [
+        [
+          "Act 1 · levels 1–13",
+          "Buy a spear immediately; use Explosive Spear at T1 and Disengage, then Rake at T3. Move Rapid Attacks and Brutality to Rapid Assault when it unlocks. Inspect vendor spear bases every level."
+        ],
+        [
+          "Act 1 late / Act 2 · level 14+",
+          "T5 Rapid Assault (28 Dex). Complete a sequence only during safe openings; follow with Explosive Spear to detonate spearheads. Unlock Wind Dancer or Herald of Blood at T4 Spirit. First lesser jeweller to Rapid Assault."
+        ],
+        [
+          "Act 2 · level 22+",
+          "T7 Blood Hunt for accumulated Blood Loss payoff; use optional Vulnerability or Enfeeble as attributes allow. Upgrade life flask and physical spear. First trial only when safe."
+        ],
+        [
+          "Act 3",
+          "T9 Thunderous Leap alternative detonator. Compare it to ranged Explosive Spear; stay ranged when the boss is dangerous. Keep main gem current. Prioritize stun threshold, life, recovery and resists before the monkey."
+        ],
+        [
+          "Act 4 / interludes",
+          "Finish safe permanent rewards; cap elemental resists after penalties. Improve physical weapon, life, armour/evasion, block and positive chaos resistance. Do not rush trials."
+        ],
+        [
+          "Early maps",
+          "Normal or lightly rolled T1; avoid added damage, crit, reduced recovery, resistance penalties, and dangerous ailments. Escalate only when boss damage and sustain are proven."
+        ]
+      ],
+      "gear": [
+        [
+          "Weapon",
+          "One-handed spear: high local physical damage, added physical, attack speed, accuracy as needed. Compare physical DPS and final-hit bleed; avoid elemental-only bases with Brutality. Upgrade aggressively."
+        ],
+        [
+          "Off-hand",
+          "Armour/evasion shield where possible; prioritize block, life and resists. Buckler is acceptable if its defenses are better, but do not rely on parry timing."
+        ],
+        [
+          "Body armour",
+          "Armour/Evasion hybrid default; pure Armour or Evasion acceptable if much better actual defenses. Life and resistance rolls first."
+        ],
+        [
+          "Helmet / gloves / boots",
+          "Life, armour/evasion, resistances, stun/ailment protection; movement speed on boots. Attack speed on gloves only after defense."
+        ],
+        [
+          "Jewellery",
+          "Life, elemental/chaos resistances, Strength/Dexterity, added physical attack damage, mana leech or regeneration. Intelligence only as needed."
+        ],
+        [
+          "Belt / charms / flasks",
+          "Life, resists, recovery; use appropriate freeze/stun/poison protection. Upgrade life and mana flask bases."
+        ],
+        [
+          "Crafting",
+          "Check vendors on level-up. Quality and physical modifiers on best spear; use available physical/defensive runes. Keep backup gear and do not spend all currency on a small upgrade."
+        ]
+      ],
+      "ascendancy": [
+        [
+          "1st trial",
+          "Damage vs Low Life Enemies (43131) → Pitiless Killer (61973)",
+          "Cull low-life enemies, reducing dangerous final boss phase."
+        ],
+        [
+          "2nd trial",
+          "Damage vs Low Life Enemies (40719) → Judge, Jury, and Executioner (17646)",
+          "Decimating Strike shortens opening phase; not a sustained damage multiplier."
+        ],
+        [
+          "3rd trial",
+          "Cooldown Recovery Rate (25172) → Witchbane (3704)",
+          "Break Concentration with hits to disrupt enemy cooldown recovery; test against bosses."
+        ],
+        [
+          "4th trial",
+          "Cooldown Recovery Rate (32559) → No Mercy (46535)",
+          "Up to 40% more damage depending on missing Concentration. Avoid Ward branch by default: its 50% less armour/evasion conflicts with our defenses."
+        ]
+      ],
+      "rotation": "Clear: Explosive Spear from range → Rake for wide packs or Rapid Assault on tougher targets → detonator → move. Boss: optional curse → Rapid Assault only in safe windows → detonate with Explosive Spear or Thunderous Leap → let bleed tick → Blood Hunt once meaningful Blood Loss has accumulated → reapply bleed. Never force five spearheads or a complete sequence through a telegraph.",
+      "gemCards": [
+        {
+          "name": "Explosive Spear",
+          "tier": 1,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T1 · early clear / ranged detonator",
+          "notes": "Throw through packs; fire conversion means Brutality is not suitable here. Use to trigger embedded spearheads at range; test timing against a safe enemy.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            },
+            {
+              "name": "Efficiency I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "mana / utility"
+            }
+          ]
+        },
+        {
+          "name": "Disengage",
+          "tier": 1,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T1 · defensive movement",
+          "notes": "Use to create distance; do not assume a guaranteed escape from every animation. Avoid jumping into unexplored packs.",
+          "supports": []
+        },
+        {
+          "name": "Rake",
+          "tier": 3,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T3 · early physical clear",
+          "notes": "Guaranteed bleed on hit. Use as early main skill until Rapid Assault unlocks; retain for broad packs. Transfer scarce supports to main skill.",
+          "supports": [
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "early physical damage; transfer if scarce"
+            },
+            {
+              "name": "Rapid Attacks I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "early speed; transfer if scarce"
+            }
+          ]
+        },
+        {
+          "name": "Rapid Assault",
+          "tier": 5,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T5 · main damage · first jeweller",
+          "notes": "Six-stab sequence, final strike embeds a spearhead (max five per target, 30s). Detonators trigger a physical explosion that also bleeds. Short safe attack windows matter more than stacking all five. Quality improves additional spearhead chance and bleed magnitude. If the first extra socket arrives before a T2 support gem, use Rage I or Efficiency I until Life Leech I is available.",
+          "supports": [
+            {
+              "name": "Rapid Attacks I",
+              "tier": 1,
+              "color": "g",
+              "attr": [
+                0,
+                100,
+                0
+              ],
+              "type": "Support",
+              "role": "first: shorter commitment"
+            },
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "second: physical hits and bleed"
+            },
+            {
+              "name": "Life Leech I",
+              "tier": 2,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "first extra socket if T2 available; recovery"
+            },
+            {
+              "name": "Rage I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "extra socket / temporary T1 option; test boss uptime"
+            }
+          ]
+        },
+        {
+          "name": "Herald of Blood",
+          "tier": 4,
+          "color": "w",
+          "attr": [
+            50,
+            50,
+            0
+          ],
+          "type": "Buff",
+          "stage": "T4 Spirit · clear option",
+          "notes": "Explodes kills with Blood Loss. Prefer Wind Dancer if survival is shaky; reserve only when Spirit permits.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "optional explosion coverage"
+            }
+          ]
+        },
+        {
+          "name": "Wind Dancer",
+          "tier": 4,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Buff",
+          "stage": "T4 Spirit · defensive default",
+          "notes": "Prioritize this over damage reservation while levelling in HC; inspect in-game evasion and uptime.",
+          "supports": []
+        },
+        {
+          "name": "Blood Hunt",
+          "tier": 7,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T7 · payoff",
+          "notes": "Consumes accumulated Blood Loss and Bleeding. Use after the bleed has dealt damage, then reapply Rapid Assault; do not spam or erase fresh strong bleeds.",
+          "supports": [
+            {
+              "name": "Brutality I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "physical payoff"
+            },
+            {
+              "name": "Execute I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "low-life finisher"
+            }
+          ]
+        },
+        {
+          "name": "Vulnerability",
+          "tier": 7,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T7 · optional physical hit curse",
+          "notes": "Helps physical hits bypass armour; not a direct bleed multiplier. Use only when Intelligence and mana allow.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            }
+          ]
+        },
+        {
+          "name": "Enfeeble",
+          "tier": 3,
+          "color": "b",
+          "attr": [
+            0,
+            0,
+            100
+          ],
+          "type": "Spell",
+          "stage": "T3 · optional defensive curse",
+          "notes": "Use instead of Vulnerability on dangerous bosses if attribute requirements permit; one curse by default.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "coverage"
+            }
+          ]
+        },
+        {
+          "name": "Thunderous Leap",
+          "tier": 9,
+          "color": "g",
+          "attr": [
+            0,
+            100,
+            0
+          ],
+          "type": "Attack",
+          "stage": "T9 · alternative detonator",
+          "notes": "Detonates spearheads on landing; useful shock and mobility. Do not leap into dangerous boss attacks; ranged Explosive Spear remains safer when it works.",
+          "supports": [
+            {
+              "name": "Efficiency I",
+              "tier": 1,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "utility cost"
+            },
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "attr": [
+                0,
+                0,
+                100
+              ],
+              "type": "Support",
+              "role": "detonation coverage"
+            }
+          ]
+        }
+      ],
+      "gemCuttingOrder": [
+        "T1 Explosive Spear, Disengage",
+        "T3 Rake; optional Enfeeble",
+        "T4 Spirit Wind Dancer first, Herald of Blood when safe",
+        "T5 Rapid Assault · first lesser jeweller",
+        "T7 Blood Hunt; optional Vulnerability",
+        "T9 Thunderous Leap",
+        "Upgrade main skill each eligible tier; higher ranks replace same-family supports"
+      ],
+      "gems": [
+        [
+          "Explosive Spear",
+          "g",
+          "Magnified Area I (coverage) · Efficiency I (mana / utility)",
+          "Throw through packs; fire conversion means Brutality is not suitable here. Use to trigger embedded spearheads at range; test timing against a safe enemy."
+        ],
+        [
+          "Disengage",
+          "g",
+          "",
+          "Use to create distance; do not assume a guaranteed escape from every animation. Avoid jumping into unexplored packs."
+        ],
+        [
+          "Rake",
+          "g",
+          "Brutality I (early physical damage; transfer if scarce) · Rapid Attacks I (early speed; transfer if scarce)",
+          "Guaranteed bleed on hit. Use as early main skill until Rapid Assault unlocks; retain for broad packs. Transfer scarce supports to main skill."
+        ],
+        [
+          "Rapid Assault",
+          "g",
+          "Rapid Attacks I (first: shorter commitment) · Brutality I (second: physical hits and bleed) · Life Leech I (first extra socket if T2 available; recovery) · Rage I (extra socket / temporary T1 option; test boss uptime)",
+          "Six-stab sequence, final strike embeds a spearhead (max five per target, 30s). Detonators trigger a physical explosion that also bleeds. Short safe attack windows matter more than stacking all five. Quality improves additional spearhead chance and bleed magnitude. If the first extra socket arrives before a T2 support gem, use Rage I or Efficiency I until Life Leech I is available."
+        ],
+        [
+          "Herald of Blood",
+          "w",
+          "Magnified Area I (optional explosion coverage)",
+          "Explodes kills with Blood Loss. Prefer Wind Dancer if survival is shaky; reserve only when Spirit permits."
+        ],
+        [
+          "Wind Dancer",
+          "g",
+          "",
+          "Prioritize this over damage reservation while levelling in HC; inspect in-game evasion and uptime."
+        ],
+        [
+          "Blood Hunt",
+          "g",
+          "Brutality I (physical payoff) · Execute I (low-life finisher)",
+          "Consumes accumulated Blood Loss and Bleeding. Use after the bleed has dealt damage, then reapply Rapid Assault; do not spam or erase fresh strong bleeds."
+        ],
+        [
+          "Vulnerability",
+          "b",
+          "Magnified Area I (coverage)",
+          "Helps physical hits bypass armour; not a direct bleed multiplier. Use only when Intelligence and mana allow."
+        ],
+        [
+          "Enfeeble",
+          "b",
+          "Magnified Area I (coverage)",
+          "Use instead of Vulnerability on dangerous bosses if attribute requirements permit; one curse by default."
+        ],
+        [
+          "Thunderous Leap",
+          "g",
+          "Efficiency I (utility cost) · Magnified Area I (detonation coverage)",
+          "Detonates spearheads on landing; useful shock and mobility. Do not leap into dangerous boss attacks; ranged Explosive Spear remains safer when it works."
+        ]
+      ],
+      "passiveMilestones": [
+        {
+          "stage": "Act 1",
+          "summary": "Battle-hardened → Hard to Kill → Feel no Pain → Bloodletting",
+          "firstPoint": 1,
+          "lastPoint": 11,
+          "plannedNodes": [
+            {
+              "point": 1,
+              "id": "59779",
+              "name": "Armour and Evasion",
+              "effect": "+10 to Armour; +8 to Evasion Rating",
+              "choice": null,
+              "goal": "Battle-hardened",
+              "connectedFrom": "50986",
+              "connectedFromName": "Mercenary start",
+              "notable": false
+            },
+            {
+              "point": 2,
+              "id": "97",
+              "name": "Attack Speed",
+              "effect": "3% increased Attack Speed",
+              "choice": null,
+              "goal": "Battle-hardened",
+              "connectedFrom": "59779",
+              "connectedFromName": "Armour and Evasion",
+              "notable": false
+            },
+            {
+              "point": 3,
+              "id": "52442",
+              "name": "Attack Speed",
+              "effect": "3% increased Attack Speed",
+              "choice": null,
+              "goal": "Battle-hardened",
+              "connectedFrom": "97",
+              "connectedFromName": "Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 4,
+              "id": "34061",
+              "name": "Armour and Evasion",
+              "effect": "12% increased Armour and Evasion Rating",
+              "choice": null,
+              "goal": "Battle-hardened",
+              "connectedFrom": "52442",
+              "connectedFromName": "Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 5,
+              "id": "56910",
+              "name": "Battle-hardened",
+              "effect": "Hits against you have 20% reduced Critical Damage Bonus; 20% increased Armour and Evasion Rating; +5 to Strength and Dexterity",
+              "choice": null,
+              "goal": "Battle-hardened",
+              "connectedFrom": "34061",
+              "connectedFromName": "Armour and Evasion",
+              "notable": true
+            },
+            {
+              "point": 6,
+              "id": "14926",
+              "name": "Life Regeneration",
+              "effect": "Regenerate 0.2% of maximum Life per second",
+              "choice": null,
+              "goal": "Hard to Kill",
+              "connectedFrom": "56910",
+              "connectedFromName": "Battle-hardened",
+              "notable": false
+            },
+            {
+              "point": 7,
+              "id": "50609",
+              "name": "Hard to Kill",
+              "effect": "40% increased Flask Life Recovery rate; Regenerate 0.75% of maximum Life per second",
+              "choice": null,
+              "goal": "Hard to Kill",
+              "connectedFrom": "14926",
+              "connectedFromName": "Life Regeneration",
+              "notable": true
+            },
+            {
+              "point": 8,
+              "id": "47150",
+              "name": "Armour and Evasion",
+              "effect": "12% increased Armour and Evasion Rating",
+              "choice": null,
+              "goal": "Feel no Pain",
+              "connectedFrom": "56910",
+              "connectedFromName": "Battle-hardened",
+              "notable": false
+            },
+            {
+              "point": 9,
+              "id": "44836",
+              "name": "Feel no Pain",
+              "effect": "20% increased Armour and Evasion Rating; 20% increased Stun Threshold",
+              "choice": null,
+              "goal": "Feel no Pain",
+              "connectedFrom": "47150",
+              "connectedFromName": "Armour and Evasion",
+              "notable": true
+            },
+            {
+              "point": 10,
+              "id": "11916",
+              "name": "Life Regeneration",
+              "effect": "Regenerate 0.2% of maximum Life per second",
+              "choice": null,
+              "goal": "Bloodletting",
+              "connectedFrom": "50609",
+              "connectedFromName": "Hard to Kill",
+              "notable": false
+            },
+            {
+              "point": 11,
+              "id": "28370",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodletting",
+              "connectedFrom": "11916",
+              "connectedFromName": "Life Regeneration",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 2",
+          "summary": "Bloodletting → Heavy Weaponry → Fortifying Blood",
+          "firstPoint": 12,
+          "lastPoint": 25,
+          "plannedNodes": [
+            {
+              "point": 12,
+              "id": "7628",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodletting",
+              "connectedFrom": "28370",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 13,
+              "id": "55231",
+              "name": "Bleeding Chance",
+              "effect": "5% chance to inflict Bleeding on Hit",
+              "choice": null,
+              "goal": "Bloodletting",
+              "connectedFrom": "7628",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 14,
+              "id": "9857",
+              "name": "Bleeding Chance",
+              "effect": "5% chance to inflict Bleeding on Hit",
+              "choice": null,
+              "goal": "Bloodletting",
+              "connectedFrom": "55231",
+              "connectedFromName": "Bleeding Chance",
+              "notable": false
+            },
+            {
+              "point": 15,
+              "id": "54990",
+              "name": "Bloodletting",
+              "effect": "10% chance to inflict Bleeding on Hit; 15% increased Magnitude of Bleeding you inflict",
+              "choice": null,
+              "goal": "Bloodletting",
+              "connectedFrom": "9857",
+              "connectedFromName": "Bleeding Chance",
+              "notable": true
+            },
+            {
+              "point": 16,
+              "id": "38779",
+              "name": "Armour and Evasion",
+              "effect": "12% increased Armour and Evasion Rating",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "44836",
+              "connectedFromName": "Feel no Pain",
+              "notable": false
+            },
+            {
+              "point": 17,
+              "id": "44605",
+              "name": "Remorseless",
+              "effect": "15% increased Projectile Damage; 30% increased Stun Buildup against enemies within 2 metres; +5 to Strength and Dexterity",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "38779",
+              "connectedFromName": "Armour and Evasion",
+              "notable": true
+            },
+            {
+              "point": 18,
+              "id": "59881",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "44605",
+              "connectedFromName": "Remorseless",
+              "notable": false
+            },
+            {
+              "point": 19,
+              "id": "28556",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "59881",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 20,
+              "id": "53996",
+              "name": "Melee Damage",
+              "effect": "8% increased Melee Damage",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "28556",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 21,
+              "id": "17686",
+              "name": "Melee Damage ",
+              "effect": "10% increased Melee Damage",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "53996",
+              "connectedFromName": "Melee Damage",
+              "notable": false
+            },
+            {
+              "point": 22,
+              "id": "43575",
+              "name": "Melee Damage ",
+              "effect": "10% increased Melee Damage",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "17686",
+              "connectedFromName": "Melee Damage ",
+              "notable": false
+            },
+            {
+              "point": 23,
+              "id": "41512",
+              "name": "Heavy Weaponry",
+              "effect": "15% increased Melee Damage; 15% increased Stun Buildup with Melee Damage; +15 to Strength",
+              "choice": null,
+              "goal": "Heavy Weaponry",
+              "connectedFrom": "43575",
+              "connectedFromName": "Melee Damage ",
+              "notable": true
+            },
+            {
+              "point": 24,
+              "id": "16489",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Fortifying Blood",
+              "connectedFrom": "28556",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 25,
+              "id": "48568",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Fortifying Blood",
+              "connectedFrom": "16489",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 3",
+          "summary": "Fortifying Blood → Blurred Motion → Backup Plan → Defender's Resolve",
+          "firstPoint": 26,
+          "lastPoint": 40,
+          "plannedNodes": [
+            {
+              "point": 26,
+              "id": "26786",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Fortifying Blood",
+              "connectedFrom": "48568",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 27,
+              "id": "14340",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Fortifying Blood",
+              "connectedFrom": "26786",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 28,
+              "id": "26520",
+              "name": "Life Leech",
+              "effect": "8% increased amount of Life Leeched",
+              "choice": null,
+              "goal": "Fortifying Blood",
+              "connectedFrom": "14340",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 29,
+              "id": "37190",
+              "name": "Life Leech",
+              "effect": "8% increased amount of Life Leeched",
+              "choice": null,
+              "goal": "Fortifying Blood",
+              "connectedFrom": "26520",
+              "connectedFromName": "Life Leech",
+              "notable": false
+            },
+            {
+              "point": 30,
+              "id": "35855",
+              "name": "Fortifying Blood",
+              "effect": "15% increased amount of Life Leeched; 40% increased Armour and Evasion Rating while Leeching",
+              "choice": null,
+              "goal": "Fortifying Blood",
+              "connectedFrom": "37190",
+              "connectedFromName": "Life Leech",
+              "notable": true
+            },
+            {
+              "point": 31,
+              "id": "41646",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Blurred Motion",
+              "connectedFrom": "7628",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 32,
+              "id": "48670",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Blurred Motion",
+              "connectedFrom": "41646",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 33,
+              "id": "49231",
+              "name": "Attack Speed",
+              "effect": "3% increased Attack Speed",
+              "choice": null,
+              "goal": "Blurred Motion",
+              "connectedFrom": "48670",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 34,
+              "id": "5049",
+              "name": "Attack Speed and Dexterity",
+              "effect": "2% increased Attack Speed; +5 to Dexterity",
+              "choice": null,
+              "goal": "Blurred Motion",
+              "connectedFrom": "49231",
+              "connectedFromName": "Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 35,
+              "id": "42177",
+              "name": "Blurred Motion",
+              "effect": "5% increased Attack Speed; 10% increased Accuracy Rating; 5% increased Dexterity",
+              "choice": null,
+              "goal": "Blurred Motion",
+              "connectedFrom": "5049",
+              "connectedFromName": "Attack Speed and Dexterity",
+              "notable": true
+            },
+            {
+              "point": 36,
+              "id": "36170",
+              "name": "Armour and Evasion",
+              "effect": "12% increased Armour and Evasion Rating",
+              "choice": null,
+              "goal": "Backup Plan",
+              "connectedFrom": "7628",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 37,
+              "id": "53853",
+              "name": "Backup Plan",
+              "effect": "20% increased Armour and Evasion Rating; 40% increased Evasion Rating if you have been Hit Recently; 40% increased Armour if you haven't been Hit Recently",
+              "choice": null,
+              "goal": "Backup Plan",
+              "connectedFrom": "36170",
+              "connectedFromName": "Armour and Evasion",
+              "notable": true
+            },
+            {
+              "point": 38,
+              "id": "13241",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Defender's Resolve",
+              "connectedFrom": "48670",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 39,
+              "id": "51921",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Defender's Resolve",
+              "connectedFrom": "13241",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 40,
+              "id": "36629",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Defender's Resolve",
+              "connectedFrom": "51921",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 4",
+          "summary": "Defender's Resolve → Bloodthirsty → Bleeding Out",
+          "firstPoint": 41,
+          "lastPoint": 54,
+          "plannedNodes": [
+            {
+              "point": 41,
+              "id": "53373",
+              "name": "Stun Threshold",
+              "effect": "12% increased Stun Threshold",
+              "choice": null,
+              "goal": "Defender's Resolve",
+              "connectedFrom": "36629",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 42,
+              "id": "39517",
+              "name": "Block",
+              "effect": "5% increased Block chance",
+              "choice": null,
+              "goal": "Defender's Resolve",
+              "connectedFrom": "53373",
+              "connectedFromName": "Stun Threshold",
+              "notable": false
+            },
+            {
+              "point": 43,
+              "id": "64327",
+              "name": "Defender's Resolve",
+              "effect": "12% increased Block chance; Your Heavy Stun buildup empties 50% faster",
+              "choice": null,
+              "goal": "Defender's Resolve",
+              "connectedFrom": "39517",
+              "connectedFromName": "Block",
+              "notable": true
+            },
+            {
+              "point": 44,
+              "id": "51299",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "48670",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 45,
+              "id": "35265",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "51299",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 46,
+              "id": "31903",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "35265",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 47,
+              "id": "37612",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "31903",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 48,
+              "id": "13279",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "37612",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 49,
+              "id": "2864",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "13279",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 50,
+              "id": "21468",
+              "name": "Life Leech",
+              "effect": "8% increased amount of Life Leeched",
+              "choice": null,
+              "goal": "Bloodthirsty",
+              "connectedFrom": "2864",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 51,
+              "id": "39274",
+              "name": "Life Leech",
+              "effect": "Leech Life 8% slower",
+              "choice": null,
+              "goal": "Bloodthirsty",
+              "connectedFrom": "21468",
+              "connectedFromName": "Life Leech",
+              "notable": false
+            },
+            {
+              "point": 52,
+              "id": "2119",
+              "name": "Life Leech",
+              "effect": "10% increased amount of Life Leeched",
+              "choice": null,
+              "goal": "Bloodthirsty",
+              "connectedFrom": "39274",
+              "connectedFromName": "Life Leech",
+              "notable": false
+            },
+            {
+              "point": 53,
+              "id": "10772",
+              "name": "Bloodthirsty",
+              "effect": "20% increased Damage while Leeching; 10% increased Attack Speed while Leeching; 30% increased Armour and Evasion Rating while Leeching",
+              "choice": null,
+              "goal": "Bloodthirsty",
+              "connectedFrom": "2119",
+              "connectedFromName": "Life Leech",
+              "notable": true
+            },
+            {
+              "point": 54,
+              "id": "59480",
+              "name": "Area Damage",
+              "effect": "10% increased Attack Area Damage",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "2864",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Interludes",
+          "summary": "Bleeding Out → Roll and Strike",
+          "firstPoint": 55,
+          "lastPoint": 74,
+          "plannedNodes": [
+            {
+              "point": 55,
+              "id": "3999",
+              "name": "Area Damage",
+              "effect": "10% increased Attack Area Damage",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "59480",
+              "connectedFromName": "Area Damage",
+              "notable": false
+            },
+            {
+              "point": 56,
+              "id": "36522",
+              "name": "Attack Area",
+              "effect": "6% increased Area of Effect for Attacks",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "3999",
+              "connectedFromName": "Area Damage",
+              "notable": false
+            },
+            {
+              "point": 57,
+              "id": "54099",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bleeding Out",
+              "connectedFrom": "36522",
+              "connectedFromName": "Attack Area",
+              "notable": false
+            },
+            {
+              "point": 58,
+              "id": "2847",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bleeding Out",
+              "connectedFrom": "54099",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 59,
+              "id": "52125",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Bleeding Out",
+              "connectedFrom": "2847",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 60,
+              "id": "21721",
+              "name": "Bleeding Chance",
+              "effect": "5% chance to inflict Bleeding on Hit",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "52125",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 61,
+              "id": "55066",
+              "name": "Attack Damage vs Bleeding Enemies",
+              "effect": "16% increased Attack Damage against Bleeding Enemies",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "21721",
+              "connectedFromName": "Bleeding Chance",
+              "notable": false
+            },
+            {
+              "point": 62,
+              "id": "19796",
+              "name": "Attack Damage vs Bleeding Enemies",
+              "effect": "16% increased Attack Damage against Bleeding Enemies",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "55066",
+              "connectedFromName": "Attack Damage vs Bleeding Enemies",
+              "notable": false
+            },
+            {
+              "point": 63,
+              "id": "18308",
+              "name": "Bleeding Out",
+              "effect": "+250 to Accuracy against Bleeding Enemies; Bleeding you inflict deals Damage 10% faster",
+              "choice": null,
+              "goal": "Bleeding Out",
+              "connectedFrom": "19796",
+              "connectedFromName": "Attack Damage vs Bleeding Enemies",
+              "notable": true
+            },
+            {
+              "point": 64,
+              "id": "42250",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "26786",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 65,
+              "id": "16484",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "42250",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 66,
+              "id": "18923",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "16484",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 67,
+              "id": "61976",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "18923",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 68,
+              "id": "7526",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "61976",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 69,
+              "id": "54975",
+              "name": "Slow Effect",
+              "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "7526",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 70,
+              "id": "45774",
+              "name": "Slow Effect",
+              "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "54975",
+              "connectedFromName": "Slow Effect",
+              "notable": false
+            },
+            {
+              "point": 71,
+              "id": "26772",
+              "name": "Slow Effect",
+              "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "45774",
+              "connectedFromName": "Slow Effect",
+              "notable": false
+            },
+            {
+              "point": 72,
+              "id": "24240",
+              "name": "Time Manipulation",
+              "effect": "Debuffs you inflict have 10% increased Slow Magnitude; Debuffs on you expire 20% faster",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "26772",
+              "connectedFromName": "Slow Effect",
+              "notable": true
+            },
+            {
+              "point": 73,
+              "id": "11764",
+              "name": "Debuff Expiry",
+              "effect": "Debuffs on you expire 10% faster",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "24240",
+              "connectedFromName": "Time Manipulation",
+              "notable": false
+            },
+            {
+              "point": 74,
+              "id": "38878",
+              "name": "Debuff Expiry",
+              "effect": "Debuffs on you expire 10% faster",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "11764",
+              "connectedFromName": "Debuff Expiry",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Early maps",
+          "summary": "Roll and Strike → Precise Point → Rapid Strike → Reaching Strike",
+          "firstPoint": 75,
+          "lastPoint": 104,
+          "plannedNodes": [
+            {
+              "point": 75,
+              "id": "34898",
+              "name": "Debuff Expiry",
+              "effect": "Debuffs on you expire 10% faster",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "38878",
+              "connectedFromName": "Debuff Expiry",
+              "notable": false
+            },
+            {
+              "point": 76,
+              "id": "38463",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "34898",
+              "connectedFromName": "Debuff Expiry",
+              "notable": false
+            },
+            {
+              "point": 77,
+              "id": "30657",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "38463",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 78,
+              "id": "24786",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Roll and Strike",
+              "connectedFrom": "30657",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 79,
+              "id": "21225",
+              "name": "Spear Damage",
+              "effect": "10% increased Damage with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "24786",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 80,
+              "id": "9240",
+              "name": "Spear Damage",
+              "effect": "10% increased Damage with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "21225",
+              "connectedFromName": "Spear Damage",
+              "notable": false
+            },
+            {
+              "point": 81,
+              "id": "36677",
+              "name": "Spear Damage",
+              "effect": "10% increased Damage with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "9240",
+              "connectedFromName": "Spear Damage",
+              "notable": false
+            },
+            {
+              "point": 82,
+              "id": "9227",
+              "name": "Focused Thrust",
+              "effect": "75% increased Melee Damage with Spears while Surrounded; 40% increased Projectile Damage with Spears while there are no Enemies within 3m",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "36677",
+              "connectedFromName": "Spear Damage",
+              "notable": true
+            },
+            {
+              "point": 83,
+              "id": "35223",
+              "name": "Spear Attack Speed",
+              "effect": "3% increased Attack Speed with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "9227",
+              "connectedFromName": "Focused Thrust",
+              "notable": false
+            },
+            {
+              "point": 84,
+              "id": "55680",
+              "name": "Spear Attack Speed",
+              "effect": "3% increased Attack Speed with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "35223",
+              "connectedFromName": "Spear Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 85,
+              "id": "61112",
+              "name": "Roll and Strike",
+              "effect": "25% increased Damage with Spears; 10% increased Attack Speed with Spears",
+              "choice": null,
+              "goal": "Roll and Strike",
+              "connectedFrom": "55680",
+              "connectedFromName": "Spear Attack Speed",
+              "notable": true
+            },
+            {
+              "point": 86,
+              "id": "19767",
+              "name": "Spear Attack Speed",
+              "effect": "3% increased Attack Speed with Spears",
+              "choice": null,
+              "goal": "Precise Point",
+              "connectedFrom": "35223",
+              "connectedFromName": "Spear Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 87,
+              "id": "13895",
+              "name": "Precise Point",
+              "effect": "25% increased Damage with Spears; 25% increased Accuracy Rating with Spears",
+              "choice": null,
+              "goal": "Precise Point",
+              "connectedFrom": "19767",
+              "connectedFromName": "Spear Attack Speed",
+              "notable": true
+            },
+            {
+              "point": 88,
+              "id": "43044",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "7526",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 89,
+              "id": "63566",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "43044",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 90,
+              "id": "65207",
+              "name": "Slow Effect on You",
+              "effect": "8% reduced Slowing Potency of Debuffs on You",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "63566",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 91,
+              "id": "51606",
+              "name": "Freedom of Movement",
+              "effect": "20% increased Evasion Rating; 10% reduced Slowing Potency of Debuffs on You; 5% reduced Movement Speed Penalty from using Skills while moving",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "65207",
+              "connectedFromName": "Slow Effect on You",
+              "notable": true
+            },
+            {
+              "point": 92,
+              "id": "12120",
+              "name": "Slow Effect on You",
+              "effect": "8% reduced Slowing Potency of Debuffs on You",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "51606",
+              "connectedFromName": "Freedom of Movement",
+              "notable": false
+            },
+            {
+              "point": 93,
+              "id": "35901",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "12120",
+              "connectedFromName": "Slow Effect on You",
+              "notable": false
+            },
+            {
+              "point": 94,
+              "id": "62464",
+              "name": "Evasion",
+              "effect": "15% increased Evasion Rating",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "35901",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 95,
+              "id": "17854",
+              "name": "Escape Velocity",
+              "effect": "3% increased Movement Speed; 30% increased Evasion Rating",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "62464",
+              "connectedFromName": "Evasion",
+              "notable": true
+            },
+            {
+              "point": 96,
+              "id": "55275",
+              "name": "Evasion",
+              "effect": "15% increased Evasion Rating",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "17854",
+              "connectedFromName": "Escape Velocity",
+              "notable": false
+            },
+            {
+              "point": 97,
+              "id": "12890",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "55275",
+              "connectedFromName": "Evasion",
+              "notable": false
+            },
+            {
+              "point": 98,
+              "id": "42118",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "12890",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 99,
+              "id": "2408",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Dexterity for spear/green gem requirements; otherwise Strength for life/red supports; Intelligence only for curse requirements",
+              "goal": "Rapid Strike",
+              "connectedFrom": "42118",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 100,
+              "id": "56761",
+              "name": "Melee Damage",
+              "effect": "8% increased Melee Damage",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "2408",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 101,
+              "id": "48531",
+              "name": "Melee Attack Speed",
+              "effect": "3% increased Melee Attack Speed",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "56761",
+              "connectedFromName": "Melee Damage",
+              "notable": false
+            },
+            {
+              "point": 102,
+              "id": "13987",
+              "name": "Melee Attack Speed",
+              "effect": "3% increased Melee Attack Speed",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "48531",
+              "connectedFromName": "Melee Attack Speed",
+              "notable": false
+            },
+            {
+              "point": 103,
+              "id": "7604",
+              "name": "Rapid Strike",
+              "effect": "+30 to Accuracy Rating; 8% increased Melee Attack Speed",
+              "choice": null,
+              "goal": "Rapid Strike",
+              "connectedFrom": "13987",
+              "connectedFromName": "Melee Attack Speed",
+              "notable": true
+            },
+            {
+              "point": 104,
+              "id": "35985",
+              "name": "Melee Damage",
+              "effect": "10% increased Melee Damage",
+              "choice": null,
+              "goal": "Reaching Strike",
+              "connectedFrom": "7604",
+              "connectedFromName": "Rapid Strike",
+              "notable": false
+            }
+          ]
+        }
+      ],
+      "passivePriorities": [
+        "Battle-hardened",
+        "Hard to Kill",
+        "Feel no Pain",
+        "Bloodletting",
+        "Heavy Weaponry",
+        "Fortifying Blood",
+        "Blurred Motion",
+        "Backup Plan",
+        "Defender's Resolve",
+        "Bloodthirsty",
+        "Bleeding Out",
+        "Roll and Strike",
+        "Precise Point",
+        "Rapid Strike",
+        "Reaching Strike"
+      ],
+      "totalPoints": 104,
+      "mana": "Rapid Assault is relatively expensive. Sustain with mana flask, mana regeneration or physical attack mana leech on equipment. Use Efficiency I if the complete cycle cannot be sustained; avoid overcasting optional utilities.",
+      "chase": "No required unique. Chainsting Hunting Spear is an early optional physical/pin find, not a mandatory target; compare actual physical DPS and attack speed against rares. Late chase: high physical rare spear, strong shield and quality Rapid Assault. Avoid trading life or resists for damage.",
+      "checklist": [
+        "Acquire physical spear and shield",
+        "Cut Rapid Assault at T5",
+        "Verify detonator triggers embedded spearheads",
+        "First lesser jeweller on Rapid Assault",
+        "Confirm life/mana sustain through a boss cycle",
+        "Cap elemental resists before maps",
+        "Complete trials only when safe",
+        "Test sustained T1 boss before escalating"
       ]
     }
   }
