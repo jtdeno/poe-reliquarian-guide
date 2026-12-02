@@ -19908,7 +19908,7 @@
       "preservedInDashboard": true
     }
   },
-  "activePoE2Build": "crimson",
+  "activePoE2Build": "caldera",
   "thunderweaver": {
     "format": "poe2-thunderweaver-plan-v1",
     "publishedAt": "2026-11-29",
@@ -22905,7 +22905,7 @@
               "notable": true
             },
             {
-              "point": 15,
+              "point": 14,
               "id": "14666",
               "name": "Stun and Ailment Threshold from Energy Shield",
               "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
@@ -22916,7 +22916,7 @@
               "notable": false
             },
             {
-              "point": 16,
+              "point": 15,
               "id": "9642",
               "name": "Dampening Shield",
               "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
@@ -24074,31 +24074,31 @@
     },
     "stats": {
       "level": 37,
-      "life": 833.0,
-      "energyShield": 0.0,
-      "armour": 1973.0,
-      "evasion": 1049.0,
-      "mana": 274.0,
+      "life": 833,
+      "energyShield": 0,
+      "armour": 1973,
+      "evasion": 1049,
+      "mana": 274,
       "manaRegen": 12.4,
       "lifeRegen": 15.9,
-      "spirit": 30.0,
-      "unreservedSpirit": 0.0,
-      "str": 92.0,
-      "dex": 77.0,
-      "int": 12.0,
-      "accuracy": 689.0,
-      "blockPoB": 20.0,
-      "fireResistPoB": 18.0,
-      "coldResistPoB": 12.0,
-      "lightningResistPoB": -24.0,
-      "chaosResistPoB": 0.0,
+      "spirit": 30,
+      "unreservedSpirit": 0,
+      "str": 92,
+      "dex": 77,
+      "int": 12,
+      "accuracy": 689,
+      "blockPoB": 20,
+      "fireResistPoB": 18,
+      "coldResistPoB": 12,
+      "lightningResistPoB": -24,
+      "chaosResistPoB": 0,
       "estimatedGearResist": {
         "fire": 68,
         "cold": 62,
         "lightning": 36
       },
       "rapidAssaultLevel": 9,
-      "rapidAssaultManaCost": 34.0,
+      "rapidAssaultManaCost": 34,
       "rapidAssaultUseRate": 0.713,
       "rapidAssaultManaPerSecond": 24.242,
       "rapidAssaultCombinedDpsPoB": 29.172784842132,
@@ -26260,31 +26260,31 @@
         },
         "stats": {
           "level": 33,
-          "life": 690.0,
-          "energyShield": 0.0,
-          "armour": 1531.0,
-          "evasion": 702.0,
-          "mana": 271.0,
+          "life": 690,
+          "energyShield": 0,
+          "armour": 1531,
+          "evasion": 702,
+          "mana": 271,
           "manaRegen": 12.2,
           "lifeRegen": 17.7,
-          "spirit": 30.0,
-          "unreservedSpirit": 0.0,
-          "str": 72.0,
-          "dex": 77.0,
-          "int": 12.0,
-          "accuracy": 665.0,
-          "blockPoB": 20.0,
-          "fireResistPoB": 2.0,
-          "coldResistPoB": -1.0,
-          "lightningResistPoB": -22.0,
-          "chaosResistPoB": 0.0,
+          "spirit": 30,
+          "unreservedSpirit": 0,
+          "str": 72,
+          "dex": 77,
+          "int": 12,
+          "accuracy": 665,
+          "blockPoB": 20,
+          "fireResistPoB": 2,
+          "coldResistPoB": -1,
+          "lightningResistPoB": -22,
+          "chaosResistPoB": 0,
           "estimatedGearResist": {
             "fire": 62,
             "cold": 49,
             "lightning": 38
           },
           "rapidAssaultLevel": 8,
-          "rapidAssaultManaCost": 31.0,
+          "rapidAssaultManaCost": 31,
           "rapidAssaultUseRate": 0.713,
           "rapidAssaultManaPerSecond": 22.103,
           "rapidAssaultCombinedDpsPoB": 21.638435843684,
@@ -26456,31 +26456,31 @@
             },
             "stats": {
               "level": 30,
-              "life": 570.0,
-              "energyShield": 0.0,
-              "armour": 1097.0,
-              "evasion": 702.0,
-              "mana": 249.0,
+              "life": 570,
+              "energyShield": 0,
+              "armour": 1097,
+              "evasion": 702,
+              "mana": 249,
               "manaRegen": 11.3,
               "lifeRegen": 19.8,
-              "spirit": 30.0,
-              "unreservedSpirit": 0.0,
-              "str": 72.0,
-              "dex": 81.0,
-              "int": 12.0,
-              "accuracy": 726.0,
-              "blockPoB": 20.0,
-              "fireResistPoB": 3.0,
-              "coldResistPoB": -29.0,
-              "lightningResistPoB": 0.0,
-              "chaosResistPoB": 0.0,
+              "spirit": 30,
+              "unreservedSpirit": 0,
+              "str": 72,
+              "dex": 81,
+              "int": 12,
+              "accuracy": 726,
+              "blockPoB": 20,
+              "fireResistPoB": 3,
+              "coldResistPoB": -29,
+              "lightningResistPoB": 0,
+              "chaosResistPoB": 0,
               "estimatedGearResist": {
                 "fire": 63,
                 "cold": 21,
                 "lightning": 60
               },
               "rapidAssaultLevel": 8,
-              "rapidAssaultManaCost": 31.0,
+              "rapidAssaultManaCost": 31,
               "rapidAssaultUseRate": 0.775,
               "rapidAssaultManaPerSecond": 24.025,
               "rapidAssaultCombinedDpsPoB": 20.086956197368,
@@ -26649,31 +26649,31 @@
                 },
                 "stats": {
                   "level": 25,
-                  "life": 472.0,
-                  "energyShield": 0.0,
-                  "armour": 560.0,
-                  "evasion": 664.0,
-                  "mana": 205.0,
+                  "life": 472,
+                  "energyShield": 0,
+                  "armour": 560,
+                  "evasion": 664,
+                  "mana": 205,
                   "manaRegen": 9.3,
                   "lifeRegen": 18.6,
-                  "spirit": 30.0,
-                  "unreservedSpirit": 0.0,
-                  "str": 53.0,
-                  "dex": 67.0,
-                  "int": 7.0,
-                  "accuracy": 562.0,
-                  "blockPoB": 20.0,
-                  "fireResistPoB": 3.0,
-                  "coldResistPoB": -29.0,
-                  "lightningResistPoB": -20.0,
-                  "chaosResistPoB": 0.0,
+                  "spirit": 30,
+                  "unreservedSpirit": 0,
+                  "str": 53,
+                  "dex": 67,
+                  "int": 7,
+                  "accuracy": 562,
+                  "blockPoB": 20,
+                  "fireResistPoB": 3,
+                  "coldResistPoB": -29,
+                  "lightningResistPoB": -20,
+                  "chaosResistPoB": 0,
                   "estimatedGearResist": {
                     "fire": 63,
                     "cold": 21,
                     "lightning": 40
                   },
                   "rapidAssaultLevel": 6,
-                  "rapidAssaultManaCost": 22.0,
+                  "rapidAssaultManaCost": 22,
                   "rapidAssaultUseRate": 0.7552,
                   "rapidAssaultManaPerSecond": 16.6144,
                   "rapidAssaultCombinedDpsPoB": 13.358352565487,
@@ -27006,6 +27006,326 @@
         }
       },
       "summary": "Level 37; +6 regular passives, new boots/belt; same weapon, no dedicated bleed support."
+    }
+  },
+  "caldera": {
+    "format": "poe2-caldera-plan-v1",
+    "publishedAt": "2026-12-01",
+    "character": {
+      "label": "Caldera Stormweaver",
+      "class": "Sorceress",
+      "plannedAscendancy": "Stormweaver",
+      "ascendancy": null,
+      "level": null,
+      "act": null,
+      "status": "planning",
+      "league": "HCSSF Forbidden Rites",
+      "stage": "New random challenge"
+    },
+    "source": {
+      "treeVersion": "0_5",
+      "startNode": "54447",
+      "routeValidation": "First 15 nodes reuse previously validated Sorceress route edges; later route unverified.",
+      "references": [
+        "https://poe2db.tw/us/Volcano",
+        "https://poe2db.tw/us/Stormweaver",
+        "https://poe2db.tw/us/Shockwave_Totem"
+      ]
+    },
+    "progress": {
+      "completedPassiveIds": [],
+      "completedTaskIds": [],
+      "allocatedPassivePoints": null,
+      "ascendancyPoints": null
+    },
+    "stats": {},
+    "findings": [
+      "Planning only; no character export or completed nodes.",
+      "Volcano T1 requires Strength and Intelligence. Full channel increases initial eruption only, not later sprays.",
+      "Totem interaction and overlap damage are untested. Preserve generic spell scaling for fallback."
+    ],
+    "skills": [],
+    "gear": [],
+    "nextActions": [
+      "Cut Volcano",
+      "Acquire caster weapon",
+      "Test Overabundance and duration",
+      "Verify slam interaction"
+    ],
+    "plan": {
+      "mainSkill": "Volcano",
+      "campaign": [
+        [
+          "Act 1",
+          "Cut Volcano first (T1, Str/Int); keep gem level current. Use Prolonged Duration I and Burgeon I; test Overabundance I in place of Burgeon. Frost Bomb for exposure; short channels on packs, full channels only during safe openings."
+        ],
+        [
+          "Act 2",
+          "Fire Penetration I (T2); test Shockwave Totem (T3, Strength) on a Volcano, without investing in attack damage. Upgrade Volcano and mana flask. First trial only with safe defenses."
+        ],
+        [
+          "Act 3",
+          "First lesser jeweller to Volcano. Test multiple Volcano overlap and duration; manual Elemental Weakness if available. Improve ES, life, resistances and recovery."
+        ],
+        [
+          "Act 4 / interludes",
+          "Cap elemental resistances, build positive chaos resistance, maintain movement speed and reliable recovery. Scale spell levels, fire and area damage, then crit only if justified."
+        ],
+        [
+          "Early maps",
+          "Normal or lightly rolled T1; avoid dangerous damage, crit and recovery mods. Test mobile bosses before pushing tiers."
+        ]
+      ],
+      "gear": [
+        [
+          "Weapon",
+          "Wand + focus or caster staff: +fire/all spell levels, spell/fire damage, cast speed and mana. Shield alternative for HC block; separate slam weapon only if testing requires it."
+        ],
+        [
+          "Armour",
+          "Pure ES target with life and resistances; armour/ES acceptable with better defenses. Movement speed boots."
+        ],
+        [
+          "Jewellery",
+          "Life, resistances, Strength/Intelligence, mana regeneration."
+        ],
+        [
+          "Flasks / charms",
+          "Current life and mana flask bases; freeze/stun/poison protection as needed."
+        ]
+      ],
+      "ascendancy": [
+        [
+          "First trial",
+          "Tempest Caller → prerequisite toward Multiplying Squalls (verify connection in game)."
+        ],
+        [
+          "Second trial",
+          "Multiplying Squalls: +2 elemental skill limits. Test three Volcanoes."
+        ],
+        [
+          "Later trials",
+          "Constant Gale / Force of Will for mana and cast speed, or Shaper of Storms for shock; decide after actual checkpoint."
+        ]
+      ],
+      "rotation": "Clear: short-channel Volcano ahead of enemies → move → repeat as needed. Boss: Frost Bomb → curse when available → full-channel Volcano during safe opening → place additional Volcanoes if limit permits → dodge; test totem slams separately. Never stand still merely to finish a channel.",
+      "passiveMilestones": [
+        {
+          "stage": "Opening",
+          "firstPoint": 1,
+          "lastPoint": 15,
+          "plannedNodes": [
+            {
+              "point": 1,
+              "id": "44871",
+              "name": "Energy Shield",
+              "effect": "+10 to maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "54447",
+              "connectedFromName": "Sorceress start",
+              "notable": false
+            },
+            {
+              "point": 2,
+              "id": "30346",
+              "name": "Energy Shield",
+              "effect": "+10 to maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "44871",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 3,
+              "id": "34006",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "30346",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 4,
+              "id": "15408",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "34006",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 5,
+              "id": "2254",
+              "name": "Pure Energy",
+              "effect": "30% increased maximum Energy Shield; +10 to Intelligence",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "15408",
+              "connectedFromName": "Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 6,
+              "id": "60685",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 7,
+              "id": "1826",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "60685",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 8,
+              "id": "39037",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "1826",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 9,
+              "id": "57710",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "39037",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 10,
+              "id": "4456",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 11,
+              "id": "34058",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Intelligence by default; Strength or Dexterity for requirements",
+              "goal": "Emboldening Lead",
+              "connectedFrom": "4456",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 12,
+              "id": "36286",
+              "name": "Spell and Minion Damage",
+              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Emboldening Lead",
+              "connectedFrom": "34058",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 13,
+              "id": "14033",
+              "name": "Spell and Minion Damage",
+              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
+              "choice": null,
+              "goal": "Emboldening Lead",
+              "connectedFrom": "36286",
+              "connectedFromName": "Spell and Minion Damage",
+              "notable": false
+            },
+            {
+              "point": 14,
+              "id": "14666",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 15,
+              "id": "9642",
+              "name": "Dampening Shield",
+              "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Dampening Shield",
+              "connectedFrom": "14666",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": true
+            }
+          ]
+        }
+      ],
+      "passivePriorities": [
+        [
+          "After opening",
+          "Fire/elemental spell damage, cast speed, mana and ES recovery; exact route pending validation."
+        ]
+      ],
+      "gemCards": [
+        {
+          "name": "Volcano",
+          "tier": 1,
+          "color": "r",
+          "notes": "Prolonged Duration I (T1, red); Burgeon I (T1, red); Overabundance I (T1, test instead); Fire Penetration I (T2). First lesser jeweller here.",
+          "supports": []
+        },
+        {
+          "name": "Frost Bomb",
+          "tier": 1,
+          "color": "b",
+          "notes": "Magnified Area I; Potent Exposure (T2).",
+          "supports": []
+        },
+        {
+          "name": "Shockwave Totem",
+          "tier": 3,
+          "color": "r",
+          "notes": "Experimental slam trigger; Prolonged Duration I or Efficiency I. No attack scaling commitment.",
+          "supports": []
+        },
+        {
+          "name": "Elemental Weakness",
+          "tier": 7,
+          "color": "b",
+          "notes": "Manual boss curse; Magnified Area I if needed.",
+          "supports": []
+        },
+        {
+          "name": "Fireball",
+          "tier": 9,
+          "color": "b",
+          "notes": "Possible fallback; check current requirements before cutting.",
+          "supports": []
+        }
+      ]
     }
   }
 }
