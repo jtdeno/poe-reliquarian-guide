@@ -27025,12 +27025,16 @@
     "source": {
       "treeVersion": "0_5",
       "startNode": "54447",
-      "routeValidation": "First 15 nodes reuse previously validated Sorceress route edges; later route unverified.",
+      "routeValidation": "106 unique regular nodes, checked against PoB 0_5 adjacency; Sorceress base variants; no completion inferred. GGG independent cross-check not performed.",
       "references": [
         "https://poe2db.tw/us/Volcano",
         "https://poe2db.tw/us/Stormweaver",
-        "https://poe2db.tw/us/Shockwave_Totem"
-      ]
+        "https://poe2db.tw/us/Shockwave_Totem",
+        "https://poe2db.tw/us/Frost_Bomb",
+        "https://poe2db.tw/us/Mana_Remnants",
+        "https://poe2db.tw/us/Spirit_Gems"
+      ],
+      "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2"
     },
     "progress": {
       "completedPassiveIds": [],
@@ -27040,226 +27044,286 @@
     },
     "stats": {},
     "findings": [
-      "Planning only; no character export or completed nodes.",
-      "Volcano T1 requires Strength and Intelligence. Full channel increases initial eruption only, not later sprays.",
-      "Totem interaction and overlap damage are untested. Preserve generic spell scaling for fallback."
+      "Planning only; no character snapshot.",
+      "Volcano channel stages improve initial eruption only. Subsequent sprays every 0.5s; slam-triggered spray possible, destroyed after 10 slams.",
+      "Totem interaction and overlap remain untested."
     ],
     "skills": [],
     "gear": [],
     "nextActions": [
-      "Cut Volcano",
-      "Acquire caster weapon",
-      "Test Overabundance and duration",
-      "Verify slam interaction"
+      "Cut Volcano and Frost Bomb",
+      "Equip caster weapon and movement boots",
+      "Test duration versus Overabundance on stationary target",
+      "First Spirit reservation"
     ],
     "plan": {
       "mainSkill": "Volcano",
       "campaign": [
         [
-          "Act 1",
-          "Cut Volcano first (T1, Str/Int); keep gem level current. Use Prolonged Duration I and Burgeon I; test Overabundance I in place of Burgeon. Frost Bomb for exposure; short channels on packs, full channels only during safe openings."
+          "Act 1 · points 1–11",
+          "Volcano first, then Frost Bomb and optional Flame Wall. Cut higher Volcano tiers before utility. Prolonged Duration I + Burgeon I; test short versus full channels on rares. Acquire wand/focus and movement boots. First 30 Spirit: Arctic Armour; Mana Remnants alternative."
         ],
         [
-          "Act 2",
-          "Fire Penetration I (T2); test Shockwave Totem (T3, Strength) on a Volcano, without investing in attack damage. Upgrade Volcano and mana flask. First trial only with safe defenses."
+          "Act 2 · points 12–25",
+          "T2 Fire Penetration I replaces Burgeon for resistant bosses until third socket. T3 Shockwave Totem optional, second martial weapon set; compare spray count on same target. T7 Elemental Weakness. Aim 60–75% relevant boss res, healthy ES/life, current flasks; first trial Tempest Caller when comfortable."
         ],
         [
-          "Act 3",
-          "First lesser jeweller to Volcano. Test multiple Volcano overlap and duration; manual Elemental Weakness if available. Improve ES, life, resistances and recovery."
+          "Act 3 · points 26–40",
+          "First lesser jeweller to Volcano. Upgrade gem at every tier; add Fireball only for clear if needed. Improve ES recharge and chaos resistance. Second trial Multiplying Squalls when safe; remove Overabundance initially and test three Volcanoes."
         ],
         [
-          "Act 4 / interludes",
-          "Cap elemental resistances, build positive chaos resistance, maintain movement speed and reliable recovery. Scale spell levels, fire and area damage, then crit only if justified."
+          "Act 4 · points 41–55",
+          "Cap elemental resists after penalties; positive chaos resistance and upgraded armour. Test stationary vs moving boss rotation. Never trade defenses for an unproven slam setup."
         ],
         [
-          "Early maps",
-          "Normal or lightly rolled T1; avoid dangerous damage, crit and recovery mods. Test mobile bosses before pushing tiers."
+          "Interludes · points 56–75",
+          "Finish permanent rewards; prioritize life/ES and recovery; target roughly 2k combined pool as provisional minimum before maps, preferably more. Third trial Constant Gale. Fourth trial only when mana recovery supports Force of Will."
+        ],
+        [
+          "Early maps · points 76+",
+          "Normal or lightly rolled T1. Improve spell levels, penetration, ES, life and recovery. Test sustained unbuffed boss damage before raising tier. Crit only after gear supports it; no Controlled Destruction with Tempest Caller."
         ]
       ],
       "gear": [
         [
-          "Weapon",
-          "Wand + focus or caster staff: +fire/all spell levels, spell/fire damage, cast speed and mana. Shield alternative for HC block; separate slam weapon only if testing requires it."
+          "Weapon set I",
+          "Wand + focus preferred: +fire/all spell levels, spell/fire damage, cast speed, mana. Shield for block if materially safer; staff if better actual damage without compromising defense."
         ],
         [
-          "Armour",
-          "Pure ES target with life and resistances; armour/ES acceptable with better defenses. Movement speed boots."
+          "Weapon set II",
+          "Optional martial weapon + shield for Shockwave Totem. Keep only if extra sprays and swap timing are proven. Check loss of ES, resistances and spell levels while swapped. No attack damage passives."
         ],
         [
-          "Jewellery",
-          "Life, resistances, Strength/Intelligence, mana regeneration."
+          "Body armour",
+          "Pure ES default; armour/ES acceptable when better life/resists. Prioritize high local ES, life and resistances; Spirit if available."
         ],
         [
-          "Flasks / charms",
-          "Current life and mana flask bases; freeze/stun/poison protection as needed."
+          "Helmet",
+          "ES, life, resistances, attributes."
+        ],
+        [
+          "Gloves",
+          "ES, life, resists; cast speed where eligible."
+        ],
+        [
+          "Boots",
+          "Movement speed first, then ES/life/resists."
+        ],
+        [
+          "Amulet",
+          "Spell/fire gem levels where available, life, mana, Strength/Intelligence, resists."
+        ],
+        [
+          "Rings",
+          "Life, resists, mana regeneration, attributes; damage after caps."
+        ],
+        [
+          "Belt",
+          "Life, resists, flask recovery, charm slots."
+        ],
+        [
+          "Flasks & charms",
+          "Current-tier life flask with immediate recovery if available; mana flask with recovery and charges. Freeze, stun or poison protection according to threats."
+        ],
+        [
+          "Crafting",
+          "Inspect vendors each level. Upgrade high ES bases using available currency; use resistance runes to cap. Compare actual spell output and mana cost before replacing weapon. Do not spend rare currency on a low-level sidegrade."
         ]
       ],
       "ascendancy": [
         [
-          "First trial",
-          "Tempest Caller → prerequisite toward Multiplying Squalls (verify connection in game)."
+          "Trial 1",
+          "65413 Spell Critical Chance → 12882 Tempest Caller",
+          "Triggers Elemental Storm on spell crit; keep crit enabled."
         ],
         [
-          "Second trial",
-          "Multiplying Squalls: +2 elemental skill limits. Test three Volcanoes."
+          "Trial 2",
+          "25618 Spell Critical Chance → 38578 Multiplying Squalls",
+          "+2 elemental skill limits; test three Volcanoes without Overabundance."
         ],
         [
-          "Later trials",
-          "Constant Gale / Force of Will for mana and cast speed, or Shaper of Storms for shock; decide after actual checkpoint."
+          "Trial 3",
+          "64789 Mana Regeneration → 8867 Constant Gale",
+          "Permanent Arcane Surge."
+        ],
+        [
+          "Trial 4",
+          "7246 Mana Regeneration → 39204 Force of Will",
+          "20% damage from mana before life; increased Arcane Surge effect as mana falls. Conditional: defer or choose another branch if mana unreliable."
         ]
       ],
-      "rotation": "Clear: short-channel Volcano ahead of enemies → move → repeat as needed. Boss: Frost Bomb → curse when available → full-channel Volcano during safe opening → place additional Volcanoes if limit permits → dodge; test totem slams separately. Never stand still merely to finish a channel.",
+      "rotation": "Clear: short Volcano on incoming pack, move immediately; Frost Bomb on tough packs, optional Fireball for moving stragglers. Boss: Frost Bomb → Elemental Weakness → channel Volcano during safe opening → move/dodge → place second/third Volcano if limit allows → refresh only expired ones. With set II, place totem beside Volcano, switch back immediately and compare sprays. Never force a full channel when danger approaches.",
       "passiveMilestones": [
         {
-          "stage": "Opening",
+          "stage": "Act 1",
           "firstPoint": 1,
-          "lastPoint": 15,
+          "lastPoint": 11,
+          "summary": "Raw Power · Elemental Force · Practiced Signs",
           "plannedNodes": [
             {
               "point": 1,
-              "id": "44871",
-              "name": "Energy Shield",
-              "effect": "+10 to maximum Energy Shield",
+              "id": "4739",
+              "name": "Spell Damage",
+              "effect": "10% increased Spell Damage",
               "choice": null,
-              "goal": "Pure Energy",
+              "goal": "Raw Power",
               "connectedFrom": "54447",
-              "connectedFromName": "Sorceress start",
+              "connectedFromName": "WITCH",
               "notable": false
             },
             {
               "point": 2,
-              "id": "30346",
-              "name": "Energy Shield",
-              "effect": "+10 to maximum Energy Shield",
+              "id": "18845",
+              "name": "Spell Damage",
+              "effect": "10% increased Spell Damage",
               "choice": null,
-              "goal": "Pure Energy",
-              "connectedFrom": "44871",
-              "connectedFromName": "Energy Shield",
+              "goal": "Raw Power",
+              "connectedFrom": "4739",
+              "connectedFromName": "Spell Damage",
               "notable": false
             },
             {
               "point": 3,
-              "id": "34006",
-              "name": "Energy Shield",
-              "effect": "15% increased maximum Energy Shield",
+              "id": "55807",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
               "choice": null,
-              "goal": "Pure Energy",
-              "connectedFrom": "30346",
-              "connectedFromName": "Energy Shield",
+              "goal": "Raw Power",
+              "connectedFrom": "18845",
+              "connectedFromName": "Spell Damage",
               "notable": false
             },
             {
               "point": 4,
-              "id": "15408",
-              "name": "Energy Shield",
-              "effect": "15% increased maximum Energy Shield",
+              "id": "6686",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
               "choice": null,
-              "goal": "Pure Energy",
-              "connectedFrom": "34006",
-              "connectedFromName": "Energy Shield",
+              "goal": "Raw Power",
+              "connectedFrom": "55807",
+              "connectedFromName": "Mana Regeneration",
               "notable": false
             },
             {
               "point": 5,
+              "id": "51184",
+              "name": "Raw Power",
+              "effect": "20% increased Spell Damage; +10 to Intelligence",
+              "choice": null,
+              "goal": "Raw Power",
+              "connectedFrom": "6686",
+              "connectedFromName": "Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 6,
+              "id": "22314",
+              "name": "Elemental Damage",
+              "effect": "8% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "51184",
+              "connectedFromName": "Raw Power",
+              "notable": false
+            },
+            {
+              "point": 7,
+              "id": "22821",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "22314",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 8,
+              "id": "3823",
+              "name": "Elemental Force",
+              "effect": "+3% to all Elemental Resistances; 20% increased Elemental Damage",
+              "choice": null,
+              "goal": "Elemental Force",
+              "connectedFrom": "22821",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            },
+            {
+              "point": 9,
+              "id": "29502",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "51184",
+              "connectedFromName": "Raw Power",
+              "notable": false
+            },
+            {
+              "point": 10,
+              "id": "36302",
+              "name": "Practiced Signs",
+              "effect": "6% increased Cast Speed",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "29502",
+              "connectedFromName": "Cast Speed",
+              "notable": true
+            },
+            {
+              "point": 11,
+              "id": "47307",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Pure Energy",
+              "connectedFrom": "36302",
+              "connectedFromName": "Practiced Signs",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 2",
+          "firstPoint": 12,
+          "lastPoint": 25,
+          "summary": "Pure Energy · Open Mind · Dampening Shield · Echoing Flames",
+          "plannedNodes": [
+            {
+              "point": 12,
               "id": "2254",
               "name": "Pure Energy",
               "effect": "30% increased maximum Energy Shield; +10 to Intelligence",
               "choice": null,
               "goal": "Pure Energy",
-              "connectedFrom": "15408",
-              "connectedFromName": "Energy Shield",
+              "connectedFrom": "47307",
+              "connectedFromName": "Cast Speed",
               "notable": true
             },
             {
-              "point": 6,
-              "id": "60685",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "2254",
-              "connectedFromName": "Pure Energy",
-              "notable": false
-            },
-            {
-              "point": 7,
-              "id": "1826",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "60685",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 8,
-              "id": "39037",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "1826",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 9,
-              "id": "57710",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "39037",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 10,
-              "id": "4456",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "57710",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 11,
-              "id": "34058",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Intelligence by default; Strength or Dexterity for requirements",
-              "goal": "Emboldening Lead",
-              "connectedFrom": "4456",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 12,
-              "id": "36286",
-              "name": "Spell and Minion Damage",
-              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
-              "choice": null,
-              "goal": "Emboldening Lead",
-              "connectedFrom": "34058",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
               "point": 13,
-              "id": "14033",
-              "name": "Spell and Minion Damage",
-              "effect": "10% increased Spell Damage; Minions deal 10% increased Damage",
+              "id": "3242",
+              "name": "Mana Regeneration",
+              "effect": "10% increased Mana Regeneration Rate",
               "choice": null,
-              "goal": "Emboldening Lead",
-              "connectedFrom": "36286",
-              "connectedFromName": "Spell and Minion Damage",
+              "goal": "Open Mind",
+              "connectedFrom": "51184",
+              "connectedFromName": "Raw Power",
               "notable": false
             },
             {
               "point": 14,
+              "id": "59636",
+              "name": "Open Mind",
+              "effect": "25% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Open Mind",
+              "connectedFrom": "3242",
+              "connectedFromName": "Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 15,
               "id": "14666",
               "name": "Stun and Ailment Threshold from Energy Shield",
               "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
@@ -27270,7 +27334,7 @@
               "notable": false
             },
             {
-              "point": 15,
+              "point": 16,
               "id": "9642",
               "name": "Dampening Shield",
               "effect": "28% increased maximum Energy Shield; Gain additional Ailment Threshold equal to 12% of maximum Energy Shield; Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
@@ -27279,14 +27343,1056 @@
               "connectedFrom": "14666",
               "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
               "notable": true
+            },
+            {
+              "point": 17,
+              "id": "60685",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Echoing Flames",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            },
+            {
+              "point": 18,
+              "id": "42736",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Echoing Flames",
+              "connectedFrom": "60685",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 19,
+              "id": "4203",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Echoing Flames",
+              "connectedFrom": "42736",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 20,
+              "id": "49046",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Echoing Flames",
+              "connectedFrom": "4203",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 21,
+              "id": "8569",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Echoing Flames",
+              "connectedFrom": "49046",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 22,
+              "id": "55507",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Flames",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 23,
+              "id": "22359",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "Echoing Flames",
+              "connectedFrom": "55507",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 24,
+              "id": "60692",
+              "name": "Echoing Flames",
+              "effect": "30% increased Elemental Damage if you've Ignited an Enemy Recently",
+              "choice": null,
+              "goal": "Echoing Flames",
+              "connectedFrom": "22359",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            },
+            {
+              "point": 25,
+              "id": "4748",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "2254",
+              "connectedFromName": "Pure Energy",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 3",
+          "firstPoint": 26,
+          "lastPoint": 40,
+          "summary": "Rapid Recharge · Efficient Casting",
+          "plannedNodes": [
+            {
+              "point": 26,
+              "id": "17973",
+              "name": "Rapid Recharge",
+              "effect": "12% increased Energy Shield Recharge Rate; 12% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Rapid Recharge",
+              "connectedFrom": "4748",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": true
+            },
+            {
+              "point": 27,
+              "id": "47177",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Efficient Casting",
+              "connectedFrom": "8569",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 28,
+              "id": "11672",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Efficient Casting",
+              "connectedFrom": "47177",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 29,
+              "id": "65393",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 30,
+              "id": "2732",
+              "name": "Mana Cost Efficiency",
+              "effect": "8% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "65393",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": false
+            },
+            {
+              "point": 31,
+              "id": "16790",
+              "name": "Efficient Casting",
+              "effect": "15% increased Mana Regeneration Rate; 20% increased Mana Cost Efficiency",
+              "choice": null,
+              "goal": "Efficient Casting",
+              "connectedFrom": "2732",
+              "connectedFromName": "Mana Cost Efficiency",
+              "notable": true
+            },
+            {
+              "point": 32,
+              "id": "47555",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "51184",
+              "connectedFromName": "Raw Power",
+              "notable": false
+            },
+            {
+              "point": 33,
+              "id": "53697",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "47555",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 34,
+              "id": "3041",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "53697",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 35,
+              "id": "19240",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "3041",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 36,
+              "id": "46358",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "19240",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 37,
+              "id": "30979",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "46358",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 38,
+              "id": "44733",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "30979",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 39,
+              "id": "1433",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "All Natural",
+              "connectedFrom": "44733",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 40,
+              "id": "43893",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "All Natural",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Act 4",
+          "firstPoint": 41,
+          "lastPoint": 55,
+          "summary": "All Natural · Insightfulness · Dependable Ward · Spiral into Mania",
+          "plannedNodes": [
+            {
+              "point": 41,
+              "id": "55101",
+              "name": "Elemental Damage",
+              "effect": "10% increased Elemental Damage",
+              "choice": null,
+              "goal": "All Natural",
+              "connectedFrom": "43893",
+              "connectedFromName": "Elemental Damage",
+              "notable": false
+            },
+            {
+              "point": 42,
+              "id": "58016",
+              "name": "All Natural",
+              "effect": "+5% to all Elemental Resistances; 30% increased Elemental Damage",
+              "choice": null,
+              "goal": "All Natural",
+              "connectedFrom": "55101",
+              "connectedFromName": "Elemental Damage",
+              "notable": true
+            },
+            {
+              "point": 43,
+              "id": "48030",
+              "name": "Energy Shield",
+              "effect": "15% increased maximum Energy Shield",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 44,
+              "id": "41372",
+              "name": "Energy Shield and Mana Regeneration",
+              "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "48030",
+              "connectedFromName": "Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 45,
+              "id": "6715",
+              "name": "Energy Shield and Mana Regeneration",
+              "effect": "10% increased maximum Energy Shield; 6% increased Mana Regeneration Rate",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "41372",
+              "connectedFromName": "Energy Shield and Mana Regeneration",
+              "notable": false
+            },
+            {
+              "point": 46,
+              "id": "116",
+              "name": "Insightfulness",
+              "effect": "18% increased maximum Energy Shield; 12% increased Mana Regeneration Rate; 6% increased Intelligence",
+              "choice": null,
+              "goal": "Insightfulness",
+              "connectedFrom": "6715",
+              "connectedFromName": "Energy Shield and Mana Regeneration",
+              "notable": true
+            },
+            {
+              "point": 47,
+              "id": "31238",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Dependable Ward",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 48,
+              "id": "42825",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "31238",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 49,
+              "id": "21404",
+              "name": "Energy Shield Delay",
+              "effect": "6% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "42825",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": false
+            },
+            {
+              "point": 50,
+              "id": "4931",
+              "name": "Dependable Ward",
+              "effect": "+8% to Chaos Resistance; 12% faster start of Energy Shield Recharge",
+              "choice": null,
+              "goal": "Dependable Ward",
+              "connectedFrom": "21404",
+              "connectedFromName": "Energy Shield Delay",
+              "notable": true
+            },
+            {
+              "point": 51,
+              "id": "4847",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Spiral into Mania",
+              "connectedFrom": "19240",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 52,
+              "id": "6294",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Spiral into Mania",
+              "connectedFrom": "4847",
+              "connectedFromName": "Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 53,
+              "id": "52429",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Spiral into Mania",
+              "connectedFrom": "6294",
+              "connectedFromName": "Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 54,
+              "id": "58930",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Spiral into Mania",
+              "connectedFrom": "52429",
+              "connectedFromName": "Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 55,
+              "id": "14934",
+              "name": "Spiral into Mania",
+              "effect": "10% increased Cast Speed; +13% to Chaos Resistance",
+              "choice": null,
+              "goal": "Spiral into Mania",
+              "connectedFrom": "58930",
+              "connectedFromName": "Cast Speed",
+              "notable": true
+            }
+          ]
+        },
+        {
+          "stage": "Interludes",
+          "firstPoint": 56,
+          "lastPoint": 75,
+          "summary": "Chronomancy · Lasting Incantations · Burn Away",
+          "plannedNodes": [
+            {
+              "point": 56,
+              "id": "20718",
+              "name": "Duration",
+              "effect": "10% increased Skill Effect Duration",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "30979",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 57,
+              "id": "13294",
+              "name": "Duration",
+              "effect": "10% increased Skill Effect Duration",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "20718",
+              "connectedFromName": "Duration",
+              "notable": false
+            },
+            {
+              "point": 58,
+              "id": "39990",
+              "name": "Chronomancy",
+              "effect": "20% increased Skill Effect Duration; Debuffs you inflict have 10% increased Slow Magnitude",
+              "choice": null,
+              "goal": "Chronomancy",
+              "connectedFrom": "13294",
+              "connectedFromName": "Duration",
+              "notable": true
+            },
+            {
+              "point": 59,
+              "id": "50423",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Lasting Incantations",
+              "connectedFrom": "46358",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 60,
+              "id": "38856",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Lasting Incantations",
+              "connectedFrom": "50423",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 61,
+              "id": "49357",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Lasting Incantations",
+              "connectedFrom": "38856",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 62,
+              "id": "32194",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Lasting Incantations",
+              "connectedFrom": "49357",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 63,
+              "id": "29652",
+              "name": "Spell Damage",
+              "effect": "10% increased Spell Damage",
+              "choice": null,
+              "goal": "Lasting Incantations",
+              "connectedFrom": "32194",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 64,
+              "id": "6008",
+              "name": "Spell Damage",
+              "effect": "10% increased Spell Damage",
+              "choice": null,
+              "goal": "Lasting Incantations",
+              "connectedFrom": "29652",
+              "connectedFromName": "Spell Damage",
+              "notable": false
+            },
+            {
+              "point": 65,
+              "id": "58096",
+              "name": "Lasting Incantations",
+              "effect": "20% increased Spell Damage; 15% increased Skill Effect Duration",
+              "choice": null,
+              "goal": "Lasting Incantations",
+              "connectedFrom": "6008",
+              "connectedFromName": "Spell Damage",
+              "notable": true
+            },
+            {
+              "point": 66,
+              "id": "55933",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "32194",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 67,
+              "id": "37629",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "55933",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 68,
+              "id": "48305",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "37629",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 69,
+              "id": "8406",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "48305",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 70,
+              "id": "35426",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "8406",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 71,
+              "id": "6015",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Burn Away",
+              "connectedFrom": "35426",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 72,
+              "id": "51248",
+              "name": "Fire Damage",
+              "effect": "10% increased Fire Damage",
+              "choice": null,
+              "goal": "Burn Away",
+              "connectedFrom": "6015",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 73,
+              "id": "39594",
+              "name": "Fire Penetration",
+              "effect": "Damage Penetrates 6% Fire Resistance",
+              "choice": null,
+              "goal": "Burn Away",
+              "connectedFrom": "51248",
+              "connectedFromName": "Fire Damage",
+              "notable": false
+            },
+            {
+              "point": 74,
+              "id": "53294",
+              "name": "Burn Away",
+              "effect": "15% increased Fire Damage; 10% increased Ignite Magnitude; Damage Penetrates 10% Fire Resistance",
+              "choice": null,
+              "goal": "Burn Away",
+              "connectedFrom": "39594",
+              "connectedFromName": "Fire Penetration",
+              "notable": true
+            },
+            {
+              "point": 75,
+              "id": "49537",
+              "name": "Speed with Elemental Skills",
+              "effect": "3% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Stormcharged",
+              "connectedFrom": "58016",
+              "connectedFromName": "All Natural",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Early maps",
+          "firstPoint": 76,
+          "lastPoint": 106,
+          "summary": "Stormcharged · Infused Flesh · Eldritch Will · Critical Overload · Sudden Escalation · Critical Exploit · Hastening Barrier",
+          "plannedNodes": [
+            {
+              "point": 76,
+              "id": "5088",
+              "name": "Elemental",
+              "effect": "3% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Stormcharged",
+              "connectedFrom": "49537",
+              "connectedFromName": "Speed with Elemental Skills",
+              "notable": false
+            },
+            {
+              "point": 77,
+              "id": "16596",
+              "name": "Speed with Elemental Skills",
+              "effect": "3% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Stormcharged",
+              "connectedFrom": "5088",
+              "connectedFromName": "Elemental",
+              "notable": false
+            },
+            {
+              "point": 78,
+              "id": "38535",
+              "name": "Stormcharged",
+              "effect": "Damage Penetrates 8% of Enemy Elemental Resistances; 5% increased Attack and Cast Speed with Elemental Skills",
+              "choice": null,
+              "goal": "Stormcharged",
+              "connectedFrom": "16596",
+              "connectedFromName": "Speed with Elemental Skills",
+              "notable": true
+            },
+            {
+              "point": 79,
+              "id": "59603",
+              "name": "Life Recoup",
+              "effect": "3% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "4203",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 80,
+              "id": "62159",
+              "name": "Life Recoup",
+              "effect": "3% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "59603",
+              "connectedFromName": "Life Recoup",
+              "notable": false
+            },
+            {
+              "point": 81,
+              "id": "57110",
+              "name": "Infused Flesh",
+              "effect": "+20 to maximum Life; 8% of Damage taken Recouped as Life",
+              "choice": null,
+              "goal": "Infused Flesh",
+              "connectedFrom": "62159",
+              "connectedFromName": "Life Recoup",
+              "notable": true
+            },
+            {
+              "point": 82,
+              "id": "34840",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Eldritch Will",
+              "connectedFrom": "1433",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 83,
+              "id": "29148",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Eldritch Will",
+              "connectedFrom": "34840",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 84,
+              "id": "11679",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Eldritch Will",
+              "connectedFrom": "29148",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 85,
+              "id": "61042",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Eldritch Will",
+              "connectedFrom": "11679",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 86,
+              "id": "44344",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Eldritch Will",
+              "connectedFrom": "61042",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 87,
+              "id": "26614",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Eldritch Will",
+              "connectedFrom": "44344",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 88,
+              "id": "46275",
+              "name": "Stun and Ailment Threshold from Energy Shield",
+              "effect": "Gain additional Ailment Threshold equal to 8% of maximum Energy Shield; Gain additional Stun Threshold equal to 8% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Eldritch Will",
+              "connectedFrom": "26614",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": false
+            },
+            {
+              "point": 89,
+              "id": "3894",
+              "name": "Eldritch Will",
+              "effect": "3% increased maximum Life, Mana and Energy Shield; Gain additional Ailment Threshold equal to 15% of maximum Energy Shield; Gain additional Stun Threshold equal to 15% of maximum Energy Shield",
+              "choice": null,
+              "goal": "Eldritch Will",
+              "connectedFrom": "46275",
+              "connectedFromName": "Stun and Ailment Threshold from Energy Shield",
+              "notable": true
+            },
+            {
+              "point": 90,
+              "id": "22290",
+              "name": "Spell Critical Chance",
+              "effect": "10% increased Critical Hit Chance for Spells",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "36302",
+              "connectedFromName": "Practiced Signs",
+              "notable": false
+            },
+            {
+              "point": 91,
+              "id": "48821",
+              "name": "Spell Critical Damage",
+              "effect": "15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "22290",
+              "connectedFromName": "Spell Critical Chance",
+              "notable": false
+            },
+            {
+              "point": 92,
+              "id": "5501",
+              "name": "Critical Overload",
+              "effect": "15% increased Critical Hit Chance for Spells; 15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Critical Overload",
+              "connectedFrom": "48821",
+              "connectedFromName": "Spell Critical Damage",
+              "notable": true
+            },
+            {
+              "point": 93,
+              "id": "39037",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Sudden Escalation",
+              "connectedFrom": "11672",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 94,
+              "id": "57710",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Sudden Escalation",
+              "connectedFrom": "39037",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 95,
+              "id": "8616",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Sudden Escalation",
+              "connectedFrom": "57710",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 96,
+              "id": "46819",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Sudden Escalation",
+              "connectedFrom": "8616",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 97,
+              "id": "3472",
+              "name": "Spell Critical Chance",
+              "effect": "10% increased Critical Hit Chance for Spells",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "46819",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 98,
+              "id": "56640",
+              "name": "Spell Critical Damage",
+              "effect": "15% increased Critical Spell Damage Bonus",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "3472",
+              "connectedFromName": "Spell Critical Chance",
+              "notable": false
+            },
+            {
+              "point": 99,
+              "id": "10398",
+              "name": "Sudden Escalation",
+              "effect": "16% increased Critical Hit Chance for Spells; 8% increased Cast Speed if you've dealt a Critical Hit Recently",
+              "choice": null,
+              "goal": "Sudden Escalation",
+              "connectedFrom": "56640",
+              "connectedFromName": "Spell Critical Damage",
+              "notable": true
+            },
+            {
+              "point": 100,
+              "id": "40760",
+              "name": "Critical Chance",
+              "effect": "10% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "47177",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 101,
+              "id": "21779",
+              "name": "Critical Damage",
+              "effect": "15% increased Critical Damage Bonus",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "40760",
+              "connectedFromName": "Critical Chance",
+              "notable": false
+            },
+            {
+              "point": 102,
+              "id": "57204",
+              "name": "Critical Exploit",
+              "effect": "25% increased Critical Hit Chance",
+              "choice": null,
+              "goal": "Critical Exploit",
+              "connectedFrom": "21779",
+              "connectedFromName": "Critical Damage",
+              "notable": true
+            },
+            {
+              "point": 103,
+              "id": "59376",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for Volcano requirements; otherwise Intelligence",
+              "goal": "Hastening Barrier",
+              "connectedFrom": "46358",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 104,
+              "id": "1543",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Hastening Barrier",
+              "connectedFrom": "59376",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 105,
+              "id": "14096",
+              "name": "Cast Speed",
+              "effect": "3% increased Cast Speed",
+              "choice": null,
+              "goal": "Hastening Barrier",
+              "connectedFrom": "1543",
+              "connectedFromName": "Cast Speed",
+              "notable": false
+            },
+            {
+              "point": 106,
+              "id": "44293",
+              "name": "Hastening Barrier",
+              "effect": "5% increased Cast Speed; 10% increased Cast Speed when on Full Life",
+              "choice": null,
+              "goal": "Hastening Barrier",
+              "connectedFrom": "14096",
+              "connectedFromName": "Cast Speed",
+              "notable": true
             }
           ]
         }
       ],
       "passivePriorities": [
         [
-          "After opening",
-          "Fire/elemental spell damage, cast speed, mana and ES recovery; exact route pending validation."
+          "1–11",
+          "Raw Power · Elemental Force · Practiced Signs"
+        ],
+        [
+          "12–25",
+          "Pure Energy · Open Mind · Dampening Shield · Echoing Flames"
+        ],
+        [
+          "26–40",
+          "Rapid Recharge · Efficient Casting"
+        ],
+        [
+          "41–55",
+          "All Natural · Insightfulness · Dependable Ward · Spiral into Mania"
+        ],
+        [
+          "56–75",
+          "Chronomancy · Lasting Incantations · Burn Away"
+        ],
+        [
+          "76–106",
+          "Stormcharged · Infused Flesh · Eldritch Will · Critical Overload · Sudden Escalation · Critical Exploit · Hastening Barrier"
         ]
       ],
       "gemCards": [
@@ -27294,37 +28400,304 @@
           "name": "Volcano",
           "tier": 1,
           "color": "r",
-          "notes": "Prolonged Duration I (T1, red); Burgeon I (T1, red); Overabundance I (T1, test instead); Fire Penetration I (T2). First lesser jeweller here.",
-          "supports": []
+          "stage": "Beach · main skill",
+          "notes": "Mixed Strength/Intelligence requirement; initial eruption scales with channel stages, later sprays do not. First lesser jeweller here. Support order is priority, not simultaneous use of all supports.",
+          "supports": [
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "role": "first · sustained uptime",
+              "type": "Support"
+            },
+            {
+              "name": "Burgeon I",
+              "tier": 1,
+              "color": "r",
+              "role": "second · channel damage; compare with Rapid Casting I",
+              "type": "Support"
+            },
+            {
+              "name": "Fire Penetration I",
+              "tier": 2,
+              "color": "r",
+              "role": "third · boss hits; swap Burgeon if two sockets",
+              "type": "Support"
+            },
+            {
+              "name": "Overabundance I",
+              "tier": 1,
+              "color": "b",
+              "role": "alternative before ascendancy; shorter duration",
+              "type": "Support"
+            },
+            {
+              "name": "Prolonged Duration II",
+              "tier": 3,
+              "color": "r",
+              "role": "replace rank I",
+              "type": "Support"
+            },
+            {
+              "name": "Burgeon II",
+              "tier": 4,
+              "color": "r",
+              "role": "conditional upgrade",
+              "type": "Support"
+            },
+            {
+              "name": "Fire Mastery",
+              "tier": 5,
+              "color": "r",
+              "role": "late +gem level",
+              "type": "Support"
+            },
+            {
+              "name": "Efficiency I",
+              "tier": 1,
+              "color": "r",
+              "role": "mana alternative",
+              "type": "Support"
+            }
+          ],
+          "type": "Spell"
         },
         {
           "name": "Frost Bomb",
           "tier": 1,
           "color": "b",
-          "notes": "Magnified Area I; Potent Exposure (T2).",
-          "supports": []
+          "stage": "Act 1 · exposure",
+          "notes": "Use on rares and bosses; do not chase cold infusion unless safe.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "role": "coverage",
+              "type": "Support"
+            },
+            {
+              "name": "Potent Exposure",
+              "tier": 2,
+              "color": "b",
+              "role": "stronger exposure",
+              "type": "Support"
+            }
+          ],
+          "type": "Spell"
+        },
+        {
+          "name": "Flame Wall",
+          "tier": 1,
+          "color": "b",
+          "stage": "Act 1 · supplementary clear",
+          "notes": "Place between caster and pack; test whether Volcano projectiles benefit, do not assume. Retire if too many casts.",
+          "supports": [
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "role": "uptime",
+              "type": "Support"
+            },
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "role": "coverage",
+              "type": "Support"
+            }
+          ],
+          "type": "Spell"
         },
         {
           "name": "Shockwave Totem",
           "tier": 3,
           "color": "r",
-          "notes": "Experimental slam trigger; Prolonged Duration I or Efficiency I. No attack scaling commitment.",
-          "supports": []
+          "stage": "Optional · weapon set II",
+          "notes": "Martial weapon required. Test on Volcano before investing. If it does not trigger extra sprays reliably, drop it.",
+          "supports": [
+            {
+              "name": "Urgent Totems I",
+              "tier": 2,
+              "color": "r",
+              "role": "faster placement",
+              "type": "Support"
+            },
+            {
+              "name": "Font of Blood",
+              "tier": 2,
+              "color": "r",
+              "role": "conditional recovery",
+              "type": "Support"
+            }
+          ],
+          "type": "Attack / Totem"
+        },
+        {
+          "name": "Arctic Armour",
+          "tier": 4,
+          "color": "b",
+          "stage": "First Spirit gem · 30 Spirit",
+          "notes": "Defensive default; verify protection and reservation in game. Do not stand still solely to exploit it.",
+          "supports": [
+            {
+              "name": "Clarity I",
+              "tier": 1,
+              "color": "b",
+              "role": "only with spare Spirit",
+              "type": "Support"
+            },
+            {
+              "name": "Vitality I",
+              "tier": 1,
+              "color": "r",
+              "role": "only with spare Spirit",
+              "type": "Support"
+            }
+          ],
+          "type": "Persistent"
+        },
+        {
+          "name": "Mana Remnants",
+          "tier": 4,
+          "color": "b",
+          "stage": "Alternative or second 30 Spirit",
+          "notes": "Use if mana is the actual bottleneck; boss remnants require critical hits on ailmented targets.",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "tier": 2,
+              "color": "b",
+              "role": "optional",
+              "type": "Support"
+            },
+            {
+              "name": "Remnant Potency I",
+              "tier": 2,
+              "color": "b",
+              "role": "optional",
+              "type": "Support"
+            }
+          ],
+          "type": "Persistent"
         },
         {
           "name": "Elemental Weakness",
           "tier": 7,
           "color": "b",
-          "notes": "Manual boss curse; Magnified Area I if needed.",
-          "supports": []
+          "stage": "Act 2 · manual curse",
+          "notes": "Apply to tough enemies; Enfeeble alternative if survival is weak. Do not assume two curses stack.",
+          "supports": [
+            {
+              "name": "Magnified Area I",
+              "tier": 1,
+              "color": "b",
+              "role": "coverage",
+              "type": "Support"
+            },
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "role": "uptime",
+              "type": "Support"
+            }
+          ],
+          "type": "Spell"
         },
         {
           "name": "Fireball",
           "tier": 9,
           "color": "b",
-          "notes": "Possible fallback; check current requirements before cutting.",
-          "supports": []
+          "stage": "Act 3 · mobile clear fallback",
+          "notes": "Only cut after Volcano upgrades; use if moving packs evade Volcano. Keep generic fire spell tree.",
+          "supports": [
+            {
+              "name": "Fire Penetration I",
+              "tier": 2,
+              "color": "r",
+              "role": "hits",
+              "type": "Support"
+            },
+            {
+              "name": "Rapid Casting I",
+              "tier": 1,
+              "color": "b",
+              "role": "speed",
+              "type": "Support"
+            }
+          ],
+          "type": "Spell"
+        },
+        {
+          "name": "Elemental Storm",
+          "tier": 0,
+          "color": "b",
+          "stage": "Granted by Tempest Caller",
+          "notes": "Triggers on spell critical hits; no separate cut. Keep crit enabled.",
+          "supports": [
+            {
+              "name": "Prolonged Duration I",
+              "tier": 1,
+              "color": "r",
+              "role": "uptime",
+              "type": "Support"
+            },
+            {
+              "name": "Fire Penetration I",
+              "tier": 2,
+              "color": "r",
+              "role": "if fire storm",
+              "type": "Support"
+            }
+          ],
+          "type": "Granted spell"
         }
+      ],
+      "totalPoints": 106,
+      "checklist": [
+        "Cut Volcano and Frost Bomb",
+        "Equip caster weapon and movement boots",
+        "Test duration versus Overabundance on stationary target",
+        "First Spirit reservation",
+        "Test Shockwave Totem separately",
+        "First trial Tempest Caller",
+        "First lesser jeweller on Volcano",
+        "Second trial and verify three Volcanoes",
+        "Cap elemental resists and improve chaos resistance",
+        "Complete permanent campaign rewards",
+        "Third trial Constant Gale",
+        "Assess mana before Force of Will",
+        "Complete safe T1 boss test"
+      ],
+      "chase": [
+        [
+          "SSF chase",
+          "High-level +spell/fire wand or staff; high ES focus and armour; no mandatory unique."
+        ],
+        [
+          "Jewels",
+          "Spell/fire/elemental damage, cast speed, ES, recharge, chaos resistance; duration if needed. Crit later. Avoid attack-only mods."
+        ],
+        [
+          "Map rules",
+          "Avoid combinations of extra damage, crit, lowered max resists, reduced recovery and dangerous ailments. Skip dangerous bosses until damage is adequate."
+        ],
+        [
+          "Pivot",
+          "If Volcano struggles with moving targets or setup time, use Fireball or another fire spell and keep generic spell, elemental, mana and ES nodes. Refund duration or Volcano-specific investment only after comparison."
+        ]
+      ],
+      "mana": "Cast speed increases Volcano cost; measure mana over a full boss cycle. Use Efficiency I, mana flask and regen nodes before Force of Will.",
+      "weapon": "Wand + focus; optional martial set II",
+      "gemCuttingOrder": [
+        "T1 Volcano → Frost Bomb → optional Flame Wall",
+        "T3 optional Shockwave Totem",
+        "T4 Spirit Arctic Armour or Mana Remnants",
+        "T7 Elemental Weakness",
+        "T9 optional Fireball",
+        "Upgrade Volcano first every tier"
       ]
     }
   }
