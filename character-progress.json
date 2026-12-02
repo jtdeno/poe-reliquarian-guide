@@ -23984,11 +23984,11 @@
       "label": "Crimson Mercenary",
       "plannedAscendancy": "Witchhunter",
       "ascendancy": "Witchhunter",
-      "level": 33,
+      "level": 37,
       "act": 3,
       "status": "active",
       "league": "HCSSF Forbidden Rites",
-      "stage": "Act 3 · level 33 checkpoint",
+      "stage": "Act 3 · level 37 checkpoint (last confirmed act)",
       "class": "Mercenary"
     },
     "source": {
@@ -23996,7 +23996,7 @@
       "gggCommit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
       "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
       "startNode": "50986",
-      "routeValidation": "123 connected candidates checked against GGG and PoB 0_5, 40 current regular nodes including one socket; 2 ascendancy nodes verified; refunded nodes unallocated.",
+      "routeValidation": "All 46 actual regular nodes incl. socket and 2 ascendancy nodes verified against GGG and PoB 0_5; prospective refund separately marked. Connected future route after refunds.",
       "references": [
         "https://poe2db.tw/us/Explosive_Spear",
         "https://poe2db.tw/us/Disengage",
@@ -24010,7 +24010,7 @@
         "https://poe2db.tw/us/Thunderous_Leap"
       ],
       "kind": "Reviewed active PoB XML export",
-      "snapshotLevel": 33
+      "snapshotLevel": 37
     },
     "progress": {
       "completedPassiveIds": [
@@ -24053,13 +24053,19 @@
         "65322",
         "58718",
         "35015",
-        "6655"
+        "6655",
+        "13425",
+        "315",
+        "33216",
+        "61281",
+        "9217",
+        "16538"
       ],
       "completedTaskIds": [
         "0",
         "1"
       ],
-      "allocatedPassivePoints": 40,
+      "allocatedPassivePoints": 46,
       "ascendancyPoints": 2,
       "completedAscendancyIds": [
         "43131",
@@ -24067,44 +24073,45 @@
       ]
     },
     "stats": {
-      "level": 33,
-      "life": 690.0,
+      "level": 37,
+      "life": 833.0,
       "energyShield": 0.0,
-      "armour": 1531.0,
-      "evasion": 702.0,
-      "mana": 271.0,
-      "manaRegen": 12.2,
-      "lifeRegen": 17.7,
+      "armour": 1973.0,
+      "evasion": 1049.0,
+      "mana": 274.0,
+      "manaRegen": 12.4,
+      "lifeRegen": 15.9,
       "spirit": 30.0,
       "unreservedSpirit": 0.0,
-      "str": 72.0,
+      "str": 92.0,
       "dex": 77.0,
       "int": 12.0,
-      "accuracy": 665.0,
+      "accuracy": 689.0,
       "blockPoB": 20.0,
-      "fireResistPoB": 2.0,
-      "coldResistPoB": -1.0,
-      "lightningResistPoB": -22.0,
+      "fireResistPoB": 18.0,
+      "coldResistPoB": 12.0,
+      "lightningResistPoB": -24.0,
       "chaosResistPoB": 0.0,
       "estimatedGearResist": {
-        "fire": 62,
-        "cold": 49,
-        "lightning": 38
+        "fire": 68,
+        "cold": 62,
+        "lightning": 36
       },
-      "rapidAssaultLevel": 8,
-      "rapidAssaultManaCost": 31.0,
+      "rapidAssaultLevel": 9,
+      "rapidAssaultManaCost": 34.0,
       "rapidAssaultUseRate": 0.713,
-      "rapidAssaultManaPerSecond": 22.103,
-      "rapidAssaultCombinedDpsPoB": 21.638435843684,
-      "notes": "PoB defaults -60 resistance penalty; gear-only totals 62/49/38 before permanent rewards and penalty. PoB cold after adding back 60 is 59, including non-gear bonus. Actual character sheet should be checked. Stone selected in exported config. Modeled damage not full detonation rotation."
+      "rapidAssaultManaPerSecond": 24.242,
+      "rapidAssaultCombinedDpsPoB": 29.172784842132,
+      "notes": "PoB defaults level 82 enemy, armour 8063, evasion 1175 and -60 res penalty; do not plan accuracy from 83% hit chance or assume campaign DPS. Normal Strikes stat set, not the full six-stab sequence or explosion. Gear-only totals exclude permanent rewards."
     },
     "findings": [
-      "Level 33 Act 3. Life 570 → 690, armour 1097 → 1531, evasion 702 unchanged. Vortex Peak contributes +84 ordinary life and 266 armour; upgraded Colossal life flask with instant recovery.",
-      "Gear resistance totals 62/49/38 fire/cold/lightning before penalties and quest bonuses. Lightning now lowest due to helmet swap. Exported Stone selection grants 25% increased stun threshold; do not count unconfirmed changes outside snapshot.",
-      "Aggravation now allocated via 54127 jewel socket → 15182 → 54818 → 65322 → 58718 → 35015 → 6655. Two 10% bleed magnitude nodes rather than redundant bleed chance; no jewel inserted in export. 40 regular nodes including socket, two ascendancy points.",
-      "Refunded 48670,49231,5049,42177 (Blurred Motion). Current use rate 0.713/s vs 0.775/s; attack speed is a priority after two cheap Natural Immunity points.",
-      "Rapid Assault still L8, Rapid Attacks I, Brutality II, Life Leech I. Rake, Disengage and Blood Hunt now L9. Modeled combined DPS 20.09 → 21.64 (+7.7%); actual aggravated bleed and spearhead detonation are not captured in that comparison.",
-      "Gloves still provide 6.16% physical attack life leech. Mana 22.1/s modeled spend vs 12.2/s regen; try Efficiency I in place of Life Leech I only if recovery remains adequate."
+      "Player reports very poor damage at level 37. First priority is weapon + dedicated bleed supports, not more marginal increased damage nodes.",
+      "Same Honour Edge spear as level 26; estimate ~88 pDPS. Rake and Rapid Assault lack Deep Cuts. Rapid Assault currently uses Life Leech I despite gloves granting 6.16% leech.",
+      "Normal strike multiplier at effective gem L10 is 48%; final strike 191%, embedded spear explosion 335%. PoB export selects normal strike and level-82 placeholders, not cycle DPS. At equal base damage, explosion is ~7× normal strike before other modifiers.",
+      "Rake inherently has 100% more bleed magnitude and up to 100% more damage with travel distance. Point-blank Rake forfeits this distance benefit; use from safe distance and let strongest bleed tick.",
+      "One Handed Damage branch is not wasted: three nodes total 30% increased weapon damage and Coated Arms is one adjacent point for 25% more increased weapon damage (additive, not a 25% more multiplier). Refund Deep Wounds (33216), 315, 13425 in that order: requires bleed older than four seconds and overlaps existing Aggravation. No refund assumed until confirmed.",
+      "Life 690 → 833, armour 1531 → 1973, evasion 702 → 1049. Keep defensive improvements. Lightning remains weak; use unused armour rune sockets if available. Jewel socket still empty.",
+      "Rapid Attacks II is T4, not T2; prior recommendation was incorrect. Deep Cuts I is T3, Momentum T2. Avoid Concoct in HC because it consumes life flask charges."
     ],
     "skills": [
       [
@@ -24123,13 +24130,18 @@
         "Magnified Area I"
       ],
       [
+        "Bloodhound's Mark",
+        10,
+        "—"
+      ],
+      [
         "Rake",
         9,
         "Brutality I + Rapid Attacks I"
       ],
       [
         "Rapid Assault",
-        8,
+        9,
         "Rapid Attacks I + Brutality II + Life Leech I"
       ],
       [
@@ -24144,14 +24156,14 @@
       ],
       [
         "Explosive Spear",
-        8,
+        9,
         "Magnified Area I"
       ]
     ],
     "gear": [
       [
         "Weapon",
-        "Honour Edge Forked Spear: 54% local physical + 14% iron rune, 9% quality, 4–7 added physical, +1 melee skill level. Estimated ~88 physical DPS vs ~79 on Loath Edge; keep. Seek Barbed Spear at 33 for bleed faster if physical hit is comparable."
+        "Honour Edge Forked Spear still equipped, estimated ~88 local physical DPS, +1 melee. Main bottleneck. Seek Barbed Spear (L33, 20–38 phys, 1.5 APS, 10–20% faster bleed) or Broad Spear (L40, 32–48, 1.4 APS); local flat physical, % physical, quality; aim ~130–150 pDPS as a practical upgrade target, not required threshold. Compare average physical hit and speed."
       ],
       [
         "Off-hand",
@@ -24159,7 +24171,7 @@
       ],
       [
         "Gloves",
-        "Hate Hand: 124 armour, 2–7 added physical, +13 Dex, 6.16% physical attack life leech. Test replacing Life Leech I on Rapid Assault with Efficiency I."
+        "Hate Hand now quality 20, 149 armour, 6.16% physical attack leech. Frees Life Leech support slot if recovery adequate. Open rune socket."
       ],
       [
         "Body",
@@ -24167,7 +24179,7 @@
       ],
       [
         "Boots",
-        "Grim Dash: regen and lightning resistance, still no movement speed; prioritize movement speed and life/cold res."
+        "Foe Stride: 216 armour, 204 evasion, +55 life, +16 fire / +9 lightning, shorter freeze duration. Excellent defenses but no movement speed. Open rune socket."
       ],
       [
         "Helmet",
@@ -24179,7 +24191,7 @@
       ],
       [
         "Amulet / belt",
-        "Old regen amulet and belt, both lack maximum life; seek life and lightning resistance."
+        "Damnation Lash: 20 STR, 13 cold res, +15 stun threshold, two charm slots; old amulet lacks life/res. Need lightning resistance."
       ],
       [
         "Flasks / charms",
@@ -24187,12 +24199,13 @@
       ]
     ],
     "nextActions": [
-      "Next T9 uncut: upgrade Rapid Assault; next tier-2 support cut Rapid Attacks II. Maintain Brutality II. Test Efficiency I in place of Life Leech I because gloves grant leech; revert if needed.",
-      "Next points 12526 → 934 (Natural Immunity), then 97 → 52442 → 14254 (attack speed). Restore Blurred Motion via 48670 → 49231 → 5049 → 42177 if still slow. No need to re-buy 47709/40336 bleed chance.",
-      "Fill the allocated jewel socket with a useful ruby or emerald: physical damage, bleed magnitude, attack speed or defensive stats. Socket is a travel node, cannot refund without disconnecting Aggravation. No jewel is exported.",
-      "Prioritize actual lightning resistance, life and movement speed boots; replace old mana flask. Look for a Barbed Spear at level 33 with strong physical damage; compare against Honour Edge (+1 melee).",
-      "Rake + Herald of Blood for clear; rare/boss Rapid Assault → Explosive Spear → retreat while bleed ticks → Blood Hunt after meaningful Blood Loss. Aggravation is already active; subsequent attack hits can aggravate the bleed. Keep Crimson Assault keystone deferred until sustained application/duration demonstrated.",
-      "Second ascendancy remains Damage vs Low Life Enemies (40719) → Judge, Jury, and Executioner (17646). Optional Bloodhound’s Mark at T9 after main upgrade; expensive, test once per boss cycle."
+      "Replace Rapid Assault Life Leech I with Deep Cuts I (T3, +75% more bleed magnitude, 25% less hit damage). Gloves already give leech; test recovery. If no T3, use Efficiency I temporarily. Keep Brutality II and Rapid Attacks I; Rapid Attacks II is T4.",
+      "Rake: upgrade Brutality I → II and Rapid Attacks I → Momentum (T2, 40% more damage after moving 2m during use). Use safe long dashes. If a second T3 gem available, Deep Cuts I is an alternative to Momentum or add as a third socket. No life-flask consuming supports.",
+      "Refund Deep Wounds 33216 → 315 → 13425. Spend those three points on Coated Arms 44330 → Attack Speed 97 → Attack Speed 52442. Next 14254 → 12526 → 934 Natural Immunity. Restore Blurred Motion 48670 → 49231 → 5049 → 42177 if still slow.",
+      "Craft new high physical spear. Check vendors and drops for Barbed Spear; use available physical essence/crafting and iron rune on promising base. Aim ~130–150 physical DPS or substantially higher average physical hit; do not swap blindly for base implicit.",
+      "Boss rotation: Bloodhound’s Mark once if sustainable → safe Rake from distance → Rapid Assault finish → detonate embedded spearhead near target (Explosive Spear; test Thunderous Leap T9 as alternative if detonations inconsistent) → retreat. Blood Hunt only after substantial dark-red Blood Loss; avoid consuming strong bleed prematurely.",
+      "Fill socket with useful jewel; physical damage, bleed magnitude, attack speed or defensive rolls. Improve lightning resistance with spare sockets; upgrade old Greater Mana Flask. Keep current armour and life improvements.",
+      "Do not take Crimson Assault yet: 1s base duration undermines hit-and-move play; Aggravation active. Trial second ascendancy only when safe."
     ],
     "plan": {
       "mainSkill": "Rapid Assault",
@@ -24275,7 +24288,7 @@
           "Up to 40% more damage depending on missing Concentration. Avoid Ward branch by default: its 50% less armour/evasion conflicts with our defenses."
         ]
       ],
-      "rotation": "Rake + Herald of Blood for clear; rare/boss Rapid Assault → Explosive Spear → retreat while bleed ticks → Blood Hunt after meaningful Blood Loss. Aggravation is already active; subsequent attack hits can aggravate the bleed. Keep Crimson Assault keystone deferred until sustained application/duration demonstrated.",
+      "rotation": "Boss rotation: Bloodhound’s Mark once if sustainable → safe Rake from distance → Rapid Assault finish → detonate embedded spearhead near target (Explosive Spear; test Thunderous Leap T9 as alternative if detonations inconsistent) → retreat. Blood Hunt only after substantial dark-red Blood Loss; avoid consuming strong bleed prematurely.",
       "gemCards": [
         {
           "name": "Explosive Spear",
@@ -24341,11 +24354,11 @@
           ],
           "type": "Attack",
           "stage": "T3 · early physical clear",
-          "notes": "Guaranteed bleed on hit. Use as early main skill until Rapid Assault unlocks; retain for broad packs. Transfer scarce supports to main skill. Current gem level 9.",
+          "notes": "Current L9, Brutality I + Rapid Attacks I. Upgrade Brutality II and Momentum; use safe long dash. Deep Cuts I as extra/alternative support.",
           "supports": [
             {
-              "name": "Brutality I",
-              "tier": 1,
+              "name": "Brutality II",
+              "tier": 2,
               "color": "r",
               "attr": [
                 100,
@@ -24353,11 +24366,11 @@
                 0
               ],
               "type": "Support",
-              "role": "early physical damage; transfer if scarce"
+              "role": "upgrade"
             },
             {
-              "name": "Rapid Attacks I",
-              "tier": 1,
+              "name": "Momentum",
+              "tier": 2,
               "color": "g",
               "attr": [
                 0,
@@ -24365,7 +24378,19 @@
                 0
               ],
               "type": "Support",
-              "role": "early speed; transfer if scarce"
+              "role": "long dash synergy"
+            },
+            {
+              "name": "Deep Cuts I",
+              "tier": 3,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "extra socket or alternative to Momentum"
             }
           ]
         },
@@ -24380,7 +24405,7 @@
           ],
           "type": "Attack",
           "stage": "T5 · main damage · first jeweller",
-          "notes": "Current L8 + Rapid Attacks I + Brutality II + Life Leech I. Next T9 upgrade to L9; Rapid Attacks II next T2. Test Efficiency I instead of Life Leech I (glove leech), revert if needed. Aggravation allocated; safe sequence and ranged detonation.",
+          "notes": "Current gem L9 (+1 melee from spear), Rapid Attacks I + Brutality II + Life Leech I. Replace Life Leech I with Deep Cuts I (T3) if safe; Efficiency I fallback. Rapid Attacks II is T4. Most powerful bleed from embedded spearhead explosion; complete sequence and detonate.",
           "supports": [
             {
               "name": "Rapid Attacks I",
@@ -24392,7 +24417,7 @@
                 0
               ],
               "type": "Support",
-              "role": "current; upgrade to Rapid Attacks II when available"
+              "role": "current; upgrade to II at T4"
             },
             {
               "name": "Brutality II",
@@ -24404,7 +24429,19 @@
                 0
               ],
               "type": "Support",
-              "role": "current; keep on physical spear"
+              "role": "current"
+            },
+            {
+              "name": "Deep Cuts I",
+              "tier": 3,
+              "color": "r",
+              "attr": [
+                100,
+                0,
+                0
+              ],
+              "type": "Support",
+              "role": "replace Life Leech I; damage priority"
             },
             {
               "name": "Efficiency I",
@@ -24416,19 +24453,7 @@
                 0
               ],
               "type": "Support",
-              "role": "recommended replacement for current Life Leech I"
-            },
-            {
-              "name": "Rage I",
-              "tier": 1,
-              "color": "r",
-              "attr": [
-                100,
-                0,
-                0
-              ],
-              "type": "Support",
-              "role": "extra socket / temporary T1 option; test boss uptime"
+              "role": "optional mana fallback / extra socket"
             }
           ]
         },
@@ -24641,7 +24666,8 @@
         "T7 Blood Hunt; optional Vulnerability",
         "T9 Thunderous Leap",
         "Upgrade main skill each eligible tier; higher ranks replace same-family supports",
-        "Act 3 L31: T9 Rapid Assault upgrade first, then Bloodhound’s Mark; Thunderous Leap optional."
+        "Act 3 L31: T9 Rapid Assault upgrade first, then Bloodhound’s Mark; Thunderous Leap optional.",
+        "Damage audit L37: T3 Deep Cuts I to Rapid Assault, T2 Momentum for Rake, T4 Rapid Attacks II; T10 Rapid Assault upgrade as available."
       ],
       "gems": [
         [
@@ -24659,14 +24685,14 @@
         [
           "Rake",
           "g",
-          "Brutality I (early physical damage; transfer if scarce) · Rapid Attacks I (early speed; transfer if scarce)",
-          "Guaranteed bleed on hit. Use as early main skill until Rapid Assault unlocks; retain for broad packs. Transfer scarce supports to main skill. Current gem level 9."
+          "Brutality II (upgrade) · Momentum (long dash synergy) · Deep Cuts I (extra socket or alternative to Momentum)",
+          "Current L9, Brutality I + Rapid Attacks I. Upgrade Brutality II and Momentum; use safe long dash. Deep Cuts I as extra/alternative support."
         ],
         [
           "Rapid Assault",
           "g",
-          "Rapid Attacks I (current; upgrade to Rapid Attacks II when available) · Brutality II (current; keep on physical spear) · Efficiency I (recommended replacement for current Life Leech I) · Rage I (extra socket / temporary T1 option; test boss uptime)",
-          "Current L8 + Rapid Attacks I + Brutality II + Life Leech I. Next T9 upgrade to L9; Rapid Attacks II next T2. Test Efficiency I instead of Life Leech I (glove leech), revert if needed. Aggravation allocated; safe sequence and ranged detonation."
+          "Rapid Attacks I (current; upgrade to II at T4) · Brutality II (current) · Deep Cuts I (replace Life Leech I; damage priority) · Efficiency I (optional mana fallback / extra socket)",
+          "Current gem L9 (+1 melee from spear), Rapid Attacks I + Brutality II + Life Leech I. Replace Life Leech I with Deep Cuts I (T3) if safe; Efficiency I fallback. Rapid Attacks II is T4. Most powerful bleed from embedded spearhead explosion; complete sequence and detonate."
         ],
         [
           "Herald of Blood",
@@ -24713,10 +24739,10 @@
       ],
       "passiveMilestones": [
         {
-          "stage": "Verified level 33 Act 3",
-          "summary": "Current allocations (including jewel socket); connected order, not historical.",
+          "stage": "Verified level 37",
+          "summary": "Current allocations; three marked for refund, but not refunded yet.",
           "firstPoint": 1,
-          "lastPoint": 40,
+          "lastPoint": 46,
           "plannedNodes": [
             {
               "point": 1,
@@ -24833,7 +24859,7 @@
               "id": "28370",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "11916",
               "connectedFromName": "Life Regeneration",
@@ -24844,7 +24870,7 @@
               "id": "7628",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "28370",
               "connectedFromName": "Attribute",
@@ -24888,7 +24914,7 @@
               "id": "59881",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "44605",
               "connectedFromName": "Remorseless",
@@ -24899,7 +24925,7 @@
               "id": "28556",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "59881",
               "connectedFromName": "Attribute",
@@ -24987,7 +25013,7 @@
               "id": "41646",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "7628",
               "connectedFromName": "Attribute",
@@ -25053,7 +25079,7 @@
               "id": "63526",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "28370",
               "connectedFromName": "Attribute",
@@ -25064,7 +25090,7 @@
               "id": "48635",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "63526",
               "connectedFromName": "Attribute",
@@ -25075,7 +25101,7 @@
               "id": "21755",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "48635",
               "connectedFromName": "Attribute",
@@ -25097,7 +25123,7 @@
               "id": "15182",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "54127",
               "connectedFromName": "[Jewel] Socket",
@@ -25108,7 +25134,7 @@
               "id": "54818",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Verified current allocation",
               "connectedFrom": "15182",
               "connectedFromName": "Attribute",
@@ -25157,39 +25183,94 @@
               "connectedFrom": "35015",
               "connectedFromName": "Bleeding Damage",
               "notable": true
-            }
-          ]
-        },
-        {
-          "stage": "Next five points",
-          "summary": "Natural Immunity then three nearby attack-speed nodes.",
-          "firstPoint": 41,
-          "lastPoint": 45,
-          "plannedNodes": [
+            },
             {
               "point": 41,
-              "id": "12526",
-              "name": "Ailment Threshold",
-              "effect": "15% increased Elemental Ailment Threshold",
+              "id": "13425",
+              "name": "Bleeding Duration",
+              "effect": "10% increased Bleeding Duration",
               "choice": null,
-              "goal": "Natural Immunity",
-              "connectedFrom": "54818",
-              "connectedFromName": "Attribute",
+              "goal": "Verified current allocation; recommended refund",
+              "connectedFrom": "65322",
+              "connectedFromName": "Bleeding Chance",
               "notable": false
             },
             {
               "point": 42,
-              "id": "934",
-              "name": "Natural Immunity",
-              "effect": "+4 to Ailment Threshold per Dexterity",
+              "id": "315",
+              "name": "Bleeding Duration",
+              "effect": "10% increased Bleeding Duration",
               "choice": null,
-              "goal": "Natural Immunity",
-              "connectedFrom": "12526",
-              "connectedFromName": "Ailment Threshold",
-              "notable": true
+              "goal": "Verified current allocation; recommended refund",
+              "connectedFrom": "13425",
+              "connectedFromName": "Bleeding Duration",
+              "notable": false
             },
             {
               "point": 43,
+              "id": "33216",
+              "name": "Deep Wounds",
+              "effect": "Attack Hits Aggravate any Bleeding on targets which is older than 4 seconds",
+              "choice": null,
+              "goal": "Verified current allocation; recommended refund",
+              "connectedFrom": "315",
+              "connectedFromName": "Bleeding Duration",
+              "notable": true
+            },
+            {
+              "point": 44,
+              "id": "61281",
+              "name": "One Handed Damage",
+              "effect": "10% increased Damage with One Handed Weapons",
+              "choice": null,
+              "goal": "Verified current allocation",
+              "connectedFrom": "21755",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 45,
+              "id": "9217",
+              "name": "One Handed Damage",
+              "effect": "10% increased Damage with One Handed Weapons",
+              "choice": null,
+              "goal": "Verified current allocation",
+              "connectedFrom": "61281",
+              "connectedFromName": "One Handed Damage",
+              "notable": false
+            },
+            {
+              "point": 46,
+              "id": "16538",
+              "name": "One Handed Damage",
+              "effect": "10% increased Damage with One Handed Weapons",
+              "choice": null,
+              "goal": "Verified current allocation",
+              "connectedFrom": "9217",
+              "connectedFromName": "One Handed Damage",
+              "notable": false
+            }
+          ]
+        },
+        {
+          "stage": "Respec and immediate next steps",
+          "summary": "Refund Deep Wounds branch, spend recovered points on Coated Arms and speed; point numbering after respec.",
+          "firstPoint": 44,
+          "lastPoint": 47,
+          "plannedNodes": [
+            {
+              "point": 44,
+              "id": "44330",
+              "name": "Coated Arms",
+              "effect": "25% increased Damage with One Handed Weapons; Attacks with One-Handed Weapons have 20% increased Chance to inflict Ailments",
+              "choice": null,
+              "goal": "Coated Arms",
+              "connectedFrom": "16538",
+              "connectedFromName": "One Handed Damage",
+              "notable": true
+            },
+            {
+              "point": 45,
               "id": "97",
               "name": "Attack Speed",
               "effect": "3% increased Attack Speed",
@@ -25200,7 +25281,7 @@
               "notable": false
             },
             {
-              "point": 44,
+              "point": 46,
               "id": "52442",
               "name": "Attack Speed",
               "effect": "3% increased Attack Speed",
@@ -25211,7 +25292,7 @@
               "notable": false
             },
             {
-              "point": 45,
+              "point": 47,
               "id": "14254",
               "name": "Attack Speed",
               "effect": "3% increased Attack Speed",
@@ -25224,51 +25305,73 @@
           ]
         },
         {
-          "stage": "Next four points",
-          "summary": "Restore Blurred Motion if attack speed still feels slow.",
-          "firstPoint": 46,
-          "lastPoint": 49,
+          "stage": "Next defense and speed",
+          "summary": "Natural Immunity then Blurred Motion.",
+          "firstPoint": 48,
+          "lastPoint": 53,
           "plannedNodes": [
             {
-              "point": 46,
+              "point": 48,
+              "id": "12526",
+              "name": "Ailment Threshold",
+              "effect": "15% increased Elemental Ailment Threshold",
+              "choice": null,
+              "goal": "Natural Immunity",
+              "connectedFrom": "54818",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 49,
+              "id": "934",
+              "name": "Natural Immunity",
+              "effect": "+4 to Ailment Threshold per Dexterity",
+              "choice": null,
+              "goal": "Natural Immunity",
+              "connectedFrom": "12526",
+              "connectedFromName": "Ailment Threshold",
+              "notable": true
+            },
+            {
+              "point": 50,
               "id": "48670",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
-              "goal": "Restore Blurred Motion",
+              "choice": "Strength for life unless Dexterity needed",
+              "goal": "Blurred Motion",
               "connectedFrom": "41646",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 47,
+              "point": 51,
               "id": "49231",
               "name": "Attack Speed",
               "effect": "3% increased Attack Speed",
               "choice": null,
-              "goal": "Restore Blurred Motion",
+              "goal": "Blurred Motion",
               "connectedFrom": "48670",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 48,
+              "point": 52,
               "id": "5049",
               "name": "Attack Speed and Dexterity",
               "effect": "2% increased Attack Speed; +5 to Dexterity",
               "choice": null,
-              "goal": "Restore Blurred Motion",
+              "goal": "Blurred Motion",
               "connectedFrom": "49231",
               "connectedFromName": "Attack Speed",
               "notable": false
             },
             {
-              "point": 49,
+              "point": 53,
               "id": "42177",
               "name": "Blurred Motion",
               "effect": "5% increased Attack Speed; 10% increased Accuracy Rating; 5% increased Dexterity",
               "choice": null,
-              "goal": "Restore Blurred Motion",
+              "goal": "Blurred Motion",
               "connectedFrom": "5049",
               "connectedFromName": "Attack Speed and Dexterity",
               "notable": true
@@ -25277,56 +25380,56 @@
         },
         {
           "stage": "Later campaign",
-          "summary": "Reassess recovery branch once mana and leech settle.",
-          "firstPoint": 50,
-          "lastPoint": 65,
+          "summary": "Re-evaluate weapon and actual damage before accelerating.",
+          "firstPoint": 54,
+          "lastPoint": 67,
           "plannedNodes": [
             {
-              "point": 50,
+              "point": 54,
               "id": "16489",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Fortifying Blood (optional recovery route)",
               "connectedFrom": "28556",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 51,
+              "point": 55,
               "id": "48568",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Fortifying Blood (optional recovery route)",
               "connectedFrom": "16489",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 52,
+              "point": 56,
               "id": "26786",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Fortifying Blood (optional recovery route)",
               "connectedFrom": "48568",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 53,
+              "point": 57,
               "id": "14340",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Fortifying Blood (optional recovery route)",
               "connectedFrom": "26786",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 54,
+              "point": 58,
               "id": "26520",
               "name": "Life Leech",
               "effect": "8% increased amount of Life Leeched",
@@ -25337,7 +25440,7 @@
               "notable": false
             },
             {
-              "point": 55,
+              "point": 59,
               "id": "37190",
               "name": "Life Leech",
               "effect": "8% increased amount of Life Leeched",
@@ -25348,7 +25451,7 @@
               "notable": false
             },
             {
-              "point": 56,
+              "point": 60,
               "id": "35855",
               "name": "Fortifying Blood",
               "effect": "15% increased amount of Life Leeched; 40% increased Armour and Evasion Rating while Leeching",
@@ -25359,40 +25462,40 @@
               "notable": true
             },
             {
-              "point": 57,
+              "point": 61,
               "id": "13241",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Defender's Resolve",
               "connectedFrom": "48670",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 58,
+              "point": 62,
               "id": "51921",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Defender's Resolve",
               "connectedFrom": "13241",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 59,
+              "point": 63,
               "id": "36629",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Defender's Resolve",
               "connectedFrom": "51921",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 60,
+              "point": 64,
               "id": "53373",
               "name": "Stun Threshold",
               "effect": "12% increased Stun Threshold",
@@ -25403,7 +25506,7 @@
               "notable": false
             },
             {
-              "point": 61,
+              "point": 65,
               "id": "39517",
               "name": "Block",
               "effect": "5% increased Block chance",
@@ -25414,7 +25517,7 @@
               "notable": false
             },
             {
-              "point": 62,
+              "point": 66,
               "id": "64327",
               "name": "Defender's Resolve",
               "effect": "12% increased Block chance; Your Heavy Stun buildup empties 50% faster",
@@ -25425,35 +25528,13 @@
               "notable": true
             },
             {
-              "point": 63,
+              "point": 67,
               "id": "51299",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bloodthirsty",
               "connectedFrom": "48670",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 64,
-              "id": "35265",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
-              "goal": "Bloodthirsty",
-              "connectedFrom": "51299",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 65,
-              "id": "31903",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
-              "goal": "Bloodthirsty",
-              "connectedFrom": "35265",
               "connectedFromName": "Attribute",
               "notable": false
             }
@@ -25461,45 +25542,67 @@
         },
         {
           "stage": "Interludes",
-          "summary": "Continue connected route if safe.",
-          "firstPoint": 66,
-          "lastPoint": 85,
+          "summary": "Conditional connected route.",
+          "firstPoint": 68,
+          "lastPoint": 87,
           "plannedNodes": [
             {
-              "point": 66,
+              "point": 68,
+              "id": "35265",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for life unless Dexterity needed",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "51299",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 69,
+              "id": "31903",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for life unless Dexterity needed",
+              "goal": "Bloodthirsty",
+              "connectedFrom": "35265",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 70,
               "id": "37612",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bloodthirsty",
               "connectedFrom": "31903",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 67,
+              "point": 71,
               "id": "13279",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bloodthirsty",
               "connectedFrom": "37612",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 68,
+              "point": 72,
               "id": "2864",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bloodthirsty",
               "connectedFrom": "13279",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 69,
+              "point": 73,
               "id": "21468",
               "name": "Life Leech",
               "effect": "8% increased amount of Life Leeched",
@@ -25510,7 +25613,7 @@
               "notable": false
             },
             {
-              "point": 70,
+              "point": 74,
               "id": "39274",
               "name": "Life Leech",
               "effect": "Leech Life 8% slower",
@@ -25521,7 +25624,7 @@
               "notable": false
             },
             {
-              "point": 71,
+              "point": 75,
               "id": "2119",
               "name": "Life Leech",
               "effect": "10% increased amount of Life Leeched",
@@ -25532,7 +25635,7 @@
               "notable": false
             },
             {
-              "point": 72,
+              "point": 76,
               "id": "10772",
               "name": "Bloodthirsty",
               "effect": "20% increased Damage while Leeching; 10% increased Attack Speed while Leeching; 30% increased Armour and Evasion Rating while Leeching",
@@ -25543,7 +25646,7 @@
               "notable": true
             },
             {
-              "point": 73,
+              "point": 77,
               "id": "59480",
               "name": "Area Damage",
               "effect": "10% increased Attack Area Damage",
@@ -25554,7 +25657,7 @@
               "notable": false
             },
             {
-              "point": 74,
+              "point": 78,
               "id": "3999",
               "name": "Area Damage",
               "effect": "10% increased Attack Area Damage",
@@ -25565,7 +25668,7 @@
               "notable": false
             },
             {
-              "point": 75,
+              "point": 79,
               "id": "36522",
               "name": "Attack Area",
               "effect": "6% increased Area of Effect for Attacks",
@@ -25576,40 +25679,40 @@
               "notable": false
             },
             {
-              "point": 76,
+              "point": 80,
               "id": "54099",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bleeding Out",
               "connectedFrom": "36522",
               "connectedFromName": "Attack Area",
               "notable": false
             },
             {
-              "point": 77,
+              "point": 81,
               "id": "2847",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bleeding Out",
               "connectedFrom": "54099",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 78,
+              "point": 82,
               "id": "52125",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Bleeding Out",
               "connectedFrom": "2847",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 79,
+              "point": 83,
               "id": "21721",
               "name": "Bleeding Chance",
               "effect": "5% chance to inflict Bleeding on Hit",
@@ -25620,7 +25723,7 @@
               "notable": false
             },
             {
-              "point": 80,
+              "point": 84,
               "id": "55066",
               "name": "Attack Damage vs Bleeding Enemies",
               "effect": "16% increased Attack Damage against Bleeding Enemies",
@@ -25631,7 +25734,7 @@
               "notable": false
             },
             {
-              "point": 81,
+              "point": 85,
               "id": "19796",
               "name": "Attack Damage vs Bleeding Enemies",
               "effect": "16% increased Attack Damage against Bleeding Enemies",
@@ -25642,7 +25745,7 @@
               "notable": false
             },
             {
-              "point": 82,
+              "point": 86,
               "id": "18308",
               "name": "Bleeding Out",
               "effect": "+250 to Accuracy against Bleeding Enemies; Bleeding you inflict deals Damage 10% faster",
@@ -25653,70 +25756,70 @@
               "notable": true
             },
             {
-              "point": 83,
+              "point": 87,
               "id": "42250",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "26786",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 84,
-              "id": "16484",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
-              "goal": "Roll and Strike",
-              "connectedFrom": "42250",
-              "connectedFromName": "Attribute",
-              "notable": false
-            },
-            {
-              "point": 85,
-              "id": "18923",
-              "name": "Attribute",
-              "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
-              "goal": "Roll and Strike",
-              "connectedFrom": "16484",
               "connectedFromName": "Attribute",
               "notable": false
             }
           ]
         },
         {
-          "stage": "Maps",
-          "summary": "Long-term targets; reassess.",
-          "firstPoint": 86,
-          "lastPoint": 111,
+          "stage": "Optional later candidates",
+          "summary": "Not required; review before allocating.",
+          "firstPoint": 88,
+          "lastPoint": 127,
           "plannedNodes": [
             {
-              "point": 86,
+              "point": 88,
+              "id": "16484",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for life unless Dexterity needed",
+              "goal": "Roll and Strike",
+              "connectedFrom": "42250",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 89,
+              "id": "18923",
+              "name": "Attribute",
+              "effect": "+5 to any Attribute",
+              "choice": "Strength for life unless Dexterity needed",
+              "goal": "Roll and Strike",
+              "connectedFrom": "16484",
+              "connectedFromName": "Attribute",
+              "notable": false
+            },
+            {
+              "point": 90,
               "id": "61976",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "18923",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 87,
+              "point": 91,
               "id": "7526",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "61976",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 88,
+              "point": 92,
               "id": "54975",
               "name": "Slow Effect",
               "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
@@ -25727,7 +25830,7 @@
               "notable": false
             },
             {
-              "point": 89,
+              "point": 93,
               "id": "45774",
               "name": "Slow Effect",
               "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
@@ -25738,7 +25841,7 @@
               "notable": false
             },
             {
-              "point": 90,
+              "point": 94,
               "id": "26772",
               "name": "Slow Effect",
               "effect": "Debuffs you inflict have 5% increased Slow Magnitude",
@@ -25749,7 +25852,7 @@
               "notable": false
             },
             {
-              "point": 91,
+              "point": 95,
               "id": "24240",
               "name": "Time Manipulation",
               "effect": "Debuffs you inflict have 10% increased Slow Magnitude; Debuffs on you expire 20% faster",
@@ -25760,7 +25863,7 @@
               "notable": true
             },
             {
-              "point": 92,
+              "point": 96,
               "id": "11764",
               "name": "Debuff Expiry",
               "effect": "Debuffs on you expire 10% faster",
@@ -25771,7 +25874,7 @@
               "notable": false
             },
             {
-              "point": 93,
+              "point": 97,
               "id": "38878",
               "name": "Debuff Expiry",
               "effect": "Debuffs on you expire 10% faster",
@@ -25782,7 +25885,7 @@
               "notable": false
             },
             {
-              "point": 94,
+              "point": 98,
               "id": "34898",
               "name": "Debuff Expiry",
               "effect": "Debuffs on you expire 10% faster",
@@ -25793,40 +25896,40 @@
               "notable": false
             },
             {
-              "point": 95,
+              "point": 99,
               "id": "38463",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "34898",
               "connectedFromName": "Debuff Expiry",
               "notable": false
             },
             {
-              "point": 96,
+              "point": 100,
               "id": "30657",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "38463",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 97,
+              "point": 101,
               "id": "24786",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Roll and Strike",
               "connectedFrom": "30657",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 98,
+              "point": 102,
               "id": "21225",
               "name": "Spear Damage",
               "effect": "10% increased Damage with Spears",
@@ -25837,7 +25940,7 @@
               "notable": false
             },
             {
-              "point": 99,
+              "point": 103,
               "id": "9240",
               "name": "Spear Damage",
               "effect": "10% increased Damage with Spears",
@@ -25848,7 +25951,7 @@
               "notable": false
             },
             {
-              "point": 100,
+              "point": 104,
               "id": "36677",
               "name": "Spear Damage",
               "effect": "10% increased Damage with Spears",
@@ -25859,7 +25962,7 @@
               "notable": false
             },
             {
-              "point": 101,
+              "point": 105,
               "id": "9227",
               "name": "Focused Thrust",
               "effect": "75% increased Melee Damage with Spears while Surrounded; 40% increased Projectile Damage with Spears while there are no Enemies within 3m",
@@ -25870,7 +25973,7 @@
               "notable": true
             },
             {
-              "point": 102,
+              "point": 106,
               "id": "35223",
               "name": "Spear Attack Speed",
               "effect": "3% increased Attack Speed with Spears",
@@ -25881,7 +25984,7 @@
               "notable": false
             },
             {
-              "point": 103,
+              "point": 107,
               "id": "55680",
               "name": "Spear Attack Speed",
               "effect": "3% increased Attack Speed with Spears",
@@ -25892,7 +25995,7 @@
               "notable": false
             },
             {
-              "point": 104,
+              "point": 108,
               "id": "61112",
               "name": "Roll and Strike",
               "effect": "25% increased Damage with Spears; 10% increased Attack Speed with Spears",
@@ -25903,7 +26006,7 @@
               "notable": true
             },
             {
-              "point": 105,
+              "point": 109,
               "id": "19767",
               "name": "Spear Attack Speed",
               "effect": "3% increased Attack Speed with Spears",
@@ -25914,7 +26017,7 @@
               "notable": false
             },
             {
-              "point": 106,
+              "point": 110,
               "id": "13895",
               "name": "Precise Point",
               "effect": "25% increased Damage with Spears; 25% increased Accuracy Rating with Spears",
@@ -25925,29 +26028,29 @@
               "notable": true
             },
             {
-              "point": 107,
+              "point": 111,
               "id": "43044",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "7526",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 108,
+              "point": 112,
               "id": "63566",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "43044",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 109,
+              "point": 113,
               "id": "65207",
               "name": "Slow Effect on You",
               "effect": "8% reduced Slowing Potency of Debuffs on You",
@@ -25958,7 +26061,7 @@
               "notable": false
             },
             {
-              "point": 110,
+              "point": 114,
               "id": "51606",
               "name": "Freedom of Movement",
               "effect": "20% increased Evasion Rating; 10% reduced Slowing Potency of Debuffs on You; 5% reduced Movement Speed Penalty from using Skills while moving",
@@ -25969,7 +26072,7 @@
               "notable": true
             },
             {
-              "point": 111,
+              "point": 115,
               "id": "12120",
               "name": "Slow Effect on You",
               "effect": "8% reduced Slowing Potency of Debuffs on You",
@@ -25978,28 +26081,20 @@
               "connectedFrom": "51606",
               "connectedFromName": "Freedom of Movement",
               "notable": false
-            }
-          ]
-        },
-        {
-          "stage": "Optional late-map candidates",
-          "summary": "Candidate targets, not mandatory.",
-          "firstPoint": 112,
-          "lastPoint": 123,
-          "plannedNodes": [
+            },
             {
-              "point": 112,
+              "point": 116,
               "id": "35901",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "12120",
               "connectedFromName": "Slow Effect on You",
               "notable": false
             },
             {
-              "point": 113,
+              "point": 117,
               "id": "62464",
               "name": "Evasion",
               "effect": "15% increased Evasion Rating",
@@ -26010,7 +26105,7 @@
               "notable": false
             },
             {
-              "point": 114,
+              "point": 118,
               "id": "17854",
               "name": "Escape Velocity",
               "effect": "3% increased Movement Speed; 30% increased Evasion Rating",
@@ -26021,7 +26116,7 @@
               "notable": true
             },
             {
-              "point": 115,
+              "point": 119,
               "id": "55275",
               "name": "Evasion",
               "effect": "15% increased Evasion Rating",
@@ -26032,40 +26127,40 @@
               "notable": false
             },
             {
-              "point": 116,
+              "point": 120,
               "id": "12890",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "55275",
               "connectedFromName": "Evasion",
               "notable": false
             },
             {
-              "point": 117,
+              "point": 121,
               "id": "42118",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "12890",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 118,
+              "point": 122,
               "id": "2408",
               "name": "Attribute",
               "effect": "+5 to any Attribute",
-              "choice": "Strength for life unless Dexterity needed; Intelligence only for utility requirements",
+              "choice": "Strength for life unless Dexterity needed",
               "goal": "Rapid Strike",
               "connectedFrom": "42118",
               "connectedFromName": "Attribute",
               "notable": false
             },
             {
-              "point": 119,
+              "point": 123,
               "id": "56761",
               "name": "Melee Damage",
               "effect": "8% increased Melee Damage",
@@ -26076,7 +26171,7 @@
               "notable": false
             },
             {
-              "point": 120,
+              "point": 124,
               "id": "48531",
               "name": "Melee Attack Speed",
               "effect": "3% increased Melee Attack Speed",
@@ -26087,7 +26182,7 @@
               "notable": false
             },
             {
-              "point": 121,
+              "point": 125,
               "id": "13987",
               "name": "Melee Attack Speed",
               "effect": "3% increased Melee Attack Speed",
@@ -26098,7 +26193,7 @@
               "notable": false
             },
             {
-              "point": 122,
+              "point": 126,
               "id": "7604",
               "name": "Rapid Strike",
               "effect": "+30 to Accuracy Rating; 8% increased Melee Attack Speed",
@@ -26109,7 +26204,7 @@
               "notable": true
             },
             {
-              "point": 123,
+              "point": 127,
               "id": "35985",
               "name": "Melee Damage",
               "effect": "10% increased Melee Damage",
@@ -26123,20 +26218,15 @@
         }
       ],
       "passivePriorities": [
+        "Refund Deep Wounds and its two duration nodes",
+        "Coated Arms",
+        "Nearby attack speed",
         "Natural Immunity",
-        "Nearby attack speed (97, 52442, 14254)",
-        "Restore Blurred Motion (optional)",
-        "Fortifying Blood (optional)",
-        "Defender's Resolve",
-        "Bloodthirsty",
-        "Bleeding Out",
-        "Roll and Strike",
-        "Precise Point",
-        "Rapid Strike",
-        "Reaching Strike"
+        "Blurred Motion",
+        "Review remaining route"
       ],
-      "totalPoints": 123,
-      "mana": "Next T9 uncut: upgrade Rapid Assault; next tier-2 support cut Rapid Attacks II. Maintain Brutality II. Test Efficiency I in place of Life Leech I because gloves grant leech; revert if needed.",
+      "totalPoints": 127,
+      "mana": "Glove leech frees Life Leech I; test Deep Cuts I. If mana becomes unsustainable, Efficiency I and better mana flask are fallback.",
       "chase": "No required unique. Chainsting Hunting Spear is an early optional physical/pin find, not a mandatory target; compare actual physical DPS and attack speed against rares. Late chase: high physical rare spear, strong shield and quality Rapid Assault. Avoid trading life or resists for damage.",
       "checklist": [
         "Acquire physical spear and shield",
@@ -26147,53 +26237,58 @@
         "Cap elemental resists before maps",
         "Complete trials only when safe",
         "Test sustained T1 boss before escalating"
+      ],
+      "recommendedRefundIds": [
+        "33216",
+        "315",
+        "13425"
       ]
     },
     "comparison": {
-      "previousLevel": 30,
+      "previousLevel": 33,
       "previousSnapshot": {
         "character": {
           "label": "Crimson Mercenary",
           "plannedAscendancy": "Witchhunter",
           "ascendancy": "Witchhunter",
-          "level": 30,
+          "level": 33,
           "act": 3,
           "status": "active",
           "league": "HCSSF Forbidden Rites",
-          "stage": "Act 3 · encampment",
+          "stage": "Act 3 · level 33 checkpoint",
           "class": "Mercenary"
         },
         "stats": {
-          "level": 30,
-          "life": 570.0,
+          "level": 33,
+          "life": 690.0,
           "energyShield": 0.0,
-          "armour": 1097.0,
+          "armour": 1531.0,
           "evasion": 702.0,
-          "mana": 249.0,
-          "manaRegen": 11.3,
-          "lifeRegen": 19.8,
+          "mana": 271.0,
+          "manaRegen": 12.2,
+          "lifeRegen": 17.7,
           "spirit": 30.0,
           "unreservedSpirit": 0.0,
           "str": 72.0,
-          "dex": 81.0,
+          "dex": 77.0,
           "int": 12.0,
-          "accuracy": 726.0,
+          "accuracy": 665.0,
           "blockPoB": 20.0,
-          "fireResistPoB": 3.0,
-          "coldResistPoB": -29.0,
-          "lightningResistPoB": 0.0,
+          "fireResistPoB": 2.0,
+          "coldResistPoB": -1.0,
+          "lightningResistPoB": -22.0,
           "chaosResistPoB": 0.0,
           "estimatedGearResist": {
-            "fire": 63,
-            "cold": 21,
-            "lightning": 60
+            "fire": 62,
+            "cold": 49,
+            "lightning": 38
           },
           "rapidAssaultLevel": 8,
           "rapidAssaultManaCost": 31.0,
-          "rapidAssaultUseRate": 0.775,
-          "rapidAssaultManaPerSecond": 24.025,
-          "rapidAssaultCombinedDpsPoB": 20.086956197368,
-          "notes": "Act 3 confirmed by player. PoB defaults -60 resistance penalty, not actual campaign penalty. Gear resistance totals exclude quests/penalty; check actual in-game values. Modeled DPS not full detonation rotation."
+          "rapidAssaultUseRate": 0.713,
+          "rapidAssaultManaPerSecond": 22.103,
+          "rapidAssaultCombinedDpsPoB": 21.638435843684,
+          "notes": "PoB defaults -60 resistance penalty; gear-only totals 62/49/38 before permanent rewards and penalty. PoB cold after adding back 60 is 59, including non-gear bonus. Actual character sheet should be checked. Stone selected in exported config. Modeled damage not full detonation rotation."
         },
         "progress": {
           "completedPassiveIds": [
@@ -26222,24 +26317,27 @@
             "40043",
             "54990",
             "41646",
-            "48670",
-            "49231",
             "14091",
             "23993",
             "42981",
-            "5049",
-            "42177",
             "36170",
             "53853",
             "63526",
             "48635",
-            "21755"
+            "21755",
+            "54127",
+            "15182",
+            "54818",
+            "65322",
+            "58718",
+            "35015",
+            "6655"
           ],
           "completedTaskIds": [
             "0",
             "1"
           ],
-          "allocatedPassivePoints": 37,
+          "allocatedPassivePoints": 40,
           "ascendancyPoints": 2,
           "completedAscendancyIds": [
             "43131",
@@ -26269,19 +26367,19 @@
           ],
           [
             "Helmet",
-            "Vengeance Halo: 99 armour, +48 mana, fire/lightning res and storm rune. No ordinary life affix; seek life and cold resistance."
+            "Vortex Peak Elite Greathelm: 266 armour, +84 life, +58 mana, +15 fire res, +28 cold res including rune. Excellent upgrade; lost previous 22 lightning res."
           ],
           [
             "Rings",
-            "Ruby and Sapphire rings unchanged. Cold resistance only 21 from Sapphire; seek an upgrade with life/cold."
+            "Ruby and Sapphire rings unchanged. Now lightning res is lowest gear resistance; seek life/lightning res without losing cold/fire."
           ],
           [
             "Amulet / belt",
-            "Old regen amulet; belt fire res/flask recovery. Both good slots to add life/cold res."
+            "Old regen amulet and belt, both lack maximum life; seek life and lightning resistance."
           ],
           [
             "Flasks / charms",
-            "Prepared Giant life flask upgraded, low-life recovery bonus. Thawing charm present in export; verify equipped charm. Mana flask still Greater, upgrade base when available."
+            "Effervescent Colossal Life Flask: 24% instant recovery and 40% increased charges. Greater Mana Flask still old; prioritize upgrade. Topaz and Thawing charms equipped."
           ]
         ],
         "skills": [
@@ -26302,7 +26400,7 @@
           ],
           [
             "Rake",
-            6,
+            9,
             "Brutality I + Rapid Attacks I"
           ],
           [
@@ -26312,12 +26410,12 @@
           ],
           [
             "Disengage",
-            6,
+            9,
             "—"
           ],
           [
             "Blood Hunt",
-            7,
+            9,
             "Brutality II + Execute I"
           ],
           [
@@ -26327,66 +26425,66 @@
           ]
         ],
         "findings": [
-          "Arrived Act 3 encampment, level 30, first ascendancy complete: Pitiless Killer (61973) and small 43131.",
-          "Life 472 → 570; armour 560 → 1097; evasion 664 → 702. Gear resistance fire/cold/lightning 63/21/60 before penalty/quests. Cold is the largest gap; confirm in-game values.",
-          "Honour Edge is a moderate physical DPS upgrade (~88 vs ~79), plus +1 melee skills. Rapid Assault gem L8; modeled combined DPS 13.36 → 20.09, not measured actual boss damage.",
-          "Hate Hand provides 6.16% physical attack life leech, which frees a support slot if recovery is adequate. Mana use 24.0/s versus 11.3 regen/s; test Efficiency I in place of Life Leech I.",
-          "Blurred Motion, Backup Plan and three travel attributes allocated; no refunded nodes in this interval. Path to Natural Immunity and Aggravation is now eight points.",
-          "Bleed instances do not deal simultaneous damage; strongest applies. Aggravation doubles bleed damage against stationary enemies; 10% per attack hit is chance-based, not guaranteed. Blood Loss is dark red on enemy life bar."
+          "Level 33 Act 3. Life 570 → 690, armour 1097 → 1531, evasion 702 unchanged. Vortex Peak contributes +84 ordinary life and 266 armour; upgraded Colossal life flask with instant recovery.",
+          "Gear resistance totals 62/49/38 fire/cold/lightning before penalties and quest bonuses. Lightning now lowest due to helmet swap. Exported Stone selection grants 25% increased stun threshold; do not count unconfirmed changes outside snapshot.",
+          "Aggravation now allocated via 54127 jewel socket → 15182 → 54818 → 65322 → 58718 → 35015 → 6655. Two 10% bleed magnitude nodes rather than redundant bleed chance; no jewel inserted in export. 40 regular nodes including socket, two ascendancy points.",
+          "Refunded 48670,49231,5049,42177 (Blurred Motion). Current use rate 0.713/s vs 0.775/s; attack speed is a priority after two cheap Natural Immunity points.",
+          "Rapid Assault still L8, Rapid Attacks I, Brutality II, Life Leech I. Rake, Disengage and Blood Hunt now L9. Modeled combined DPS 20.09 → 21.64 (+7.7%); actual aggravated bleed and spearhead detonation are not captured in that comparison.",
+          "Gloves still provide 6.16% physical attack life leech. Mana 22.1/s modeled spend vs 12.2/s regen; try Efficiency I in place of Life Leech I only if recovery remains adequate."
         ],
         "nextActions": [
-          "Swap Life Leech I for Efficiency I on Rapid Assault now that Hate Hand grants leech; retain Rapid Attacks I and Brutality II. Upgrade Rapid Attacks II with next T2 support. If recovery suffers, revert.",
-          "Next T9 skill gem at level 31: upgrade Rapid Assault first. Next T9 try Bloodhound’s Mark for boss heavy stun from Blood Loss; it costs 39 mana at base, use once per cycle only if sustainable. Thunderous Leap is optional alternative detonator; keep Explosive Spear for safe ranged detonations.",
-          "Take 9825 → 934 (Natural Immunity) → 12526 → 54818 → 65322 → 47709 → 40336 → 6655 (Aggravation), then 97 → 52442 → 14254. All connected from current allocation.",
-          "Prioritize life, cold resistance and movement speed boots. Check actual resistances before Act 3 dangerous bosses; do not rush second trial.",
-          "Use Rake + Herald of Blood for packs; rare/boss Rapid Assault → Explosive Spear → move while bleed ticks → Blood Hunt after meaningful dark red Blood Loss, reapply. After Aggravation, subsequent hits can aggravate the strongest active bleed; no need to facetank.",
-          "Second ascendancy remains 40719 → 17646 Judge, Jury, and Executioner; first is complete. Keep Fortifying Blood optional until recovery test."
+          "Next T9 uncut: upgrade Rapid Assault; next tier-2 support cut Rapid Attacks II. Maintain Brutality II. Test Efficiency I in place of Life Leech I because gloves grant leech; revert if needed.",
+          "Next points 12526 → 934 (Natural Immunity), then 97 → 52442 → 14254 (attack speed). Restore Blurred Motion via 48670 → 49231 → 5049 → 42177 if still slow. No need to re-buy 47709/40336 bleed chance.",
+          "Fill the allocated jewel socket with a useful ruby or emerald: physical damage, bleed magnitude, attack speed or defensive stats. Socket is a travel node, cannot refund without disconnecting Aggravation. No jewel is exported.",
+          "Prioritize actual lightning resistance, life and movement speed boots; replace old mana flask. Look for a Barbed Spear at level 33 with strong physical damage; compare against Honour Edge (+1 melee).",
+          "Rake + Herald of Blood for clear; rare/boss Rapid Assault → Explosive Spear → retreat while bleed ticks → Blood Hunt after meaningful Blood Loss. Aggravation is already active; subsequent attack hits can aggravate the bleed. Keep Crimson Assault keystone deferred until sustained application/duration demonstrated.",
+          "Second ascendancy remains Damage vs Low Life Enemies (40719) → Judge, Jury, and Executioner (17646). Optional Bloodhound’s Mark at T9 after main upgrade; expensive, test once per boss cycle."
         ],
         "comparison": {
-          "previousLevel": 25,
+          "previousLevel": 30,
           "previousSnapshot": {
             "character": {
               "label": "Crimson Mercenary",
               "plannedAscendancy": "Witchhunter",
-              "ascendancy": null,
-              "level": 25,
-              "act": null,
+              "ascendancy": "Witchhunter",
+              "level": 30,
+              "act": 3,
               "status": "active",
               "league": "HCSSF Forbidden Rites",
-              "stage": "Level 25 · act unconfirmed",
+              "stage": "Act 3 · encampment",
               "class": "Mercenary"
             },
             "stats": {
-              "level": 25,
-              "life": 472.0,
+              "level": 30,
+              "life": 570.0,
               "energyShield": 0.0,
-              "armour": 560.0,
-              "evasion": 664.0,
-              "mana": 205.0,
-              "manaRegen": 9.3,
-              "lifeRegen": 18.6,
+              "armour": 1097.0,
+              "evasion": 702.0,
+              "mana": 249.0,
+              "manaRegen": 11.3,
+              "lifeRegen": 19.8,
               "spirit": 30.0,
               "unreservedSpirit": 0.0,
-              "str": 53.0,
-              "dex": 67.0,
-              "int": 7.0,
-              "accuracy": 562.0,
+              "str": 72.0,
+              "dex": 81.0,
+              "int": 12.0,
+              "accuracy": 726.0,
               "blockPoB": 20.0,
               "fireResistPoB": 3.0,
               "coldResistPoB": -29.0,
-              "lightningResistPoB": -20.0,
+              "lightningResistPoB": 0.0,
               "chaosResistPoB": 0.0,
               "estimatedGearResist": {
                 "fire": 63,
                 "cold": 21,
-                "lightning": 40
+                "lightning": 60
               },
-              "rapidAssaultLevel": 6,
-              "rapidAssaultManaCost": 22.0,
-              "rapidAssaultUseRate": 0.7552,
-              "rapidAssaultManaPerSecond": 16.6144,
-              "rapidAssaultCombinedDpsPoB": 13.358352565487,
-              "notes": "PoB -60 resistance penalty and high enemy placeholders are not campaign measurements; compare like-for-like export DPS only. Gear resists exclude quests/penalties. No act confirmed."
+              "rapidAssaultLevel": 8,
+              "rapidAssaultManaCost": 31.0,
+              "rapidAssaultUseRate": 0.775,
+              "rapidAssaultManaPerSecond": 24.025,
+              "rapidAssaultCombinedDpsPoB": 20.086956197368,
+              "notes": "Act 3 confirmed by player. PoB defaults -60 resistance penalty, not actual campaign penalty. Gear resistance totals exclude quests/penalty; check actual in-game values. Modeled DPS not full detonation rotation."
             },
             "progress": {
               "completedPassiveIds": [
@@ -26419,51 +26517,62 @@
                 "49231",
                 "14091",
                 "23993",
-                "42981"
+                "42981",
+                "5049",
+                "42177",
+                "36170",
+                "53853",
+                "63526",
+                "48635",
+                "21755"
               ],
               "completedTaskIds": [
                 "0",
                 "1"
               ],
-              "allocatedPassivePoints": 30,
-              "ascendancyPoints": 0
+              "allocatedPassivePoints": 37,
+              "ascendancyPoints": 2,
+              "completedAscendancyIds": [
+                "43131",
+                "61973"
+              ]
             },
             "gear": [
               [
                 "Weapon",
-                "Loath Edge War Spear: 83% local increased physical + 14% iron rune, 17% quality, no attack speed. Estimated local physical DPS ~79 (16–27 base × 1.97 × 1.17 × 1.6 APS); prior Winged Spear ~41. Keep Brutality II; prioritize speed on future comparable physical upgrade."
+                "Honour Edge Forked Spear: 54% local physical + 14% iron rune, 9% quality, 4–7 added physical, +1 melee skill level. Estimated ~88 physical DPS vs ~79 on Loath Edge; keep. Seek Barbed Spear at 33 for bleed faster if physical hit is comparable."
               ],
               [
                 "Off-hand",
-                "Armageddon Wing Ridged Buckler: 155 evasion, +7 fire / +10 lightning res, +13 stun threshold. Removed Dunkelhalt half-block-damage penalty; keep for now."
+                "Armageddon Wing: 155 evasion, fire/lightning res, stun threshold; keep."
               ],
               [
                 "Gloves",
-                "Northpaw: 4–9 added physical to attacks and useful early evasion. Keep until life/resist upgrade or better damage gloves."
+                "Hate Hand: 124 armour, 2–7 added physical, +13 Dex, 6.16% physical attack life leech. Test replacing Life Leech I on Rapid Assault with Efficiency I."
               ],
               [
                 "Body",
-                "Torment Pelt: 108 armour, 95 evasion, +20 life, 3 life regen/s; good base but no resist rolls."
+                "Torment Pelt: armour/evasion, +20 life, regen; storm rune +10 lightning. Seek life/cold resist upgrade."
               ],
               [
                 "Boots",
-                "Grim Dash: 54 armour, 46 evasion, +11 lightning res, 3.5 regen/s; no movement speed. Seek 10–20%+ movement speed with life/resists."
+                "Grim Dash: regen and lightning resistance, still no movement speed; prioritize movement speed and life/cold res."
               ],
               [
                 "Helmet",
-                "Vengeance Halo Wrapped Greathelm: 99 armour, +48 mana, +16 fire / +12 lightning res, 3.4 regen/s; no life. Prefer life on next comparable defensive upgrade."
+                "Vengeance Halo: 99 armour, +48 mana, fire/lightning res and storm rune. No ordinary life affix; seek life and cold resistance."
               ],
               [
                 "Rings",
-                "Ruby ring +30 fire res and added physical; Sapphire ring +21 cold, +7 lightning, +10 life. Good slots for additional cold/lightning res."
+                "Ruby and Sapphire rings unchanged. Cold resistance only 21 from Sapphire; seek an upgrade with life/cold."
               ],
               [
                 "Amulet / belt",
-                "Amulet regen and mana regen, no life/resists; belt +10 fire res and flask recovery. Seek maximum life and missing resistances."
+                "Old regen amulet; belt fire res/flask recovery. Both good slots to add life/cold res."
               ],
               [
-                "Flasks / charm",
-                "Greater life flask recovery rate and reduced charges used; mana flask gain charges and partial instant recovery; cold-hit charm. Upgrade bases as available."
+                "Flasks / charms",
+                "Prepared Giant life flask upgraded, low-life recovery bonus. Thawing charm present in export; verify equipped charm. Mana flask still Greater, upgrade base when available."
               ]
             ],
             "skills": [
@@ -26489,7 +26598,7 @@
               ],
               [
                 "Rapid Assault",
-                6,
+                8,
                 "Rapid Attacks I + Brutality II + Life Leech I"
               ],
               [
@@ -26504,71 +26613,71 @@
               ],
               [
                 "Explosive Spear",
-                6,
+                8,
                 "Magnified Area I"
               ]
             ],
             "findings": [
-              "Player reports leveling improved but still not great. Level 25, act unconfirmed.",
-              "Loath Edge is a major physical weapon upgrade; estimated ~79 vs ~41 previous local physical DPS. PoB selected Rapid Assault combined DPS rose 5.34 → 13.36 (~2.5×) under modeled conditions, not true campaign DPS or full detonation rotation.",
-              "Armour 374 → 560, evasion 504 → 664; conventional buckler replaces Dunkelhalt. Life 463 → 472 only and ES 18 → 0. Cold resistance remains the conspicuous gear gap; boots still have no movement speed.",
-              "30 regular nodes verified; Cruel Methods allocated (25% physical damage, 40% increased armour break). Added 41646,48670,14091,23993,42981,49231; refunded 16489,48568,26786. These three are NOT allocated; no ascendancy.",
-              "Rapid Assault remains level 6 with Rapid Attacks I, Brutality II, Life Leech I. Current use rate actually fell 0.782 → 0.7552/s (slower weapon); complete Blurred Motion first. Keep Brutality II on strong physical spear.",
-              "Mana regen 9.3 vs modeled 16.61/s consumption; deficit ~7.3/s before utilities/flask. Herald of Blood reserves all 30 Spirit."
+              "Arrived Act 3 encampment, level 30, first ascendancy complete: Pitiless Killer (61973) and small 43131.",
+              "Life 472 → 570; armour 560 → 1097; evasion 664 → 702. Gear resistance fire/cold/lightning 63/21/60 before penalty/quests. Cold is the largest gap; confirm in-game values.",
+              "Honour Edge is a moderate physical DPS upgrade (~88 vs ~79), plus +1 melee skills. Rapid Assault gem L8; modeled combined DPS 13.36 → 20.09, not measured actual boss damage.",
+              "Hate Hand provides 6.16% physical attack life leech, which frees a support slot if recovery is adequate. Mana use 24.0/s versus 11.3 regen/s; test Efficiency I in place of Life Leech I.",
+              "Blurred Motion, Backup Plan and three travel attributes allocated; no refunded nodes in this interval. Path to Natural Immunity and Aggravation is now eight points.",
+              "Bleed instances do not deal simultaneous damage; strongest applies. Aggravation doubles bleed damage against stationary enemies; 10% per attack hit is chance-based, not guaranteed. Blood Loss is dark red on enemy life bar."
             ],
             "nextActions": [
-              "Next T7 uncut: upgrade Rapid Assault to level 7 immediately; upgrade Rapid Attacks to II when a T2 support is available. Keep Brutality II on Loath Edge.",
-              "Complete 5049 (Attack Speed and Dexterity) → 42177 (Blurred Motion), then 97 → 52442 → 14254 (three nearby attack-speed nodes). Total +16% increased attack speed; no respec needed.",
-              "Look for life and cold resistance on helmet, amulet, belt or rings; boots with movement speed plus resists/life. Life barely increased despite better armour/evasion; prioritize survivability before trial.",
-              "Keep Rake + Herald of Blood for packs, Rapid Assault → Explosive Spear for tougher targets, Blood Hunt only after meaningful Blood Loss. Do not stack all five spearheads or stay in danger for full attack.",
-              "Next 36170 → 53853 (Backup Plan). Defer re-buying refunded travel into Fortifying Blood until meaningful life leech is confirmed. Reassess with next snapshot.",
-              "If mana feels tight, replace Life Leech I with Efficiency I as a test; if sustain is fine, keep leech. Check actual in-game elemental resists and hit chance before boss/trial."
+              "Swap Life Leech I for Efficiency I on Rapid Assault now that Hate Hand grants leech; retain Rapid Attacks I and Brutality II. Upgrade Rapid Attacks II with next T2 support. If recovery suffers, revert.",
+              "Next T9 skill gem at level 31: upgrade Rapid Assault first. Next T9 try Bloodhound’s Mark for boss heavy stun from Blood Loss; it costs 39 mana at base, use once per cycle only if sustainable. Thunderous Leap is optional alternative detonator; keep Explosive Spear for safe ranged detonations.",
+              "Take 9825 → 934 (Natural Immunity) → 12526 → 54818 → 65322 → 47709 → 40336 → 6655 (Aggravation), then 97 → 52442 → 14254. All connected from current allocation.",
+              "Prioritize life, cold resistance and movement speed boots. Check actual resistances before Act 3 dangerous bosses; do not rush second trial.",
+              "Use Rake + Herald of Blood for packs; rare/boss Rapid Assault → Explosive Spear → move while bleed ticks → Blood Hunt after meaningful dark red Blood Loss, reapply. After Aggravation, subsequent hits can aggravate the strongest active bleed; no need to facetank.",
+              "Second ascendancy remains 40719 → 17646 Judge, Jury, and Executioner; first is complete. Keep Fortifying Blood optional until recovery test."
             ],
             "comparison": {
-              "previousLevel": 22,
+              "previousLevel": 25,
               "previousSnapshot": {
                 "character": {
                   "label": "Crimson Mercenary",
                   "plannedAscendancy": "Witchhunter",
                   "ascendancy": null,
-                  "level": 22,
+                  "level": 25,
                   "act": null,
                   "status": "active",
                   "league": "HCSSF Forbidden Rites",
-                  "stage": "Level 22 · act unconfirmed",
+                  "stage": "Level 25 · act unconfirmed",
                   "class": "Mercenary"
                 },
                 "stats": {
-                  "level": 22,
-                  "life": 463,
-                  "energyShield": 18,
-                  "armour": 374,
-                  "evasion": 504,
-                  "mana": 164,
-                  "manaRegen": 7.4,
-                  "lifeRegen": 15.1,
-                  "spirit": 30,
-                  "unreservedSpirit": 0,
-                  "str": 53,
-                  "dex": 46,
-                  "int": 7,
-                  "accuracy": 442,
-                  "blockPoB": 24,
-                  "fireResistPoB": -20,
-                  "coldResistPoB": -29,
-                  "lightningResistPoB": -33,
-                  "chaosResistPoB": 0,
+                  "level": 25,
+                  "life": 472.0,
+                  "energyShield": 0.0,
+                  "armour": 560.0,
+                  "evasion": 664.0,
+                  "mana": 205.0,
+                  "manaRegen": 9.3,
+                  "lifeRegen": 18.6,
+                  "spirit": 30.0,
+                  "unreservedSpirit": 0.0,
+                  "str": 53.0,
+                  "dex": 67.0,
+                  "int": 7.0,
+                  "accuracy": 562.0,
+                  "blockPoB": 20.0,
+                  "fireResistPoB": 3.0,
+                  "coldResistPoB": -29.0,
+                  "lightningResistPoB": -20.0,
+                  "chaosResistPoB": 0.0,
                   "estimatedGearResist": {
-                    "fire": 40,
+                    "fire": 63,
                     "cold": 21,
-                    "lightning": 27
+                    "lightning": 40
                   },
                   "rapidAssaultLevel": 6,
-                  "rapidAssaultManaCost": 22,
-                  "rapidAssaultUseRate": 0.782,
-                  "rapidAssaultManaPerSecond": 17.204,
-                  "rapidAssaultCombinedDpsPoB": 5.3423207198725,
-                  "notes": "Default PoB resistance penalty is -60%; act unconfirmed. Gear totals before quests/penalties: 40/21/27. Enemy placeholders show level 82, armour 8063, evasion 1175; do not use exported 70% hit chance, 5% evade chance or DPS as campaign measurements. Selected main socket group is Rapid Assault; stat output is not a full detonation/bleeding rotation."
+                  "rapidAssaultManaCost": 22.0,
+                  "rapidAssaultUseRate": 0.7552,
+                  "rapidAssaultManaPerSecond": 16.6144,
+                  "rapidAssaultCombinedDpsPoB": 13.358352565487,
+                  "notes": "PoB -60 resistance penalty and high enemy placeholders are not campaign measurements; compare like-for-like export DPS only. Gear resists exclude quests/penalties. No act confirmed."
                 },
                 "progress": {
                   "completedPassiveIds": [
@@ -26593,28 +26702,31 @@
                     "17686",
                     "43575",
                     "41512",
-                    "16489",
-                    "48568",
-                    "26786",
                     "37361",
                     "40043",
-                    "54990"
+                    "54990",
+                    "41646",
+                    "48670",
+                    "49231",
+                    "14091",
+                    "23993",
+                    "42981"
                   ],
                   "completedTaskIds": [
                     "0",
                     "1"
                   ],
-                  "allocatedPassivePoints": 27,
+                  "allocatedPassivePoints": 30,
                   "ascendancyPoints": 0
                 },
                 "gear": [
                   [
                     "Weapon",
-                    "Corruption Edge · Winged Spear, 20% quality; only 1–5 added physical, no local increased physical damage or attack speed. Added fire and lightning do not work with Brutality. Seek a War Spear (level 21) or superior physical rare; compare local physical DPS."
+                    "Loath Edge War Spear: 83% local increased physical + 14% iron rune, 17% quality, no attack speed. Estimated local physical DPS ~79 (16–27 base × 1.97 × 1.17 × 1.6 APS); prior Winged Spear ~41. Keep Brutality II; prioritize speed on future comparable physical upgrade."
                   ],
                   [
                     "Off-hand",
-                    "Dunkelhalt Leather Buckler: takes 50% of damage from blocked hits. Prioritize ordinary shield/buckler without this drawback, with life/resists/block."
+                    "Armageddon Wing Ridged Buckler: 155 evasion, +7 fire / +10 lightning res, +13 stun threshold. Removed Dunkelhalt half-block-damage penalty; keep for now."
                   ],
                   [
                     "Gloves",
@@ -26630,7 +26742,7 @@
                   ],
                   [
                     "Helmet",
-                    "Torment Brow: +27 life, +9 lightning res, 18 ES; upgrade when better hybrid or life/resist piece is found."
+                    "Vengeance Halo Wrapped Greathelm: 99 armour, +48 mana, +16 fire / +12 lightning res, 3.4 regen/s; no life. Prefer life on next comparable defensive upgrade."
                   ],
                   [
                     "Rings",
@@ -26688,30 +26800,212 @@
                   ]
                 ],
                 "findings": [
-                  "Player reports rough leveling at level 22; act not confirmed.",
-                  "27 regular nodes verified, no ascendancy. Battle-hardened, Feel no Pain, Hard to Kill, Bloodletting and Heavy Weaponry are allocated. Original route differed by four connected armour/bleed nodes; preserved. Two starting attack-speed passives are not allocated.",
-                  "Damage bottleneck: weapon has no % physical or attack speed affixes, while Brutality II prevents its added elemental damage. Rapid Assault level 6 is behind Blood Hunt level 7. Sequence has 40% of base attack speed; prioritize weapon quality of damage, faster attacks and actual detonations.",
-                  "Hardcore: 463 life, 18 ES; Dunkelhalt takes half damage on blocked hits and boots have no movement speed. PoB endgame resistance/default enemy settings invalidate displayed campaign DPS, evasion and hit chance. Confirm game values.",
-                  "Mana modeled deficit ~9.8/s before utility costs, flasks and pauses. Herald of Blood reserves all 30 Spirit; do not assume Wind Dancer can also be activated.",
-                  "Bleed chance on final strike/explosion and Rake is guaranteed, so avoid spending an extra point on 9857. Existing chance route is needed for allocated bleed magnitude."
+                  "Player reports leveling improved but still not great. Level 25, act unconfirmed.",
+                  "Loath Edge is a major physical weapon upgrade; estimated ~79 vs ~41 previous local physical DPS. PoB selected Rapid Assault combined DPS rose 5.34 → 13.36 (~2.5×) under modeled conditions, not true campaign DPS or full detonation rotation.",
+                  "Armour 374 → 560, evasion 504 → 664; conventional buckler replaces Dunkelhalt. Life 463 → 472 only and ES 18 → 0. Cold resistance remains the conspicuous gear gap; boots still have no movement speed.",
+                  "30 regular nodes verified; Cruel Methods allocated (25% physical damage, 40% increased armour break). Added 41646,48670,14091,23993,42981,49231; refunded 16489,48568,26786. These three are NOT allocated; no ascendancy.",
+                  "Rapid Assault remains level 6 with Rapid Attacks I, Brutality II, Life Leech I. Current use rate actually fell 0.782 → 0.7552/s (slower weapon); complete Blurred Motion first. Keep Brutality II on strong physical spear.",
+                  "Mana regen 9.3 vs modeled 16.61/s consumption; deficit ~7.3/s before utilities/flask. Herald of Blood reserves all 30 Spirit."
                 ],
                 "nextActions": [
-                  "Upgrade the spear first: check vendors for level-21 War Spear (16–27 base physical, 1.6 APS) with local added physical and/or % physical damage; a well-rolled Winged Spear is fine. Aim for substantially more physical DPS rather than elemental affixes.",
-                  "Upgrade Rapid Assault from level 6 to 7 with the next T7 uncut skill gem. Retain Rapid Attacks I; upgrade to II if a T2 support drops. Keep Brutality II for a strong physical spear; on current mixed spear test Rage I instead of Brutality II for faster/higher hit clear, then restore Brutality when physical weapon is upgraded.",
-                  "Take 97 → 52442 → 14254 (three 3% attack-speed nodes), then 41646 → 48670 → 49231 → 5049 → 42177 (Blurred Motion). All are connected from the current tree; do not backfill redundant 9857 bleed chance.",
-                  "Replace Dunkelhalt with a normal shield/buckler with full block mitigation and defensive affixes; prioritize cold/lightning resistance, life and movement speed on boots. Verify actual in-game resists before boss/trial.",
-                  "Use Rake + Herald of Blood for packs, Rapid Assault → Explosive Spear for tougher targets; do not wait to stack five spearheads. Blood Hunt after meaningful Blood Loss, then reapply bleed. Keep physical challenge main active.",
-                  "Mana: 17.2/s modeled consumption vs 7.4/s regeneration; if sustained use drains flask, test Efficiency I instead of Life Leech I temporarily. Reassess leech after weapon upgrade; do not rush Fortifying Blood before then.",
-                  "After Blurred Motion, take 36170 → 53853 (Backup Plan), then 14340 → 26520 → 37190 → 35855 (Fortifying Blood) once physical leech is effective. Send next PoB after spear upgrade or near first trial."
-                ]
+                  "Next T7 uncut: upgrade Rapid Assault to level 7 immediately; upgrade Rapid Attacks to II when a T2 support is available. Keep Brutality II on Loath Edge.",
+                  "Complete 5049 (Attack Speed and Dexterity) → 42177 (Blurred Motion), then 97 → 52442 → 14254 (three nearby attack-speed nodes). Total +16% increased attack speed; no respec needed.",
+                  "Look for life and cold resistance on helmet, amulet, belt or rings; boots with movement speed plus resists/life. Life barely increased despite better armour/evasion; prioritize survivability before trial.",
+                  "Keep Rake + Herald of Blood for packs, Rapid Assault → Explosive Spear for tougher targets, Blood Hunt only after meaningful Blood Loss. Do not stack all five spearheads or stay in danger for full attack.",
+                  "Next 36170 → 53853 (Backup Plan). Defer re-buying refunded travel into Fortifying Blood until meaningful life leech is confirmed. Reassess with next snapshot.",
+                  "If mana feels tight, replace Life Leech I with Efficiency I as a test; if sustain is fine, keep leech. Check actual in-game elemental resists and hit chance before boss/trial."
+                ],
+                "comparison": {
+                  "previousLevel": 22,
+                  "previousSnapshot": {
+                    "character": {
+                      "label": "Crimson Mercenary",
+                      "plannedAscendancy": "Witchhunter",
+                      "ascendancy": null,
+                      "level": 22,
+                      "act": null,
+                      "status": "active",
+                      "league": "HCSSF Forbidden Rites",
+                      "stage": "Level 22 · act unconfirmed",
+                      "class": "Mercenary"
+                    },
+                    "stats": {
+                      "level": 22,
+                      "life": 463,
+                      "energyShield": 18,
+                      "armour": 374,
+                      "evasion": 504,
+                      "mana": 164,
+                      "manaRegen": 7.4,
+                      "lifeRegen": 15.1,
+                      "spirit": 30,
+                      "unreservedSpirit": 0,
+                      "str": 53,
+                      "dex": 46,
+                      "int": 7,
+                      "accuracy": 442,
+                      "blockPoB": 24,
+                      "fireResistPoB": -20,
+                      "coldResistPoB": -29,
+                      "lightningResistPoB": -33,
+                      "chaosResistPoB": 0,
+                      "estimatedGearResist": {
+                        "fire": 40,
+                        "cold": 21,
+                        "lightning": 27
+                      },
+                      "rapidAssaultLevel": 6,
+                      "rapidAssaultManaCost": 22,
+                      "rapidAssaultUseRate": 0.782,
+                      "rapidAssaultManaPerSecond": 17.204,
+                      "rapidAssaultCombinedDpsPoB": 5.3423207198725,
+                      "notes": "Default PoB resistance penalty is -60%; act unconfirmed. Gear totals before quests/penalties: 40/21/27. Enemy placeholders show level 82, armour 8063, evasion 1175; do not use exported 70% hit chance, 5% evade chance or DPS as campaign measurements. Selected main socket group is Rapid Assault; stat output is not a full detonation/bleeding rotation."
+                    },
+                    "progress": {
+                      "completedPassiveIds": [
+                        "59779",
+                        "11311",
+                        "38057",
+                        "34061",
+                        "56910",
+                        "14926",
+                        "50609",
+                        "47150",
+                        "44836",
+                        "11916",
+                        "28370",
+                        "7628",
+                        "55231",
+                        "38779",
+                        "44605",
+                        "59881",
+                        "28556",
+                        "53996",
+                        "17686",
+                        "43575",
+                        "41512",
+                        "16489",
+                        "48568",
+                        "26786",
+                        "37361",
+                        "40043",
+                        "54990"
+                      ],
+                      "completedTaskIds": [
+                        "0",
+                        "1"
+                      ],
+                      "allocatedPassivePoints": 27,
+                      "ascendancyPoints": 0
+                    },
+                    "gear": [
+                      [
+                        "Weapon",
+                        "Corruption Edge · Winged Spear, 20% quality; only 1–5 added physical, no local increased physical damage or attack speed. Added fire and lightning do not work with Brutality. Seek a War Spear (level 21) or superior physical rare; compare local physical DPS."
+                      ],
+                      [
+                        "Off-hand",
+                        "Dunkelhalt Leather Buckler: takes 50% of damage from blocked hits. Prioritize ordinary shield/buckler without this drawback, with life/resists/block."
+                      ],
+                      [
+                        "Gloves",
+                        "Northpaw: 4–9 added physical to attacks and useful early evasion. Keep until life/resist upgrade or better damage gloves."
+                      ],
+                      [
+                        "Body",
+                        "Torment Pelt: 108 armour, 95 evasion, +20 life, 3 life regen/s; good base but no resist rolls."
+                      ],
+                      [
+                        "Boots",
+                        "Grim Dash: 54 armour, 46 evasion, +11 lightning res, 3.5 regen/s; no movement speed. Seek 10–20%+ movement speed with life/resists."
+                      ],
+                      [
+                        "Helmet",
+                        "Torment Brow: +27 life, +9 lightning res, 18 ES; upgrade when better hybrid or life/resist piece is found."
+                      ],
+                      [
+                        "Rings",
+                        "Ruby ring +30 fire res and added physical; Sapphire ring +21 cold, +7 lightning, +10 life. Good slots for additional cold/lightning res."
+                      ],
+                      [
+                        "Amulet / belt",
+                        "Amulet regen and mana regen, no life/resists; belt +10 fire res and flask recovery. Seek maximum life and missing resistances."
+                      ],
+                      [
+                        "Flasks / charm",
+                        "Greater life flask recovery rate and reduced charges used; mana flask gain charges and partial instant recovery; cold-hit charm. Upgrade bases as available."
+                      ]
+                    ],
+                    "skills": [
+                      [
+                        "Spear Throw",
+                        1,
+                        "—"
+                      ],
+                      [
+                        "Parry",
+                        1,
+                        "—"
+                      ],
+                      [
+                        "Herald of Blood",
+                        6,
+                        "Magnified Area I"
+                      ],
+                      [
+                        "Rake",
+                        6,
+                        "Brutality I + Rapid Attacks I"
+                      ],
+                      [
+                        "Rapid Assault",
+                        6,
+                        "Rapid Attacks I + Brutality II + Life Leech I"
+                      ],
+                      [
+                        "Disengage",
+                        6,
+                        "—"
+                      ],
+                      [
+                        "Blood Hunt",
+                        7,
+                        "Brutality II + Execute I"
+                      ],
+                      [
+                        "Explosive Spear",
+                        6,
+                        "Magnified Area I"
+                      ]
+                    ],
+                    "findings": [
+                      "Player reports rough leveling at level 22; act not confirmed.",
+                      "27 regular nodes verified, no ascendancy. Battle-hardened, Feel no Pain, Hard to Kill, Bloodletting and Heavy Weaponry are allocated. Original route differed by four connected armour/bleed nodes; preserved. Two starting attack-speed passives are not allocated.",
+                      "Damage bottleneck: weapon has no % physical or attack speed affixes, while Brutality II prevents its added elemental damage. Rapid Assault level 6 is behind Blood Hunt level 7. Sequence has 40% of base attack speed; prioritize weapon quality of damage, faster attacks and actual detonations.",
+                      "Hardcore: 463 life, 18 ES; Dunkelhalt takes half damage on blocked hits and boots have no movement speed. PoB endgame resistance/default enemy settings invalidate displayed campaign DPS, evasion and hit chance. Confirm game values.",
+                      "Mana modeled deficit ~9.8/s before utility costs, flasks and pauses. Herald of Blood reserves all 30 Spirit; do not assume Wind Dancer can also be activated.",
+                      "Bleed chance on final strike/explosion and Rake is guaranteed, so avoid spending an extra point on 9857. Existing chance route is needed for allocated bleed magnitude."
+                    ],
+                    "nextActions": [
+                      "Upgrade the spear first: check vendors for level-21 War Spear (16–27 base physical, 1.6 APS) with local added physical and/or % physical damage; a well-rolled Winged Spear is fine. Aim for substantially more physical DPS rather than elemental affixes.",
+                      "Upgrade Rapid Assault from level 6 to 7 with the next T7 uncut skill gem. Retain Rapid Attacks I; upgrade to II if a T2 support drops. Keep Brutality II for a strong physical spear; on current mixed spear test Rage I instead of Brutality II for faster/higher hit clear, then restore Brutality when physical weapon is upgraded.",
+                      "Take 97 → 52442 → 14254 (three 3% attack-speed nodes), then 41646 → 48670 → 49231 → 5049 → 42177 (Blurred Motion). All are connected from the current tree; do not backfill redundant 9857 bleed chance.",
+                      "Replace Dunkelhalt with a normal shield/buckler with full block mitigation and defensive affixes; prioritize cold/lightning resistance, life and movement speed on boots. Verify actual in-game resists before boss/trial.",
+                      "Use Rake + Herald of Blood for packs, Rapid Assault → Explosive Spear for tougher targets; do not wait to stack five spearheads. Blood Hunt after meaningful Blood Loss, then reapply bleed. Keep physical challenge main active.",
+                      "Mana: 17.2/s modeled consumption vs 7.4/s regeneration; if sustained use drains flask, test Efficiency I instead of Life Leech I temporarily. Reassess leech after weapon upgrade; do not rush Fortifying Blood before then.",
+                      "After Blurred Motion, take 36170 → 53853 (Backup Plan), then 14340 → 26520 → 37190 → 35855 (Fortifying Blood) once physical leech is effective. Send next PoB after spear upgrade or near first trial."
+                    ]
+                  },
+                  "summary": "Level 25: physical spear, conventional non-Dunkelhalt buckler, helm, Cruel Methods; 6 added and 3 refunded regular nodes."
+                }
               },
-              "summary": "Level 25: physical spear, conventional non-Dunkelhalt buckler, helm, Cruel Methods; 6 added and 3 refunded regular nodes."
+              "summary": "Act 3 level 30: +7 regular points, +2 ascendancy points, Pitiless Killer, new spear/gloves and runes."
             }
           },
-          "summary": "Act 3 level 30: +7 regular points, +2 ascendancy points, Pitiless Killer, new spear/gloves and runes."
+          "summary": "Level 33 Act 3; new helmet and life flask, Aggravation via jewel socket, seven added and four refunded regular nodes."
         }
       },
-      "summary": "Level 33 Act 3; new helmet and life flask, Aggravation via jewel socket, seven added and four refunded regular nodes."
+      "summary": "Level 37; +6 regular passives, new boots/belt; same weapon, no dedicated bleed support."
     }
   }
 }
