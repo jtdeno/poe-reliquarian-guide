@@ -27016,11 +27016,11 @@
       "class": "Sorceress",
       "plannedAscendancy": "Stormweaver",
       "ascendancy": null,
-      "level": 19,
+      "level": 23,
       "act": 2,
       "status": "active",
       "league": "HCSSF Forbidden Rites",
-      "stage": "Act 2 entry · level 19"
+      "stage": "Level 23 · last confirmed Act 2"
     },
     "source": {
       "treeVersion": "0_5",
@@ -27035,9 +27035,11 @@
         "https://poe2db.tw/us/Spirit_Gems"
       ],
       "pobCommit": "601768bd105869618c3d6581b883e5d7aeec91b2",
-      "kind": "Reviewed active PoB 0_5 and player-reported Act 2",
-      "snapshotLevel": 19,
-      "reviewedAt": "2026-12-02"
+      "kind": "Reviewed active PoB 0_5 export; last confirmed act 2 from prior player report",
+      "snapshotLevel": 23,
+      "reviewedAt": "2026-12-02",
+      "file": "CalderaStormweaver(1).xml",
+      "previousFile": "CalderaStormweaver.xml"
     },
     "progress": {
       "completedPassiveIds": [
@@ -27045,39 +27047,35 @@
         "2254",
         "517",
         "33254",
+        "19125",
         "51184",
         "41965",
-        "55104",
+        "116",
         "3823",
         "14666",
+        "57710",
         "36302",
         "22821",
         "18845",
         "9642",
         "4739",
-        "57710",
-        "47307",
+        "55104",
         "53975",
+        "48030",
         "39037",
-        "1755",
+        "41372",
+        "47307",
+        "29502",
+        "62436",
+        "3215",
         "22314",
-        "19125",
-        "29502"
+        "6715",
+        "1755"
       ],
       "completedTaskIds": [],
-      "allocatedPassivePoints": 22,
+      "allocatedPassivePoints": 28,
       "ascendancyPoints": 0,
       "nextRoute": [
-        {
-          "id": "4748",
-          "name": "Energy Shield Delay",
-          "connectedFrom": "2254"
-        },
-        {
-          "id": "17973",
-          "name": "Rapid Recharge",
-          "connectedFrom": "4748"
-        },
         {
           "id": "13769",
           "name": "Mana Regeneration",
@@ -27102,6 +27100,16 @@
           "id": "16790",
           "name": "Efficient Casting",
           "connectedFrom": "2732"
+        },
+        {
+          "id": "4748",
+          "name": "Energy Shield Delay",
+          "connectedFrom": "2254"
+        },
+        {
+          "id": "17973",
+          "name": "Rapid Recharge",
+          "connectedFrom": "4748"
         },
         {
           "id": "47177",
@@ -27138,67 +27146,73 @@
       }
     },
     "stats": {
-      "life": 401,
-      "energyShield": 145,
-      "mana": 288,
-      "manaRegen": 11.5,
+      "life": 449,
+      "energyShield": 410,
+      "mana": 227,
+      "manaRegen": 11.3,
       "armour": 123,
       "spirit": 30,
       "unreservedSpirit": 0,
       "str": 35,
       "dex": 7,
-      "int": 58,
-      "fireResistPoB": 1,
+      "int": 55,
+      "fireResistPoB": -2,
       "coldResistPoB": -7,
-      "lightningResistPoB": -57,
+      "lightningResistPoB": -10,
       "chaosResistPoB": 0,
       "estimatedCampaignResist": {
-        "fire": 61,
+        "fire": 58,
         "cold": 53,
-        "lightning": 3
+        "lightning": 50
       },
       "movementSpeedMod": 0.96,
-      "volcanoLevel": 6,
-      "volcanoEffectiveLevel": 7,
-      "exportedDps": 103.40124,
-      "notes": "Enemy level 82 placeholders; assumed +60 elemental penalty correction; confirm in game. DPS not full Volcano cycle."
+      "volcanoLevel": 7,
+      "volcanoEffectiveLevel": 9,
+      "exportedDps": 166.115205,
+      "notes": "Enemy level 82 placeholders; +60 elemental penalty correction assumed, confirm in game. DPS not full Volcano cycle. Strength exactly meets current requirement.",
+      "lifeRegen": 9.7,
+      "castRate": 1.6375,
+      "manaCost": 26,
+      "manaPerSecondCost": 22,
+      "critChance": 8
     },
     "findings": [
-      "Level 19, entered Act 2 per player. 22 allocated regular nodes verified in matching PoB data.",
-      "546 combined life/ES; lightning resistance critical; estimated 3% before campaign penalty assumptions, confirm in game.",
-      "Focus excellent: 72% applicable increased damage and +1 spell skills.",
-      "No respec necessary now. Potent Incantation costs 5% cast speed; reconsider only if channel comfort remains poor.",
-      "Fire Attunement supports spells since 0.5.1; retain and test Rapid Casting I instead of Burgeon I."
+      "Level 23; last confirmed act 2, no new act or trial confirmation.",
+      "Combined life/ES 546 → 859 (+57%); ES 145 → 410. Estimated lightning res 3 → 50. Movement speed still lacking.",
+      "Six new connected passives: 48030,62436,3215,41372,6715,116. No refunds; Melding reduces max mana by 10%.",
+      "Mana 288 → 227; regen 11.5 → 11.3; Volcano channel cost 22/s. Prioritize Open Mind and Efficient Casting.",
+      "Volcano effective level 9, third support Rapid Casting I equipped; Frost Bomb Potent Exposure equipped. No need to assume a particular jeweller was consumed.",
+      "New +1 fire wand and rune upgrades; PoB damage metric +61%, not full cycle DPS."
     ],
     "skills": [
       [
         "Volcano",
-        6,
-        "Burgeon I + Fire Attunement"
+        7,
+        "Burgeon I + Fire Attunement + Rapid Casting I"
       ],
       [
         "Frost Bomb",
-        5,
-        "—"
+        6,
+        "Potent Exposure"
       ],
       [
         "Flame Wall",
-        5,
+        6,
         "Fortress I"
       ],
       [
         "Spark",
-        5,
+        6,
         "Lightning Attunement + Controlled Destruction"
       ],
       [
         "Shockwave Totem",
-        5,
+        6,
         "—"
       ],
       [
         "Orb of Storms",
-        5,
+        6,
         "—"
       ],
       [
@@ -27207,19 +27221,19 @@
         "—"
       ],
       [
-        "Chaos Bolt",
-        4,
+        "Power Siphon",
+        6,
         "weapon granted"
       ]
     ],
     "gear": [
       [
         "Focus",
-        "Rift Song: 30% spell damage, 42% fire damage, +1 all spell levels, 12 mana. Keep."
+        "Rift Song: 22 ES, 20% quality, Lesser Storm Rune +10 lightning resistance, bonded life/mana, 30% spell damage, 42% fire damage, +1 all spell levels."
       ],
       [
         "Wand",
-        "Gale Gnarl: 55% spell damage, 32% spell crit, 24 mana, 6 Int; chaos level irrelevant to Volcano."
+        "Scholar's Siphoning Wand of Coals: 53% spell damage, +1 fire spell skills. Keep."
       ],
       [
         "Swap",
@@ -27227,19 +27241,19 @@
       ],
       [
         "Gloves",
-        "Normal Stocky Mitts, 15 armour. Replace immediately."
+        "Rune Clutches: 46 ES, 28 explicit life, 7 fire and 10 lightning resistance, 20% quality, bonded rune."
       ],
       [
         "Boots",
-        "Maelstrom Stride: 24 armour, 12 ES, 25 life, 7 Int, 9 fire res; no movement speed."
+        "Maelstrom Stride unchanged: no movement speed; urgent upgrade."
       ],
       [
         "Body",
-        "Blessed Pelt Mantle: 73 armour, 31 ES, 10 fire res. Upgrade."
+        "Blessed Pelt Mantle: 88 armour, 37 ES, 20% quality, 10 fire res."
       ],
       [
         "Helmet",
-        "Dread Star: 31 ES, 15 cold res, 10 Int, 3.9 life regen."
+        "Dread Star: 37 ES, 20% quality, 15 cold res, 3.9 life regen."
       ],
       [
         "Amulet",
@@ -27247,20 +27261,19 @@
       ],
       [
         "Rings / belt",
-        "Fire and cold res, life and mana; prioritize lightning resistance."
+        "New Topaz ring: 27 lightning resistance, 5.8 life regen; Ruby and belt unchanged."
       ],
       [
         "Flasks / charm",
-        "Grand life flask; Greater mana flask 21% instant recovery; Sapphire charm. Consider Topaz charm for lightning threats."
+        "Grand life flask; Greater mana flask unchanged; Sapphire charm. Upgrade mana flask."
       ]
     ],
     "nextActions": [
-      "Replace normal gloves; prioritize lightning resistance and movement speed boots.",
-      "Keep Rift Song focus. Upgrade body armour and life/ES pool.",
-      "Test Volcano + Fire Attunement + Rapid Casting I versus current Burgeon I.",
-      "Add Potent Exposure to Frost Bomb when available; first lesser jeweller on Volcano.",
-      "Next 12 points: Rapid Recharge → Open Mind → Efficient Casting → Echoing Flames; exact IDs below.",
-      "Test Hoghunt swap only when safe. First trial after resistance and movement improvements."
+      "Movement speed boots first; upgrade mana flask.",
+      "Open Mind → Efficient Casting → Rapid Recharge → Echoing Flames (12 exact connected nodes).",
+      "Keep current Volcano links; consider Fire Penetration I instead of Burgeon if available and short channels dominate. Test mana and actual damage.",
+      "Cut Elemental Weakness if available and requirements met; use on bosses only initially.",
+      "Keep Strength sufficient for next Volcano gem tier. Confirm resistances in game; first trial when comfortable."
     ],
     "plan": {
       "mainSkill": "Volcano",
@@ -28905,6 +28918,229 @@
         "T9 optional Fireball",
         "Upgrade Volcano first every tier"
       ]
-    }
+    },
+    "comparisonHistory": [
+      {
+        "character": {
+          "label": "Caldera Stormweaver",
+          "class": "Sorceress",
+          "plannedAscendancy": "Stormweaver",
+          "ascendancy": null,
+          "level": 19,
+          "act": 2,
+          "status": "active",
+          "league": "HCSSF Forbidden Rites",
+          "stage": "Act 2 entry · level 19"
+        },
+        "stats": {
+          "life": 401,
+          "energyShield": 145,
+          "mana": 288,
+          "manaRegen": 11.5,
+          "armour": 123,
+          "spirit": 30,
+          "unreservedSpirit": 0,
+          "str": 35,
+          "dex": 7,
+          "int": 58,
+          "fireResistPoB": 1,
+          "coldResistPoB": -7,
+          "lightningResistPoB": -57,
+          "chaosResistPoB": 0,
+          "estimatedCampaignResist": {
+            "fire": 61,
+            "cold": 53,
+            "lightning": 3
+          },
+          "movementSpeedMod": 0.96,
+          "volcanoLevel": 6,
+          "volcanoEffectiveLevel": 7,
+          "exportedDps": 103.40124,
+          "notes": "Enemy level 82 placeholders; assumed +60 elemental penalty correction; confirm in game. DPS not full Volcano cycle."
+        },
+        "progress": {
+          "completedPassiveIds": [
+            "11672",
+            "2254",
+            "517",
+            "33254",
+            "51184",
+            "41965",
+            "55104",
+            "3823",
+            "14666",
+            "36302",
+            "22821",
+            "18845",
+            "9642",
+            "4739",
+            "57710",
+            "47307",
+            "53975",
+            "39037",
+            "1755",
+            "22314",
+            "19125",
+            "29502"
+          ],
+          "completedTaskIds": [],
+          "allocatedPassivePoints": 22,
+          "ascendancyPoints": 0,
+          "nextRoute": [
+            {
+              "id": "4748",
+              "name": "Energy Shield Delay",
+              "connectedFrom": "2254"
+            },
+            {
+              "id": "17973",
+              "name": "Rapid Recharge",
+              "connectedFrom": "4748"
+            },
+            {
+              "id": "13769",
+              "name": "Mana Regeneration",
+              "connectedFrom": "2254"
+            },
+            {
+              "id": "59636",
+              "name": "Open Mind",
+              "connectedFrom": "13769"
+            },
+            {
+              "id": "65393",
+              "name": "Mana Cost Efficiency",
+              "connectedFrom": "11672"
+            },
+            {
+              "id": "2732",
+              "name": "Mana Cost Efficiency",
+              "connectedFrom": "65393"
+            },
+            {
+              "id": "16790",
+              "name": "Efficient Casting",
+              "connectedFrom": "2732"
+            },
+            {
+              "id": "47177",
+              "name": "Attribute",
+              "connectedFrom": "11672"
+            },
+            {
+              "id": "8569",
+              "name": "Attribute",
+              "connectedFrom": "47177"
+            },
+            {
+              "id": "55507",
+              "name": "Elemental Damage",
+              "connectedFrom": "8569"
+            },
+            {
+              "id": "22359",
+              "name": "Elemental Damage",
+              "connectedFrom": "55507"
+            },
+            {
+              "id": "60692",
+              "name": "Echoing Flames",
+              "connectedFrom": "22359"
+            }
+          ],
+          "attributeOverrides": {
+            "strength": [
+              "11672",
+              "57710",
+              "39037"
+            ]
+          }
+        },
+        "gear": [
+          [
+            "Focus",
+            "Rift Song: 30% spell damage, 42% fire damage, +1 all spell levels, 12 mana. Keep."
+          ],
+          [
+            "Wand",
+            "Gale Gnarl: 55% spell damage, 32% spell crit, 24 mana, 6 Int; chaos level irrelevant to Volcano."
+          ],
+          [
+            "Swap",
+            "Hoghunt Felled Greatclub; experimental Shockwave Totem."
+          ],
+          [
+            "Gloves",
+            "Normal Stocky Mitts, 15 armour. Replace immediately."
+          ],
+          [
+            "Boots",
+            "Maelstrom Stride: 24 armour, 12 ES, 25 life, 7 Int, 9 fire res; no movement speed."
+          ],
+          [
+            "Body",
+            "Blessed Pelt Mantle: 73 armour, 31 ES, 10 fire res. Upgrade."
+          ],
+          [
+            "Helmet",
+            "Dread Star: 31 ES, 15 cold res, 10 Int, 3.9 life regen."
+          ],
+          [
+            "Amulet",
+            "Entropy Rosary: 13 Str, 9% cast speed, 7 cold res."
+          ],
+          [
+            "Rings / belt",
+            "Fire and cold res, life and mana; prioritize lightning resistance."
+          ],
+          [
+            "Flasks / charm",
+            "Grand life flask; Greater mana flask 21% instant recovery; Sapphire charm. Consider Topaz charm for lightning threats."
+          ]
+        ],
+        "skills": [
+          [
+            "Volcano",
+            6,
+            "Burgeon I + Fire Attunement"
+          ],
+          [
+            "Frost Bomb",
+            5,
+            "—"
+          ],
+          [
+            "Flame Wall",
+            5,
+            "Fortress I"
+          ],
+          [
+            "Spark",
+            5,
+            "Lightning Attunement + Controlled Destruction"
+          ],
+          [
+            "Shockwave Totem",
+            5,
+            "—"
+          ],
+          [
+            "Orb of Storms",
+            5,
+            "—"
+          ],
+          [
+            "Arctic Armour",
+            4,
+            "—"
+          ],
+          [
+            "Chaos Bolt",
+            4,
+            "weapon granted"
+          ]
+        ]
+      }
+    ]
   }
 }
