@@ -96,6 +96,7 @@
 #coldCrossbowApp .cold-extra{margin-top:16px}
 #coldCrossbowApp details+details{margin-top:10px}
 #coldCrossbowApp summary{cursor:pointer;font-weight:700}
+#coldCrossbowApp .cold-allocated{color:var(--good);font-weight:700}
 #coldCrossbowApp details .tablewrap{margin-top:10px}
 #coldCrossbowApp .cold-gem-link{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
 #coldCrossbowApp .cold-gem-link span{border:1px solid #536978;border-radius:8px;padding:5px 8px;background:#1a2731}
@@ -149,7 +150,7 @@
     </article>
     <article class="card col6"><h3>Why this works in 1.0</h3><p>Ammo reloads in the background while you use another ammo skill. One freeze can be consumed once on normal or magic monsters, twice on rares and three times on uniques. One with Winter adds one to each. A freeze can still expire before you use all the consumes. Fragmentation also lost its old unique-enemy explosion multiplier in 1.0.</p></article>
     <article class="card col6"><h3>Hardcore priorities</h3><p>Keep moving between shots. Take one safe shatter when a boss opening is short. Prioritize movement boots, life, relevant resistances and good flask recovery. Expect to fight mobile or hard-to-freeze targets with your baseline shots between freezes.</p></article>
-    <article class="card col12"><h3>First session</h3><p>Equip the first crossbow you can find or buy. Cut Permafrost and Fragmentation with the first two Tier 1 gems. Check the vendor on level-ups for a higher physical base, movement boots and resistance gear.</p></article>
+    <article class="card col12" id="coldPriorities"><h3>First session</h3><p>Equip the first crossbow you can find or buy. Cut Permafrost and Fragmentation with the first two Tier 1 gems. Check the vendor on level-ups for a higher physical base, movement boots and resistance gear.</p></article>
   </div>
 </section>
 <section class="cold-page" id="cold-character">
@@ -169,7 +170,7 @@
 <section class="cold-page" id="cold-passives">
   <h2>Passive Tree</h2>
   <p>Follow the numbered route in order. Act headings are pacing targets. Continue from your actual point count as you earn levels and quest rewards. Allocate Strength or Dexterity for the next crossbow and gem requirements. Take Intelligence only as needed for a utility gem.</p>
-  <p>The IDs and connections come from the <a href="https://github.com/grindinggear/poe2-skilltree-export/tree/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18">official 1.0 tree export</a>. Names and effects reflect the <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/77f9432d658a4fbe1528904b34113aa6a108901a/src/TreeData/1_0/tree.lua">Duelist variants in Path of Building’s 1.0 tree</a>. Shared nodes list their tree ID and their Duelist variant ID when available. All rows are planned.</p>
+  <p>The IDs and connections come from the <a href="https://github.com/grindinggear/poe2-skilltree-export/tree/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18">official 1.0 tree export</a>. Names and effects reflect the <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/77f9432d658a4fbe1528904b34113aa6a108901a/src/TreeData/1_0/tree.lua">Duelist variants in Path of Building’s 1.0 tree</a>. Shared nodes list their tree ID and their Duelist variant ID when available. Checkmarks show allocations verified in your latest PoB. Completed sections collapse automatically and can be opened again.</p>
   <div id="coldPassiveRoute"></div>
 </section>
 <section class="cold-page" id="cold-gems">
@@ -1187,34 +1188,48 @@ renderPlan(embeddedPlan,true);
   });
   showHashPage();
 
-  let point = 0;
   const passives = document.getElementById('coldPassiveRoute');
-  for (const milestone of plan.passiveMilestones) {
-    const details = node('details', '', 'card');
-    details.open = point === 0;
-    details.append(node('summary', milestone.stage + ' · Points ' + (point + 1) + '–' + (point + milestone.nodes.length)));
-    const wrap = node('div', '', 'tablewrap');
-    const table = node('table');
-    const headings = table.createTHead().insertRow();
-    for (const label of ['Point', 'Passive', 'Tree ID', 'Effect']) {
-      const th = node('th', label);
-      th.scope = 'col';
-      headings.append(th);
+  function renderPassives(allocated = []) {
+    const confirmed = new Set(allocated.map(String));
+    let point = 0;
+    let openedFirstIncomplete = false;
+    passives.replaceChildren();
+    for (const milestone of plan.passiveMilestones) {
+      const details = node('details', '', 'card');
+      const completeCount = milestone.nodes.filter(([id]) => confirmed.has(id)).length;
+      const isComplete = completeCount === milestone.nodes.length;
+      details.open = !isComplete && !openedFirstIncomplete;
+      if (details.open) openedFirstIncomplete = true;
+      const progress = isComplete ? 'Complete' : completeCount + '/' + milestone.nodes.length + ' verified';
+      const range = (point + 1) + '–' + (point + milestone.nodes.length);
+      details.append(node('summary', milestone.stage + ' · Points ' + range + ' · ' + progress));
+      const wrap = node('div', '', 'tablewrap');
+      const table = node('table');
+      const headings = table.createTHead().insertRow();
+      for (const label of ['Point', 'Passive', 'Tree ID', 'Effect', 'Status']) {
+        const th = node('th', label);
+        th.scope = 'col';
+        headings.append(th);
+      }
+      const body = table.createTBody();
+      for (const [id, name, effects, notable, variantId] of milestone.nodes) {
+        const row = body.insertRow();
+        row.insertCell().textContent = ++point;
+        row.insertCell().append(node(notable ? 'strong' : 'span', name));
+        const idCell = row.insertCell();
+        idCell.textContent = id;
+        if (variantId) idCell.append(node('div', 'Duelist variant ' + variantId, 'muted'));
+        row.insertCell().textContent = effects.join(' · ');
+        const status = row.insertCell();
+        if (confirmed.has(id)) status.append(node('span', '✓ Allocated', 'cold-allocated'));
+        else status.append(node('span', 'Planned', 'muted'));
+      }
+      wrap.append(table);
+      details.append(wrap);
+      passives.append(details);
     }
-    const body = table.createTBody();
-    for (const [id, name, effects, notable, variantId] of milestone.nodes) {
-      const row = body.insertRow();
-      row.insertCell().textContent = ++point;
-      row.insertCell().append(node(notable ? 'strong' : 'span', name));
-      const idCell = row.insertCell();
-      idCell.textContent = id;
-      if (variantId) idCell.append(node('div', 'Duelist variant ' + variantId, 'muted'));
-      row.insertCell().textContent = effects.join(' · ');
-    }
-    wrap.append(table);
-    details.append(wrap);
-    passives.append(details);
   }
+  renderPassives();
 
   const gems = document.getElementById('coldGemLinks');
   for (const [role, skill, stage, supports, advice] of plan.gemLinks) {
@@ -1252,6 +1267,13 @@ renderPlan(embeddedPlan,true);
   notes.addEventListener('input', save);
   for (const task of tasks) task.addEventListener('change', save);
 
+  function appendList(section, heading, items, tag = 'ul') {
+    if (!items?.length) return;
+    const list = node(tag);
+    for (const item of items) list.append(node('li', item));
+    section.append(node('h3', heading), list);
+  }
+
   async function loadCharacter() {
     const response = await fetch('/character-progress.json', {cache: 'no-store'});
     if (!response.ok) return;
@@ -1259,16 +1281,34 @@ renderPlan(embeddedPlan,true);
     if (entry?.format !== 'cold-crossbow-character-progress-v1' || entry.character?.status === 'planned') return;
     const character = entry.character;
     if (!character) return;
-    const details = [character.label, character.level != null && 'Level ' + character.level, character.act != null && 'Act ' + character.act, character.status].filter(Boolean);
+    renderPassives(entry.progress?.completedPassiveIds ?? []);
+    const details = [
+      'Level ' + character.level + ' ' + character.class,
+      character.act != null ? 'Act ' + character.act : '',
+      character.ascendancy || 'Unascended',
+      'PoB checkpoint'
+    ].filter(Boolean);
     document.getElementById('coldCharacterStatus').textContent = details.join(' · ');
     const stats = document.getElementById('coldCharacterStats');
+    const statGrid = node('div', '', 'stat-grid');
     for (const [key, value] of Object.entries(entry.stats || {})) {
-      if (value != null && (typeof value === 'number' || typeof value === 'string')) {
-        stats.append(node('p', key + ' · ' + value));
-      }
+      if (value == null) continue;
+      const stat = node('div');
+      stat.append(node('small', key, 'muted'), node('b', String(value)));
+      statGrid.append(stat);
     }
+    const priorities = document.getElementById('coldPriorities');
+    priorities.replaceChildren();
+    appendList(priorities, 'Next priorities', entry.nextActions, 'ol');
+    stats.append(statGrid);
+    appendList(stats, 'Checkpoint findings', entry.findings);
+    appendList(stats, 'Current skills', entry.skills?.map(([name, level, links]) =>
+      name + ' · Level ' + level + (links ? ' · ' + links : '')));
+    appendList(stats, 'Gear', entry.gear?.map(([slot, advice]) => slot + ' · ' + advice));
+    appendList(stats, 'Next priorities', entry.nextActions, 'ol');
   }
   loadCharacter().catch(() => {});
+
 })();
 </script>
 
