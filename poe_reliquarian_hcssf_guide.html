@@ -114,7 +114,7 @@
     <button type="button" data-era="poe1" aria-controls="builds-poe1" aria-pressed="false">PoE 1</button>
   </nav>
   <div class="game-build-group" id="builds-poe2-release" data-build-era="poe2-release" role="group" aria-label="PoE 2 1.0 builds">
-    <button type="button" class="selected" data-build="coldCrossbow" aria-pressed="true">Cold Crossbow Master at Arms</button>
+    <button type="button" class="selected archive" data-build="coldCrossbow" aria-pressed="true">† Cold Crossbow Master at Arms · Archive</button>
   </div>
   <div class="game-build-group" id="builds-poe2-early" data-build-era="poe2-early" role="group" aria-label="PoE 2 Early Access builds" hidden><button type="button" data-build="crimson" aria-pressed="false">⚔ Crimson Mercenary</button><button type="button" data-build="caldera" aria-pressed="false">Caldera Stormweaver</button><button type="button" class="archive" data-build="gravekeeper" aria-pressed="false">† Gravekeeper Chronomancer · Archive</button><button type="button" class="archive" data-build="thunderweaver" aria-pressed="false">† Thunderweaver Invoker · Archive</button><button type="button" data-build="ossuary" aria-pressed="false">☠ The Ossuary Lich · Level 31</button><button type="button" data-build="stormforged" aria-pressed="false">⚡ Stormforged Smith · New</button><button type="button" class="archive" data-build="wyvern" aria-pressed="false">† Iron Wyvern Titan · Archive</button></div>
   <div class="game-build-group" id="builds-poe1" data-build-era="poe1" role="group" aria-label="PoE 1 builds" hidden><button type="button" aria-pressed="false" data-build="staticStrike">⚡ Reliquarian Static Strike · Current</button><button type="button" class="archive" aria-pressed="false" data-build="stormbound">† Stormbound Elementalist · Archive</button><button type="button" aria-pressed="false" data-build="hierophant">⚡ Storm Burst Hierophant · Previous plan</button><button type="button" aria-pressed="false" data-build="slayer">⚔ Cyclone Shockwave Slayer · Previous plan</button><button type="button" class="archive" aria-pressed="false" data-build="warden">⚡ Storm Rain Warden · Archive</button><button type="button" class="archive" aria-pressed="false" data-build="reliquarian">† Reliquarian Mines · Archive</button><span class="death">Stormbound died at 82 · Warden died at 60 · Reliquarian died at 71</span></div>
@@ -150,11 +150,11 @@
     </article>
     <article class="card col6"><h3>Why this works in 1.0</h3><p>Ammo reloads in the background while you use another ammo skill. One freeze can be consumed once on normal or magic monsters, twice on rares and three times on uniques. One with Winter adds one to each. A freeze can still expire before you use all the consumes. Fragmentation also lost its old unique-enemy explosion multiplier in 1.0.</p></article>
     <article class="card col6"><h3>Hardcore priorities</h3><p>Keep moving between shots. Take one safe shatter when a boss opening is short. Prioritize movement boots, life, relevant resistances and good flask recovery. Expect to fight mobile or hard-to-freeze targets with your baseline shots between freezes.</p></article>
-    <article class="card col12" id="coldPriorities"><h3>First session</h3><p>Equip the first crossbow you can find or buy. Cut Permafrost and Fragmentation with the first two Tier 1 gems. Check the vendor on level-ups for a higher physical base, movement boots and resistance gear.</p></article>
+    <article class="card col12" id="coldPriorities"><h3>Archived at level 65</h3><p>Hardcore death to the Beast’s beams in Act 6. The last verified PoB is level 63.</p></article>
   </div>
 </section>
 <section class="cold-page" id="cold-character">
-  <article class="card"><h2>My Character</h2><p id="coldCharacterStatus">Build planned. Character progress is unverified until reviewed from a current PoB or an in-game report.</p><div id="coldCharacterStats"></div></article>
+  <article class="card"><h2>My Character</h2><p id="coldCharacterStatus">Archived at level 65 · Last verified PoB at level 63</p><div id="coldCharacterStats"></div></article>
 </section>
 <section class="cold-page" id="cold-campaign">
   <h2>Six-act campaign</h2>
@@ -1296,7 +1296,11 @@ renderPlan(embeddedPlan,true);
       character.ascendancy || 'Unascended',
       'PoB checkpoint'
     ].filter(Boolean);
-    document.getElementById('coldCharacterStatus').textContent = details.join(' · ');
+    const archived = character.status === 'deceased';
+    const archiveHeading = 'Archived at level ' + character.deathLevel;
+    document.getElementById('coldCharacterStatus').textContent = archived
+      ? archiveHeading + ' · Last verified PoB at level ' + character.level
+      : details.join(' · ');
     const stats = document.getElementById('coldCharacterStats');
     const statGrid = node('div', '', 'stat-grid');
     for (const [key, value] of Object.entries(entry.stats || {})) {
@@ -1307,12 +1311,18 @@ renderPlan(embeddedPlan,true);
     }
     const priorities = document.getElementById('coldPriorities');
     priorities.replaceChildren();
-    appendList(priorities, 'Next priorities', entry.nextActions, 'ol');
+    if (archived) {
+      const reason = entry.archive?.reason + '.';
+      priorities.append(node('h3', archiveHeading), node('p', reason + ' The last verified PoB is level ' + character.level + '.'));
+      stats.append(node('p', reason));
+    } else {
+      appendList(priorities, 'Next priorities', entry.nextActions, 'ol');
+    }
     stats.append(statGrid);
     appendList(stats, 'Checkpoint findings', entry.findings);
-    appendList(stats, 'Current skills', entry.skills?.map(([name, level, links]) =>
+    appendList(stats, archived ? 'Skills in last PoB' : 'Current skills', entry.skills?.map(([name, level, links]) =>
       name + ' · Level ' + level + (links ? ' · ' + links : '')));
-    appendList(stats, 'Gear', entry.gear?.map(([slot, advice]) => slot + ' · ' + advice));
+    appendList(stats, archived ? 'Gear in last PoB' : 'Gear', entry.gear?.map(([slot, advice]) => slot + ' · ' + advice));
     appendList(stats, 'Next priorities', entry.nextActions, 'ol');
   }
   loadCharacter().catch(() => {});
