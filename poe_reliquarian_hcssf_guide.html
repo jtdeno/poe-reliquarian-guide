@@ -109,8 +109,21 @@
 #chargedSlashKnightApp .nav button.active{box-shadow:inset 3px 0 #d6aa5c}
 #chargedSlashKnightApp .release-feature{background:linear-gradient(125deg,#393022,#1b222a);border-color:#876f47}
 #chargedSlashKnightApp .release-extra{margin-top:16px}
-#chargedSlashKnightApp .release-gem-link.boss span:first-child{border-color:#a97972;color:#fcc0b4}
-#chargedSlashKnightApp .release-gem-link span:first-child{font-weight:700}
+#knight-gems .gl-key{margin:12px 0 18px}
+#knight-gems .gl-rg{background:linear-gradient(135deg,#d35b58 50%,#56af76 50%)}
+#knight-gems .knight-gem-card{min-width:0}
+#knight-gems .knight-gem-card.clear{background:linear-gradient(145deg,#2c271f,#151e26 65%);border-color:#876f47}
+#knight-gems .gl-stack{list-style:none;margin-bottom:12px}
+#knight-gems .gl-item{position:relative;align-items:baseline;gap:8px}
+#knight-gems .gl-item .gl-dot{align-self:flex-start;position:relative;top:4px}
+#knight-gems .gl-first{padding-bottom:8px!important;border-bottom:1px solid #354650!important}
+#knight-gems .knight-gem-socket{margin-left:20px}
+#knight-gems .knight-gem-socket::before{content:"";position:absolute;top:-12px;left:-14px;width:10px;height:24px;border-left:1px solid #60717c;border-bottom:1px solid #60717c;border-radius:0 0 0 4px}
+#knight-gems .knight-gem-socket + .knight-gem-socket::before{top:-10px;height:22px}
+#knight-gems .knight-gem-label{min-width:0;overflow-wrap:anywhere}
+#knight-gems .knight-gem-tier{margin-left:auto;white-space:nowrap;color:#c5d1d8;font-size:11px;font-weight:650;background:#22303a;border:1px solid #42535f;border-radius:5px;padding:0 6px}
+#knight-gems .knight-gem-hint{display:block;color:var(--muted);font-size:12px}
+@media(max-width:940px){#knight-gems .knight-gem-card{grid-column:span 12}}
 @media(max-width:760px){#coldCrossbowApp.show,#chargedSlashKnightApp.show{display:block}}
 </style>
 </head>
@@ -194,7 +207,14 @@
     </section>
     <section class="release-page" id="knight-gems">
       <h2>Gems &amp; Supports</h2>
-      <p>Gem cards show each skill’s role and the support targets in slot order. Check the card for when to cut or upgrade each gem. Prioritize your first tier 2 support and first two socket upgrades for Charged Slash. Keep your utility gems as cheap as the fight allows.</p>
+      <p class="sectionlead">Supports sit under their active skill. Use the tier badges when cutting gems. Give your first Lesser Jeweller’s Orb to Charged Slash.</p>
+      <div class="gl-key" aria-label="Gem attribute key">
+        <span><i class="gl-dot gl-r" aria-hidden="true"></i> Strength</span>
+        <span><i class="gl-dot gl-g" aria-hidden="true"></i> Dexterity</span>
+        <span><i class="gl-dot gl-b" aria-hidden="true"></i> Intelligence</span>
+        <span><i class="gl-dot gl-rg" aria-hidden="true"></i> Strength + Dexterity</span>
+        <span><i class="gl-dot gl-u" aria-hidden="true"></i> No attribute</span>
+      </div>
       <div id="knightGemLinks" class="grid"></div>
       <article class="card release-extra"><h3>Skill keys and weapon sets</h3><p>Bind Charged Slash and Bloodied Blade next to each other, and keep Sand Scour and Raise Shield within reach. Keep every attack on your sword-and-shield set. Cyclone requires dual swords or a two-handed sword. This route keeps scaling Charged Slash into maps.</p></article>
     </section>
@@ -1280,6 +1300,39 @@ renderPlan(embeddedPlan,true);
 
 <script>
 (() => {
+// Attribute weights and uncut tiers from PoB's 1.0 gem catalog (77f9432d).
+const knightGemCatalog = {
+  "Blade Conduit": ["rg", 9],
+  "Bloodied Blade": ["rg", 1],
+  "Charged Slash": ["rg", 1],
+  "Earthrend": ["rg", 3],
+  "Elemental Armament II": ["r", 2],
+  "Elemental Weakness": ["b", 7],
+  "Ezomyte Standard": ["u", 0],
+  "Intimidate": ["rg", 3],
+  "Lightning Attunement": ["g", 1],
+  "Magnified Area I": ["b", 1],
+  "Prolonged Duration I": ["r", 1],
+  "Rapid Attacks I": ["g", 1],
+  "Rapid Attacks II": ["g", 4],
+  "Sand Scour": ["rg", 1],
+  "Shock and Awe": ["rg", 13],
+  "Stun I": ["r", 2],
+  "Tireless": ["r", 1],
+  "Vampirism": ["g", 1],
+  "War Banner": ["rg", 4],
+};
+const knightGemAttributes = {
+  r: 'Strength', g: 'Dexterity', b: 'Intelligence',
+  rg: 'Strength and Dexterity', u: 'No attribute requirement'
+};
+const chargedSlashSupportNotes = {
+  'Lightning Attunement': 'First support',
+  'Magnified Area I': 'Early second socket → third socket after Lesser Jeweller’s Orb',
+  'Elemental Armament II': 'Second socket after your first tier 2 support',
+  'Rapid Attacks II': 'Fourth socket if mana keeps up'
+};
+
 function setupReleaseGuide(build, prefix, localKey) {
   const byId = suffix => document.getElementById(prefix + suffix);
   const root = document.getElementById(build + 'App');
@@ -1383,10 +1436,33 @@ function setupReleaseGuide(build, prefix, localKey) {
   const gems = byId('GemLinks');
   for (const [role, skill, stage, supports, advice] of plan.gemLinks) {
     const card = node('article', '', 'card col6');
-    const links = node('div', '', 'release-gem-link ' + role);
-    links.append(node('span', skill));
-    for (const support of supports) {
-      links.append(node('span', '→', 'muted'), node('span', support));
+    let links;
+    if (build === 'chargedSlashKnight') {
+      card.classList.add('gl-card', 'knight-gem-card', role);
+      links = node('ul', '', 'gl-stack');
+      for (const [index, gem] of [skill, ...supports].entries()) {
+        const active = index === 0;
+        const [colour, tier] = knightGemCatalog[gem];
+        const row = node('li', '', 'gl-item ' + (active ? 'gl-first' : 'knight-gem-socket'));
+        const dot = node('i', '', 'gl-dot gl-' + colour);
+        dot.setAttribute('role', 'img');
+        dot.setAttribute('aria-label', knightGemAttributes[colour]);
+        const label = node('span', gem, 'knight-gem-label');
+        const hint = skill === 'Charged Slash' ? chargedSlashSupportNotes[gem]
+          : gem === 'Elemental Weakness' ? 'Socketed curse' : '';
+        if (hint) label.append(node('small', hint, 'knight-gem-hint'));
+
+        const badge = node('small', tier ? 'T' + tier : 'Granted', 'knight-gem-tier');
+        if (tier) badge.title = 'Uncut gem tier ' + tier;
+        row.append(dot, label, badge);
+        links.append(row);
+      }
+    } else {
+      links = node('div', '', 'release-gem-link ' + role);
+      links.append(node('span', skill));
+      for (const support of supports) {
+        links.append(node('span', '→', 'muted'), node('span', support));
+      }
     }
     card.append(node('h3', skill), node('small', stage, 'muted'), links, node('p', advice));
     gems.append(card);
