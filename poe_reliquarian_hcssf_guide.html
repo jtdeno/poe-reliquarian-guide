@@ -1512,7 +1512,10 @@ function renderKnightCharacter(entry) {
   if (character.status === 'planned') return;
   renderPassives(entry.progress?.completedPassiveIds ?? []);
 
-  const status = [character.level != null ? 'Level ' + character.level : '', character.ascendancy,
+  const ascendancy = character.currentAscendancy === null
+    ? 'Unascended ' + character.class
+    : character.currentAscendancy ?? character.ascendancy;
+  const status = [character.level != null ? 'Level ' + character.level : '', ascendancy,
     character.act != null ? 'Act ' + character.act : '', character.status === 'deceased' ? 'Archived' : 'Reviewed character'];
   byId('CharacterStatus').textContent = status.filter(Boolean).join(' · ');
   const stats = byId('CharacterStats');
@@ -1525,7 +1528,15 @@ function renderKnightCharacter(entry) {
   }
   stats.append(statGrid);
   appendList(stats, 'Checkpoint findings', entry.findings);
+  appendList(stats, 'Skills in PoB', entry.skills?.map(([skill, detail]) => skill + ' · ' + detail));
+  appendList(stats, 'Gear highlights', entry.gear?.map(([slot, detail]) => slot + ' · ' + detail));
   appendList(stats, 'Next priorities', entry.nextActions, 'ol');
+
+  if (character.status === 'active' && entry.nextActions?.length) {
+    const priorities = byId('Priorities');
+    priorities.replaceChildren();
+    appendList(priorities, 'Current checkpoint priorities', entry.nextActions, 'ol');
+  }
 }
 
   async function loadCharacters() {
