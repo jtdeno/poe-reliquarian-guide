@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#10151a" />
   <meta name="guide-capabilities" content="github-character-v1" />
-  <title>Cold Crossbow Master at Arms | PoE 2 1.0 HCSSF</title>
+  <title>Charged Slash Knight | PoE 2 1.0 HCSSF</title>
   <style>
 #staticStrikeApp{display:none;--sa:#e5b565;--sg:#7fc79e}#staticStrikeApp.show{display:grid}#staticStrikeApp .crest{background:#382f1c;color:#f1cf8e;border-color:#9b7944}#staticStrikeApp .eyebrow,#staticStrikeApp .skicker{color:#edc477}#staticStrikeApp .nav button.active{box-shadow:inset 3px 0 #d6aa5c;border-color:#78623b}#staticStrikeApp .s-page{display:none}#staticStrikeApp .s-page.active{display:block;animation:fade .18s ease}
 
@@ -91,19 +91,27 @@
 #coldCrossbowApp.show{display:grid}
 #coldCrossbowApp .crest,#coldCrossbowApp .nav button.active{background:#20384a;border-color:#5b8ba9;color:#daefff}
 #coldCrossbowApp .nav button.active{box-shadow:inset 3px 0 #85c7eb}
-#coldCrossbowApp .cold-page[hidden]{display:none}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-page[hidden]{display:none}
 #coldCrossbowApp .cold-feature{background:linear-gradient(125deg,#203d51,#16222d);border-color:#49738e}
 #coldCrossbowApp .cold-extra{margin-top:16px}
-#coldCrossbowApp details+details{margin-top:10px}
-#coldCrossbowApp summary{cursor:pointer;font-weight:700}
-#coldCrossbowApp .cold-allocated{color:var(--good);font-weight:700}
-#coldCrossbowApp details .tablewrap{margin-top:10px}
-#coldCrossbowApp .cold-gem-link{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
-#coldCrossbowApp .cold-gem-link span{border:1px solid #536978;border-radius:8px;padding:5px 8px;background:#1a2731}
-#coldCrossbowApp .cold-gem-link span:first-child{border-color:#77aac4;color:#c2e8fd}
-#coldCrossbowApp .cold-gem-link.clear span:first-child{border-color:#ac9b64;color:#f1d897}
-#coldCrossbowApp .cold-gem-link.utility span:first-child{border-color:#6da388;color:#b9e4cb}
-@media(max-width:760px){#coldCrossbowApp.show{display:block}}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) details+details{margin-top:10px}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) summary{cursor:pointer;font-weight:700}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-allocated{color:var(--good);font-weight:700}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) details .tablewrap{margin-top:10px}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-gem-link{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-gem-link span{border:1px solid #536978;border-radius:8px;padding:5px 8px;background:#1a2731}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-gem-link span:first-child{border-color:#77aac4;color:#c2e8fd}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-gem-link.clear span:first-child{border-color:#ac9b64;color:#f1d897}
+:is(#coldCrossbowApp,#chargedSlashKnightApp) .release-gem-link.utility span:first-child{border-color:#6da388;color:#b9e4cb}
+#chargedSlashKnightApp{display:none;--accent:#e9c988}
+#chargedSlashKnightApp.show{display:grid}
+#chargedSlashKnightApp .crest,#chargedSlashKnightApp .nav button.active{background:#352d20;border-color:#947644;color:#f9dfaa}
+#chargedSlashKnightApp .nav button.active{box-shadow:inset 3px 0 #d6aa5c}
+#chargedSlashKnightApp .release-feature{background:linear-gradient(125deg,#393022,#1b222a);border-color:#876f47}
+#chargedSlashKnightApp .release-extra{margin-top:16px}
+#chargedSlashKnightApp .release-gem-link.boss span:first-child{border-color:#a97972;color:#fcc0b4}
+#chargedSlashKnightApp .release-gem-link span:first-child{font-weight:700}
+@media(max-width:760px){#coldCrossbowApp.show,#chargedSlashKnightApp.show{display:block}}
 </style>
 </head>
 <body>
@@ -114,11 +122,130 @@
     <button type="button" data-era="poe1" aria-controls="builds-poe1" aria-pressed="false">PoE 1</button>
   </nav>
   <div class="game-build-group" id="builds-poe2-release" data-build-era="poe2-release" role="group" aria-label="PoE 2 1.0 builds">
-    <button type="button" class="selected archive" data-build="coldCrossbow" aria-pressed="true">† Cold Crossbow Master at Arms · Archive</button>
+    <button type="button" class="selected" data-build="chargedSlashKnight" aria-pressed="true">Charged Slash Knight</button>
+    <button type="button" class="archive" data-build="coldCrossbow" aria-pressed="false">† Cold Crossbow Master at Arms · Archive</button>
   </div>
   <div class="game-build-group" id="builds-poe2-early" data-build-era="poe2-early" role="group" aria-label="PoE 2 Early Access builds" hidden><button type="button" data-build="crimson" aria-pressed="false">⚔ Crimson Mercenary</button><button type="button" data-build="caldera" aria-pressed="false">Caldera Stormweaver</button><button type="button" class="archive" data-build="gravekeeper" aria-pressed="false">† Gravekeeper Chronomancer · Archive</button><button type="button" class="archive" data-build="thunderweaver" aria-pressed="false">† Thunderweaver Invoker · Archive</button><button type="button" data-build="ossuary" aria-pressed="false">☠ The Ossuary Lich · Level 31</button><button type="button" data-build="stormforged" aria-pressed="false">⚡ Stormforged Smith · New</button><button type="button" class="archive" data-build="wyvern" aria-pressed="false">† Iron Wyvern Titan · Archive</button></div>
   <div class="game-build-group" id="builds-poe1" data-build-era="poe1" role="group" aria-label="PoE 1 builds" hidden><button type="button" aria-pressed="false" data-build="staticStrike">⚡ Reliquarian Static Strike · Current</button><button type="button" class="archive" aria-pressed="false" data-build="stormbound">† Stormbound Elementalist · Archive</button><button type="button" aria-pressed="false" data-build="hierophant">⚡ Storm Burst Hierophant · Previous plan</button><button type="button" aria-pressed="false" data-build="slayer">⚔ Cyclone Shockwave Slayer · Previous plan</button><button type="button" class="archive" aria-pressed="false" data-build="warden">⚡ Storm Rain Warden · Archive</button><button type="button" class="archive" aria-pressed="false" data-build="reliquarian">† Reliquarian Mines · Archive</button><span class="death">Stormbound died at 82 · Warden died at 60 · Reliquarian died at 71</span></div>
 </div>
+
+<div id="chargedSlashKnightApp" class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="crest" aria-hidden="true">⚡</div><div><b>CHARGED SLASH</b><small>Knight · HCSSF</small></div></div>
+    <nav class="nav" aria-label="Charged Slash Knight guide">
+      <button type="button" data-knight-nav="overview">Overview</button>
+      <button type="button" data-knight-nav="character">My Character</button>
+      <button type="button" data-knight-nav="campaign">Campaign</button>
+      <button type="button" data-knight-nav="passives">Passive Tree</button>
+      <button type="button" data-knight-nav="gems">Gems &amp; Supports</button>
+      <button type="button" data-knight-nav="gear">Gear &amp; Flasks</button>
+      <button type="button" data-knight-nav="ascendancy">Ascendancy &amp; Trials</button>
+      <button type="button" data-knight-nav="endgame">Endgame</button>
+      <button type="button" data-knight-nav="checklist">Checklist</button>
+      <button type="button" data-knight-nav="notes">My Notes</button>
+    </nav>
+    <a class="sidebar-updates" href="/updates" target="_blank" rel="noopener">Updates &amp; sync status ↗</a>
+  </aside>
+  <main>
+    <header class="top">
+      <div><div class="eyebrow">PoE 2 1.0 · Conquerors of Wraeclast</div><h1>Charged Slash Knight</h1>
+      <p class="subtitle">Duelist · One-handed sword and shield · Hardcore Solo Self-Found</p></div>
+    </header>
+    <section class="release-page" id="knight-overview">
+      <div class="grid">
+        <article class="card col12 release-feature">
+          <h2>Chain through packs. Charge Buried Blades against bosses.</h2>
+          <p>Hold Bloodied Blade to enter Ready Stance, then spin with Charged Slash to send chaining lightning through a pack. For a boss, spend one Ready Stance on Earthrend to plant a line of blades, then use Charged Slash to electrify them. The same one-handed sword powers both attacks while your shield stays equipped.</p>
+        </article>
+        <article class="card col6"><h3>Pack rotation</h3><ol>
+          <li>Hold Bloodied Blade until the Ready Stance indicator appears.</li>
+          <li>Use Charged Slash to spin and throw chaining projectiles. Move as the pack thins.</li>
+          <li>Tap Sand Scour to cancel an attack and retreat when crowded. It blinds enemies you hit.</li>
+        </ol></article>
+        <article class="card col6"><h3>Rare and boss rotation</h3><ol>
+          <li>Use a regular Charged Slash to apply Shock during a safe window.</li>
+          <li>Hold Bloodied Blade and lay Earthrend through the target’s expected position. Use Charged Slash to charge the blades.</li>
+          <li>Keep using regular Charged Slash to refresh Shock and take the shorter openings. The readied spin and its projectiles cannot Shock.</li>
+          <li>When ready, drop War Banner for a longer opening. Use Shock and Awe once unlocked and charged.</li>
+        </ol></article>
+        <article class="card col12" id="knightPriorities"><h3>First session</h3><p>Cut Charged Slash and Bloodied Blade. Buy or loot a one-handed sword and a shield. Check vendors at each town return, and give your first level 3 skill gem to Earthrend. The campaign starter has launch play evidence. Treat the one-handed Earthrend payoff on pinnacle targets as provisional.</p></article>
+      </div>
+    </section>
+    <section class="release-page" id="knight-character">
+      <article class="card"><h2>My Character</h2><p id="knightCharacterStatus">Planned build · Awaiting the first reviewed PoB checkpoint.</p><div id="knightCharacterStats"></div></article>
+    </section>
+    <section class="release-page" id="knight-campaign">
+      <h2>Six-act campaign</h2>
+      <div class="grid">
+        <article class="card col6"><h3>Act 1 · Learn Ready Stance</h3><p>Cut Charged Slash → Bloodied Blade → Sand Scour as Tier 1 gems become available. Start Lightning Attunement on Charged Slash and pick up Rapid Attacks I for Bloodied Blade. At gem level 3 cut Earthrend, then Intimidate when another gem drops. Spend the King in the Mists’ 30 Spirit on War Banner when you find a level 4 Spirit gem. Check cold resistance and life flask before Geonor.</p></article>
+        <article class="card col6"><h3>Act 2 · Improve hit damage and block</h3><p>Use the Coated Arms branch for damage with your one-handed weapon and Defender’s Resolve for block. Upgrade the sword if rares start taking several full cycles. Take Righteous Bastion after a comfortable first trial. Before the act boss, check lightning resistance, hit chance and flask recovery. Open your third Charged Slash support socket with the first Lesser Jeweller’s Orb.</p></article>
+        <article class="card col6"><h3>Act 3 · Add the Banner curse</h3><p>Take the Knight of Tarcus and Knight of Izaro branches to start applying armour to elemental hits. Set aside a level 7 skill gem for Elemental Weakness. Reserve 30 Spirit for War Banner and consider Defiance Banner when you have the second 30 Spirit. Cut Blade Conduit at level 31 if your boss rotation can afford it. Take Bannerlord of the Ezomyte after the next qualifying trial and place the curse in its socket.</p></article>
+        <article class="card col6"><h3>Act 4 · Try the sword passives</h3><p>Spirit of Daresso gives Sword skills used from Ready Stance a chance to echo. Blade Capacitor rewards keeping five Buried Blades within your Presence. Look for the difference on a stationary rare and assume the bonus is intermittent on mobile fights. Use the tattoo rewards to fill resistance gaps and try one short boss opening at a time.</p></article>
+        <article class="card col6"><h3>Act 5 · Upgrade before Oriath’s finale</h3><p>Add Shock and Awe at level 52. Destroy the Roach Nests in the Cisterns and collect Elwynian’s Mysterious Vial for 5% increased maximum Life. Find the Gemcrust Skull in the Blighted Crypt for +40 Spirit. Recheck your resistance sheet as you advance. Use Flash Storm for penetration and Symbol of Defiance for recovery when placing banners.</p></article>
+        <article class="card col6"><h3>Act 6 · Give the Beast room</h3><p>Bring a reliable sword, current flasks and capped elemental resistances. In Asala’s Dream, fight away from the tornadoes and wait for a clear path before advancing. Against the Beast, move out when a beam telegraph starts. Return to melee after the beam and any lingering ground effect have cleared. A regular Charged Slash fits a shorter opening than the full Earthrend setup.</p></article>
+      </div>
+      <p><a href="https://pathofexile.gg/campaign/">Campaign rewards</a> · <a href="https://pathofexile.gg/path-of-exile-2-act-6-walkthrough/">Act 6 encounters</a></p>
+    </section>
+    <section class="release-page" id="knight-passives">
+      <h2>Passive Tree</h2>
+      <p>Follow the numbered route from the Duelist start. Act headings are pacing targets for regular points. Follow your actual point count when levels and quest rewards arrive earlier or later. Choose Strength and Dexterity to equip your next weapon and gems. Ezomyte Standard ignores the Intelligence requirement on a socketed curse.</p>
+      <p>The route follows the <a href="https://github.com/grindinggear/poe2-skilltree-export/tree/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18">official 1.0 tree graph</a> with the <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/77f9432d658a4fbe1528904b34113aa6a108901a/src/TreeData/1_0/tree.lua">Duelist variants in PoB</a>. The progress column reflects verified allocations when a reviewed export is available. Weapon-set points can stay on the main set while you level.</p>
+      <div id="knightPassiveRoute"></div>
+    </section>
+    <section class="release-page" id="knight-gems">
+      <h2>Gems &amp; Supports</h2>
+      <p>Gem cards show each skill’s role and the support targets in slot order. Check the card for when to cut or upgrade each gem. Prioritize your first tier 2 support and first two socket upgrades for Charged Slash. Keep your utility gems as cheap as the fight allows.</p>
+      <div id="knightGemLinks" class="grid"></div>
+      <article class="card release-extra"><h3>Skill keys and weapon sets</h3><p>Bind Charged Slash and Bloodied Blade next to each other, and keep Sand Scour and Raise Shield within reach. Keep every attack on your sword-and-shield set. Cyclone requires dual swords or a two-handed sword. This route keeps scaling Charged Slash into maps.</p></article>
+    </section>
+    <section class="release-page" id="knight-gear">
+      <h2>Gear &amp; Flasks</h2>
+      <div class="tablewrap card"><table>
+        <thead><tr><th scope="col">Slot</th><th scope="col">SSF priority</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Sword</th><td>Look for local flat physical damage, increased physical damage and useful attack speed. Charged Slash converts 75% of physical damage on the strike and 100% on its projectiles. Flat lightning is useful too. Compare average hit, swing feel and time to kill a rare. Spend scarce socket and quality currency on a sword you expect to keep.</td></tr>
+          <tr><th scope="row">Shield</th><td>Prioritize block chance, then life, resistances and armour. Raise Shield when facing safe-to-block hits and move out of beams or hazardous ground. Check actual block chance after gearing before adding more block nodes near the cap.</td></tr>
+          <tr><th scope="row">Armour</th><td>Start with good armour or armour/evasion rares. Prefer strong life and resistance rolls over a perfect base. A bigger armour base becomes more valuable once the route makes armour apply to elemental hits.</td></tr>
+          <tr><th scope="row">Boots</th><td>Movement speed, life, resistances. Aim for at least 20% movement speed for early maps if drops allow it. Prioritize the speed upgrade ahead of a small damage craft.</td></tr>
+          <tr><th scope="row">Jewellery and belt</th><td>Fill resistance and attribute gaps, then add life, accuracy or attack damage. Check hit chance before adding accuracy. Mana leech uses the physical portion of hits, so check whether it keeps up as your damage scales toward lightning.</td></tr>
+          <tr><th scope="row">Flasks and charms</th><td>Keep a current life flask with fast recovery or an instant portion when available. Carry a current mana flask and choose charms for the zone. Freeze and stun protection help when lost movement is the main danger.</td></tr>
+        </tbody>
+      </table></div>
+      <p>If mana fails during a boss cycle, try normal Charged Slash with a simpler setup before levelling every optional utility gem. Fix the sword, hit chance and Shock uptime before sacrificing block for damage.</p>
+    </section>
+    <section class="release-page" id="knight-ascendancy">
+      <h2>Ascendancy &amp; Trials</h2>
+      <p>Choose Knight. The plan starts with block and Guard, then adds the curse banner and the rare-and-boss mitigation from Crusade of Faith.</p>
+      <div id="knightTrialRoute" class="grid"></div>
+      <article class="card release-extra"><h3>When to run trials</h3><p>Start with Sekhemas after Balbala in Act 2. The Act 3 Trial of Chaos or a qualifying Sekhemas run can award the second pair. For later trials, check that the key’s tooltip awards your next ascendancy points. Use Honour Resistance relics for Sekhemas and delay Chaos when its modifiers or your gear make the run uncomfortable.</p></article>
+    </section>
+    <section class="release-page" id="knight-endgame">
+      <h2>Endgame</h2>
+      <div class="grid">
+        <article class="card col6"><h3>First maps</h3><p>Start with lightly rolled Tier 1 waystones. Aim for 75% elemental resistances, practical chaos resistance, current recovery and a shield you trust. Skip maps that combine extra damage with reduced recovery or lowered maximum resistances while learning. Move up when rares die within repeatable openings, a boss doesn’t drain all your flasks and a mistake leaves room to recover.</p></article>
+        <article class="card col6"><h3>Check the Buried Blade payoff</h3><ol><li>Pick a familiar stationary rare or low-tier boss. Try normal Charged Slash and War Banner first.</li><li>Repeat on a similar encounter with readied Earthrend, then Charged Slash. Watch for charged blades and whether you keep enough of them near the fight for Blade Capacitor.</li><li>Compare time to kill across a few fights, including the time you spent setting up. Against a target that constantly moves, trim the rotation to the normal slash, short readied spins and safe Banner windows.</li></ol></article>
+        <article class="card col12"><h3>Upgrade order</h3><p>Close defensive and recovery gaps, then improve the sword and finish the main skill’s supports. Quality on Charged Slash adds projectiles, chains and Shock magnitude. Try Blade Conduit or Shock and Awe during longer openings, then recheck mana and time to kill. Revisit pinnacle readiness after the setup performs consistently against higher-tier bosses.</p></article>
+      </div>
+    </section>
+    <section class="release-page" id="knight-checklist">
+      <h2>Checklist</h2>
+      <div class="tasklist">
+        <label class="task"><input type="checkbox" data-knight-task="loadout"><span>Equip a one-handed sword and shield and cut both Tier 1 stance-loop gems.</span></label>
+        <label class="task"><input type="checkbox" data-knight-task="clear"><span>Clear a pack with readied Charged Slash and confirm normal Charged Slash can Shock a rare.</span></label>
+        <label class="task"><input type="checkbox" data-knight-task="earthrend"><span>Charge an Earthrend blade and compare rare damage with and without the setup.</span></label>
+        <label class="task"><input type="checkbox" data-knight-task="bastion"><span>Take Righteous Bastion and check block chance with the current shield.</span></label>
+        <label class="task"><input type="checkbox" data-knight-task="banner"><span>Apply Elemental Weakness to an enemy inside War Banner using Ezomyte Standard.</span></label>
+        <label class="task"><input type="checkbox" data-knight-task="maps"><span>Cap elemental resistances and finish a low-mod Tier 1 map before moving up.</span></label>
+      </div>
+    </section>
+    <section class="release-page" id="knight-notes">
+      <h2><label for="knightNotes">My Notes</label></h2>
+      <textarea id="knightNotes" class="notes" placeholder="Track sword upgrades, boss openings and charged blade tests."></textarea>
+    </section>
+    <footer class="footer"><a href="https://pathofexile2.com/community/post/683">GGG 1.0 patch notes</a> · <a href="https://poe2db.tw/us/Charged_Slash">Charged Slash</a> · <a href="https://poe2db.tw/us/Earthrend">Earthrend</a> · <a href="https://poe2db.tw/us/Ezomyte_Standard">Ezomyte Standard</a> · <a href="https://poe2db.tw/us/Knight">Knight ascendancy</a></footer>
+  </main>
+</div>
+<script type="application/json" id="chargedSlashKnightPlan">{"version":"1.0.0","treeSource":"https://github.com/grindinggear/poe2-skilltree-export/tree/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18","duelistTreeSource":"https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/77f9432d658a4fbe1528904b34113aa6a108901a/src/TreeData/1_0/tree.lua","patchNotes":"https://pathofexile2.com/community/post/683","startNodeId":"50986","passiveMilestones":[{"stage":"Act 1","nodes":[["59915","Attack Damage",["10% increased Attack Damage"],false,"64678"],["97","Attack Speed",["3% increased Attack Speed"],false,"15734"],["52442","Attack Speed",["3% increased Attack Speed"],false,"59576"],["34061","Armour and Evasion",["12% increased Armour and Evasion Rating"],false,"44281"],["56910","Untouchable",["15% increased Armour","10% increased Block chance","+5 to Strength and Dexterity"],true,"33232"],["14926","Life Regeneration",["Regenerate 0.2% of maximum Life per second"],false,"18313"],["50609","Hard to Kill",["40% increased Flask Life Recovery rate","Regenerate 0.75% of maximum Life per second"],true,"17849"],["11916","Life Regeneration",["Regenerate 0.2% of maximum Life per second"],false,"9452"],["28370","Attribute",["+5 to any Attribute"],false,null],["7628","Attribute",["+5 to any Attribute"],false,null]]},{"stage":"Act 2","nodes":[["63526","Attribute",["+5 to any Attribute"],false,null],["48635","Attribute",["+5 to any Attribute"],false,null],["21755","Attribute",["+5 to any Attribute"],false,null],["61281","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["9217","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["16538","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["44330","Coated Arms",["25% increased Damage with One Handed Weapons","Attacks with One-Handed Weapons have 20% increased Chance to inflict Ailments"],true,null],["28510","Attribute",["+5 to any Attribute"],false,null],["45969","Attribute",["+5 to any Attribute"],false,null],["25374","Attribute",["+5 to any Attribute"],false,null],["16168","Attribute",["+5 to any Attribute"],false,null],["54232","Attribute",["+5 to any Attribute"],false,null],["7721","Relentless",["15% increased Armour","Regenerate 0.5% of maximum Life per second","+10 to Strength"],true,null],["18629","Block",["5% increased Block chance"],false,null],["64327","Defender's Resolve",["12% increased Block chance","Your Heavy Stun buildup empties 50% faster"],true,null]]},{"stage":"Act 3","nodes":[["56608","Attribute",["+5 to any Attribute"],false,null],["15182","Attribute",["+5 to any Attribute"],false,null],["54818","Attribute",["+5 to any Attribute"],false,null],["2864","Attribute",["+5 to any Attribute"],false,null],["61657","Armour applies to Elemental Damage and Deflection",["+5% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 5% of Evasion Rating"],false,null],["17750","Armour applies to Elemental Damage and Deflection",["+6% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 4% of Evasion Rating"],false,null],["658","Armour applies to Elemental Damage and Deflection",["+6% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 4% of Evasion Rating"],false,null],["1861","Knight of Tarcus",["+20% of Armour also applies to Elemental Damage","30% increased Presence Area of Effect","15% increased Glory generation"],true,null],["65324","Armour applies to Elemental Damage and Deflection",["+5% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 5% of Evasion Rating"],false,null],["9863","Knight of Izaro",["+12% of Armour also applies to Elemental Damage","Gain Deflection Rating equal to 10% of Evasion Rating","25% reduced Armour Break taken","Banner Skills have 15% increased Aura Magnitudes"],true,null],["44659","Attribute",["+5 to any Attribute"],false,null],["36629","Attribute",["+5 to any Attribute"],false,null],["16725","Attribute",["+5 to any Attribute"],false,null],["54811","Attribute",["+5 to any Attribute"],false,null],["36163","Block",["5% increased Block chance"],false,null],["31609","Shield Defences",["25% increased Armour, Evasion and Energy Shield from Equipped Shield"],false,null],["33978","Unstoppable Barrier",["10% increased Block chance","15% reduced Slowing Potency of Debuffs on You"],true,null]]},{"stage":"Act 4","nodes":[["54282","Attribute",["+5 to any Attribute"],false,null],["52125","Attribute",["+5 to any Attribute"],false,null],["2847","Attribute",["+5 to any Attribute"],false,null],["54099","Attribute",["+5 to any Attribute"],false,null],["8493","Attribute",["+5 to any Attribute"],false,null],["45824","Sword Damage",["12% increased Damage with Swords"],false,null],["61441","Sword Speed",["3% increased Attack Speed with Swords"],false,null],["54138","Sword Speed",["3% increased Attack Speed with Swords"],false,null],["37963","Sword Damage",["12% increased Damage with Swords"],false,null],["15855","Sword Damage",["12% increased Damage with Swords"],false,null],["46565","Spirit of Daresso",["Sword Skills used from Ready Stance have 20% chance to be Echoed"],true,null],["4784","Lightning Damage",["12% increased Lightning Damage"],false,null],["54200","Lightning Damage",["12% increased Lightning Damage"],false,null],["62323","Lightning Damage",["12% increased Lightning Damage"],false,null],["21816","Blade Capacitor",["35% increased Lightning Damage while at least 5 Buried Blades are in your Presence"],true,null]]},{"stage":"Act 5","nodes":[["55802","Attribute",["+5 to any Attribute"],false,null],["58814","Attribute",["+5 to any Attribute"],false,null],["54675","Lightning Damage",["10% increased Lightning Damage"],false,null],["5961","Lightning Damage",["10% increased Lightning Damage"],false,null],["5295","Lightning Penetration",["Damage Penetrates 6% Lightning Resistance"],false,null],["12337","Flash Storm",["30% increased chance to Shock","Damage Penetrates 15% Lightning Resistance"],true,null],["64471","Attribute",["+5 to any Attribute"],false,null],["28175","Attribute",["+5 to any Attribute"],false,null],["48026","Banner Glory Gained",["20% increased Glory generation for Banner Skills"],false,null],["10835","Banner Duration",["Banner Skills have 20% increased Duration"],false,null],["53367","Symbol of Defiance",["Recover 8% of maximum Life when you place a Banner","Recover 8% of maximum Mana when you place a Banner"],true,null]]},{"stage":"Act 6","nodes":[["13279","Attribute",["+5 to any Attribute"],false,null],["37612","Attribute",["+5 to any Attribute"],false,null],["31903","Attribute",["+5 to any Attribute"],false,null],["38876","Attribute",["+5 to any Attribute"],false,null],["54923","Glory Generation",["5% increased Attack Damage","8% increased Glory generation"],false,null],["27638","Glory Generation and Attack Damage",["5% increased Attack Damage","8% increased Glory generation"],false,null],["38010","Glory Generation and Attack Damage",["5% increased Attack Damage","8% increased Glory generation"],false,null],["13524","Everlasting Glory",["Skills have a 15% chance to not consume Glory"],true,null],["61490","Attribute",["+5 to any Attribute"],false,null],["44707","Shield Damage",["Attack Skills deal 10% increased Damage while holding a Shield"],false,null],["54785","Shield Block",["5% increased Block chance"],false,null],["32885","Shield Block",["5% increased Block chance"],false,null],["45599","Lay Siege",["1% increased Damage per 1% Chance to Block"],true,null]]},{"stage":"Early maps","nodes":[["57703","Attribute",["+5 to any Attribute"],false,null],["16845","Attribute",["+5 to any Attribute"],false,null],["22975","Attribute",["+5 to any Attribute"],false,null],["49023","Shield Block",["5% increased Block chance"],false,null],["12817","Shield Defences",["25% increased Armour, Evasion and Energy Shield from Equipped Shield"],false,null],["22967","Vigilance",["12% increased Block chance","10 Life gained when you Block","+2% to maximum Block chance"],true,null],["13474","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["16084","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["57552","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["24871","Attack Speed",["3% increased Attack Speed with One Handed Weapons"],false,null],["10602","Reaving",["8% increased Attack Speed with One Handed Weapons","+15 to Dexterity"],true,null],["51048","Attribute",["+5 to any Attribute"],false,null],["17702","Attribute",["+5 to any Attribute"],false,null],["20952","Attribute",["+5 to any Attribute"],false,null],["34201","Attribute",["+5 to any Attribute"],false,null],["17316","One Handed Damage",["10% increased Damage with One Handed Weapons"],false,null],["62986","One Handed Accuracy",["12% increased Accuracy Rating with One Handed Melee Weapons"],false,null],["60173","One Handed Accuracy",["12% increased Accuracy Rating with One Handed Melee Weapons"],false,null],["4238","Versatile Arms",["6% increased Attack Speed with One Handed Melee Weapons","15% increased Accuracy Rating with One Handed Melee Weapons","+10 to Strength and Dexterity"],true,null]]}],"ascendancyMilestones":[{"points":2,"nodes":["19198","60095"],"choiceId":null,"choice":"Righteous Bastion","description":"Block → Righteous Bastion. Blocking grants four seconds of Guard equal to 25% of the damage blocked. Use a real shield with a good block roll so it can contribute consistently."},{"points":4,"nodes":["3731","36189"],"choiceId":"55212","choice":"Bannerlord of the Ezomyte","description":"Banner Duration → Bannerlord. Equip the granted Ezomyte Standard and socket Elemental Weakness inside it. The Standard ignores the curse’s attribute requirement and applies the curse at reduced magnitude through your placed Banners."},{"points":6,"nodes":["30474","52121"],"choiceId":"996","choice":"Lead the Crusade · Crusade of Faith","description":"Banner Area → Lead the Crusade. Take Faith for 15% less damage taken while one rare or unique is in your Presence. Passive Glory generation helps refill War Banner and Shock and Awe."},{"points":8,"nodes":["55891","39210"],"choiceId":null,"choice":"Honourbound","description":"Armour and Evasion → Honourbound. Slot the granted Honourbound Blade. Gain Valour near rares and uniques and when spending Glory. At full Valour, your Strikes start releasing Waves of Justice."}],"gemLinks":[["clear","Charged Slash","Level 1 gem · Main attack",["Lightning Attunement","Magnified Area I","Elemental Armament II","Rapid Attacks II"],"Start with Lightning Attunement and Magnified Area I. When your first tier 2 support drops, put Elemental Armament II in slot two and move Area to slot three after your first Lesser Jeweller’s Orb. Add Rapid Attacks II with the next socket if mana keeps up. Upgrade Area to II as available. Keep the normal swing for Shock."],["utility","Bloodied Blade","Level 1 gem · Ready Stance",["Rapid Attacks I","Vampirism"],"Hold only until Ready Stance appears, then use Charged Slash. Rapid Attacks improves the setup feel. Vampirism leeches from Bloodied Blade’s physical hit if it connects. Keep this utility gem at a comfortable mana cost."],["utility","Sand Scour","Level 1 gem · Blind and retreat",["Magnified Area I","Stun I"],"Tap to cancel an attack and backstep while blinding enemies you hit. Hold to enter Ready Stance when you haven’t spent a Frenzy Charge or Heavy Stunned a target. Start with one support if mana is tight."],["boss","Earthrend","Level 3 gem · Buried Blades",["Prolonged Duration I","Magnified Area I"],"Use from Ready Stance to lay a line of blades instead of one. Hit the blades with Charged Slash to power their chaining lightning. Duration extends the setup window. Compare it on a stationary rare before committing extra sockets."],["utility","Intimidate","Level 3 gem · Optional boss opener",["Tireless"],"Cry near the target during a safe opening to empower subsequent melee attacks. Intimidate is optional when the boss moves often or the mana cost gets in the way. It can be used while Readied."],["utility","War Banner","Level 4 Spirit gem · 30 Spirit",["Prolonged Duration I","Magnified Area I"],"Drop it where you can safely fight for several seconds. It grants attack damage, speed and accuracy inside its aura. If you have 60 available Spirit, test Defiance Banner as your second 30-Spirit skill for armour, evasion and movement speed."],["utility","Ezomyte Standard","Bannerlord · Granted skill",["Elemental Weakness"],"Socket the level 7 curse in the Standard’s meta socket. The Banner applies it within the aura. Keep moving when the boss leaves the Banner or when the ground becomes unsafe."],["boss","Blade Conduit","Level 9 gem · Level 31",["Prolonged Duration I","Elemental Armament II"],"Creates Shocked Ground where you stand. Try it on stationary bosses after your basic rotation is affordable. A regular Charged Slash is the cheaper Shock option when you have a short opening."],["boss","Shock and Awe","Level 13 gem · Level 52",["Prolonged Duration I","Elemental Armament II"],"Activate it at full Glory before a boss opening. It adds attack lightning damage and triggers bolts on melee hits. Generate Glory with Shock from normal Charged Slash and later with Lead the Crusade."]]}</script>
 
 <div id="coldCrossbowApp" class="app">
   <aside class="sidebar">
@@ -142,7 +269,7 @@
       <div><div class="eyebrow">PoE 2 1.0 · Conquerors of Wraeclast</div><h1>Cold Crossbow Master at Arms</h1>
       <p class="subtitle">Duelist · Freeze and shatter · Hardcore Solo Self-Found</p></div>
     </header>
-<section class="cold-page" id="cold-overview">
+<section class="release-page" id="cold-overview">
   <div class="grid">
     <article class="card col12 cold-feature">
       <h2>Freeze first. Shatter while the boss is still.</h2>
@@ -153,10 +280,10 @@
     <article class="card col12" id="coldPriorities"><h3>Archived at level 65</h3><p>Hardcore death to the Beast’s beams in Act 6. The last verified PoB is level 63.</p></article>
   </div>
 </section>
-<section class="cold-page" id="cold-character">
+<section class="release-page" id="cold-character">
   <article class="card"><h2>My Character</h2><p id="coldCharacterStatus">Archived at level 65 · Last verified PoB at level 63</p><div id="coldCharacterStats"></div></article>
 </section>
-<section class="cold-page" id="cold-campaign">
+<section class="release-page" id="cold-campaign">
   <h2>Six-act campaign</h2>
   <div class="grid">
     <article class="card col6"><h3>Act 1 · Build the two-shot loop</h3><p>Start Permafrost → Fragmentation. Keep Crossbow Shot available for a free hit. Run Cold Attunement on Permafrost and Double Barrel I on Fragmentation when they drop. Add a movement-speed boot base and check cold resistance before Geonor.</p></article>
@@ -175,19 +302,19 @@
     <article class="card col6"><h3>Act 6 · Enter maps on the reliable setup</h3><p>Cap elemental resistances at 75% for maps and bring chaos resistance above negative if gear allows. Prioritize life, sustain and manageable mana costs. If you have the third trial and Tempest equipped, test it on ordinary encounters before an unfamiliar boss.</p></article>
   </div>
 </section>
-<section class="cold-page" id="cold-passives">
+<section class="release-page" id="cold-passives">
   <h2>Passive Tree</h2>
   <p>Follow the numbered route in order. Act headings are pacing targets. Continue from your actual point count as you earn levels and quest rewards. Allocate Strength or Dexterity for the next crossbow and gem requirements. Take Intelligence only as needed for a utility gem.</p>
   <p>The IDs and connections come from the <a href="https://github.com/grindinggear/poe2-skilltree-export/tree/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18">official 1.0 tree export</a>. Names and effects reflect the <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/77f9432d658a4fbe1528904b34113aa6a108901a/src/TreeData/1_0/tree.lua">Duelist variants in Path of Building’s 1.0 tree</a>. Shared nodes list their tree ID and their Duelist variant ID when available. Checkmarks show allocations verified in your latest PoB. Completed sections collapse automatically and can be opened again.</p>
   <div id="coldPassiveRoute"></div>
 </section>
-<section class="cold-page" id="cold-gems">
+<section class="release-page" id="cold-gems">
   <h2>Gems &amp; Supports</h2>
   <p>Supports are listed in socket priority order. Use the lower tier when resources are limited. The campaign’s first two Lesser Jeweller’s Orbs go to the two ammo skills. Open the fourth socket on Fragmentation Rounds first for Elemental Penetration. Open the fourth socket on Permafrost Bolts next for Cold Attunement.</p>
   <div id="coldGemLinks" class="grid"></div>
   <article class="card cold-extra"><h3>Skill keys and weapon sets</h3><p>Bind the two ammo skills and Crossbow Shot where you can swap and fire without hunting for buttons. Assign crossbow skills to your crossbow set and Tempest to sword and shield. Keep the character in the crossbow set for sustained fighting. Check active Spirit reservations in both sets if using the swap.</p></article>
 </section>
-<section class="cold-page" id="cold-gear">
+<section class="release-page" id="cold-gear">
   <h2>Gear &amp; Flasks</h2>
   <div class="tablewrap card"><table>
     <thead><tr><th scope="col">Slot</th><th scope="col">SSF priority</th></tr></thead>
@@ -202,13 +329,13 @@
   </table></div>
   <p>While levelling, judge damage and accuracy on both a normal pack and a rare. If mana runs out after a few cycles, ease off expensive optional gems or damage supports and upgrade the flask before adding more attack speed.</p>
 </section>
-<section class="cold-page" id="cold-ascendancy">
+<section class="release-page" id="cold-ascendancy">
   <h2>Ascendancy &amp; Trials</h2>
   <p>Choose Master at Arms. This eight-point route follows the released tree. Formative Years is the prerequisite for Karui Artefacts.</p>
   <div id="coldTrialRoute" class="grid"></div>
   <article class="card cold-extra"><h3>When to run trials</h3><p>Start with the Act 2 Trial of the Sekhemas if ready. The Act 3 Trial of Chaos or your next qualifying Sekhemas run can award the second pair. For later trials, use a key whose tooltip explicitly says it grants your next points. Use Honour Resistance relics in Sekhemas and pick manageable afflictions. Read Chaos modifiers before accepting and delay a risky run.</p></article>
 </section>
-<section class="cold-page" id="cold-endgame">
+<section class="release-page" id="cold-endgame">
   <h2>Endgame &amp; Tempest test</h2>
   <div class="grid">
     <article class="card col6"><h3>Learn Tempest in ordinary zones</h3><ol>
@@ -221,7 +348,7 @@
     <article class="card col12"><h3>Upgrade order</h3><p>Fix resistance and recovery gaps first. Upgrade your one crossbow before a second weapon. Add a better throw sword after testing Tempest, and use later weapon-set points only when they pay for something specific. Watch freeze duration and shots landed within it before investing in more consumes.</p></article>
   </div>
 </section>
-<section class="cold-page" id="cold-checklist">
+<section class="release-page" id="cold-checklist">
   <h2>Checklist</h2>
   <div class="tasklist">
     <label class="task"><input type="checkbox" data-cold-task="ammo"><span>Equip a crossbow and cut both Tier 1 ammo skills.</span></label>
@@ -232,7 +359,7 @@
     <label class="task"><input type="checkbox" data-cold-task="maps"><span>Cap elemental resists and finish a low-mod Tier 1 map before increasing difficulty.</span></label>
   </div>
 </section>
-<section class="cold-page" id="cold-notes">
+<section class="release-page" id="cold-notes">
   <h2><label for="coldNotes">My Notes</label></h2>
   <textarea id="coldNotes" class="notes" placeholder="Track crossbow upgrades, boss openings and Tempest results."></textarea>
 </section>
@@ -902,7 +1029,7 @@ try {notes=JSON.parse(localStorage.getItem(noteKey)||"null")?.notes||"";}catch(e
 function doneTasks(){return new Set(snap?.progress?.completedTaskIds||[])}
 function doneNodes(){return new Set((snap?.progress?.completedPassiveIds||[]).map(String))}
 const eraSelections = new Map([
-  ['poe2-release', 'coldCrossbow'],
+  ['poe2-release', 'chargedSlashKnight'],
   ['poe2-early', 'caldera'],
   ['poe1', 'staticStrike']
 ]);
@@ -912,6 +1039,7 @@ document.querySelectorAll('[data-era]').forEach(button => button.addEventListene
   }
 }));
 function toggleBuild(name){
+  $w('chargedSlashKnightApp').classList.toggle('show', name === 'chargedSlashKnight');
   $w('coldCrossbowApp').classList.toggle('show', name === 'coldCrossbow');
   const selected = document.querySelector('[data-build="' + name + '"]');
   const era = selected?.closest('[data-build-era]')?.dataset.buildEra;
@@ -920,7 +1048,7 @@ function toggleBuild(name){
     document.querySelectorAll('[data-era]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.era === era)));
     eraSelections.set(era, name);
   }
-  $w('calderaApp').classList.toggle('show',name==='caldera');$w("crimsonApp").classList.toggle("show",name==="crimson");$w("gravekeeperApp").classList.toggle("show",name==="gravekeeper");$w("thunderweaverApp").classList.toggle("show",name==="thunderweaver");$w("stormforgedApp").classList.toggle("show",name==="stormforged");$w("wyvernApp").classList.toggle("show",name==="wyvern");$w("ossuaryApp").classList.toggle("show",name==="ossuary");let h=name==="hierophant",w=name==="warden",s=name==="slayer",r=name==="reliquarian",p=name==="staticStrike",x=name==="stormbound";$w("stormboundApp").classList.toggle("show",x);$w("hierophantApp").classList.toggle("show",h);$w("wardenApp").classList.toggle("hide",!w);$w("slayerApp").classList.toggle("show",s);$w("reliquarianApp").classList.toggle("show",r);$w("staticStrikeApp").classList.toggle("show",p);document.querySelectorAll("[data-build]").forEach(b=>{b.classList.toggle("selected",b.dataset.build===name);b.setAttribute("aria-pressed",String(b.dataset.build===name))});document.title=name==='coldCrossbow'?'Cold Crossbow Master at Arms | PoE 2 1.0 HCSSF':name==="caldera"?"Caldera Stormweaver | PoE 2 HCSSF":name==="crimson"?"Crimson Mercenary | PoE 2 HCSSF":name==="gravekeeper"?"Gravekeeper Chronomancer | PoE 2 HCSSF":name==="thunderweaver"?"Thunderweaver Invoker | PoE 2 HCSSF":name==="stormforged"?"Stormforged Smith | PoE 2 HCSSF":name==="wyvern"?"Iron Wyvern Titan | PoE 2 HCSSF":name==="ossuary"?"The Ossuary Lich | PoE 2 HCSSF":x?"Stormbound Elementalist | HCSSF Build Companion":p?"Reliquarian Static Strike | HCSSF Build Companion":h?"Storm Burst Totem Hierophant | HCSSF Build Companion":s?"Cyclone Shockwave Slayer | HCSSF Build Companion":w?"Storm Rain Warden Archive | HCSSF Build Companion":"Reliquarian Archive | HCSSF Build Companion";try{localStorage.setItem("poe-hcssf-selected-build-v5",name)}catch(e){}}
+  $w('calderaApp').classList.toggle('show',name==='caldera');$w("crimsonApp").classList.toggle("show",name==="crimson");$w("gravekeeperApp").classList.toggle("show",name==="gravekeeper");$w("thunderweaverApp").classList.toggle("show",name==="thunderweaver");$w("stormforgedApp").classList.toggle("show",name==="stormforged");$w("wyvernApp").classList.toggle("show",name==="wyvern");$w("ossuaryApp").classList.toggle("show",name==="ossuary");let h=name==="hierophant",w=name==="warden",s=name==="slayer",r=name==="reliquarian",p=name==="staticStrike",x=name==="stormbound";$w("stormboundApp").classList.toggle("show",x);$w("hierophantApp").classList.toggle("show",h);$w("wardenApp").classList.toggle("hide",!w);$w("slayerApp").classList.toggle("show",s);$w("reliquarianApp").classList.toggle("show",r);$w("staticStrikeApp").classList.toggle("show",p);document.querySelectorAll("[data-build]").forEach(b=>{b.classList.toggle("selected",b.dataset.build===name);b.setAttribute("aria-pressed",String(b.dataset.build===name))});document.title=name==='chargedSlashKnight'?'Charged Slash Knight | PoE 2 1.0 HCSSF':name==='coldCrossbow'?'Cold Crossbow Master at Arms | PoE 2 1.0 HCSSF':name==="caldera"?"Caldera Stormweaver | PoE 2 HCSSF":name==="crimson"?"Crimson Mercenary | PoE 2 HCSSF":name==="gravekeeper"?"Gravekeeper Chronomancer | PoE 2 HCSSF":name==="thunderweaver"?"Thunderweaver Invoker | PoE 2 HCSSF":name==="stormforged"?"Stormforged Smith | PoE 2 HCSSF":name==="wyvern"?"Iron Wyvern Titan | PoE 2 HCSSF":name==="ossuary"?"The Ossuary Lich | PoE 2 HCSSF":x?"Stormbound Elementalist | HCSSF Build Companion":p?"Reliquarian Static Strike | HCSSF Build Companion":h?"Storm Burst Totem Hierophant | HCSSF Build Companion":s?"Cyclone Shockwave Slayer | HCSSF Build Companion":w?"Storm Rain Warden Archive | HCSSF Build Companion":"Reliquarian Archive | HCSSF Build Companion";try{localStorage.setItem("poe-hcssf-selected-build-v6",name)}catch(e){}}
 function nav(name){document.querySelectorAll("#wardenApp .wpage").forEach(el=>el.classList.toggle("active",el.id==="w-"+name));document.querySelectorAll("#wNav button").forEach(el=>{const active=el.dataset.wpage===name;el.classList.toggle("active",active);el.setAttribute("aria-current",active?"page":"false")});location.hash="w-"+name;window.scrollTo(0,0);}
 
 function renderPassives(){
@@ -981,8 +1109,13 @@ $w("wClearSearch").addEventListener("click",()=>{$w("wSearch").value="";$w("wRes
 renderPassives();renderAct();renderGems();renderGear();renderTasks();renderLabs();
 (async()=>{try{const r=await fetch("/character-progress.json",{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);const j=await r.json(),s=j.slayer;if(s?.format!=="slayer-character-progress-v1")throw Error("Slayer plan absent");const c=s.character||{},label=c.label||"Cyclone Shockwave Slayer";const status=c.status||"planned";$w("sCurrentCharacter").textContent=label+" · Level "+(c.level??"—")+" · "+(c.act?"Act "+c.act:"Act unconfirmed")+" · "+status;$w("sCurrentSnapshot").textContent=status==="planned"?"Build plan only; no current PoB stats or allocated passives yet.":"Dashboard snapshot date: "+(s.publishedAt||"unknown")+" · current character data is loaded from the published JSON.";document.querySelectorAll('[data-build="slayer"]').forEach(b=>{b.textContent="⚔ Cyclone Shockwave Slayer · "+(status==="planned"?"Planned":"Active")})}catch(e){$w("sCurrentCharacter").textContent="Slayer plan unavailable: "+e.message}})();
 (async()=>{try{let response=await fetch("/character-progress.json",{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);let json=await response.json();if(json.warden?.format!=="warden-character-progress-v1")throw Error("Warden state absent");snap=json.warden;$w("wSync").textContent="Warden snapshot loaded separately · "+(snap.publishedAt||"Unknown date");renderCharacter()}catch(e){$w("wSync").textContent="Warden state unavailable: "+e.message;snap={character:{},source:{kind:"Planned guide only"},stats:{},progress:{completedTaskIds:[],completedPassiveIds:[]},findings:[{severity:"unknown",title:"No verified character snapshot",detail:"Guide is still usable; no progress claims.",action:"Check local sync then submit a PoB."}],skills:[],gear:[],nextActions:["Begin Ranger; level with Lightning Arrow, then add Storm Rain at 28."]};renderCharacter()}})();
-let initial="coldCrossbow";try{initial=localStorage.getItem("poe-hcssf-selected-build-v5")||"coldCrossbow"}catch(e){}if(initial==="thunderweaver"||initial==="gravekeeper")initial="crimson";if(initial==="wyvern")initial="stormforged";toggleBuild(["coldCrossbow","caldera","crimson","gravekeeper","thunderweaver","stormforged","wyvern","ossuary","staticStrike","warden","reliquarian","slayer","hierophant","stormbound"].includes(initial)?initial:"coldCrossbow");
-let hash=location.hash.slice(1);if(hash.startsWith("cold-")&&$w(hash)){toggleBuild("coldCrossbow")}else if(hash.startsWith("ca-")){toggleBuild("caldera")}else if(hash.startsWith("cm-")){toggleBuild("crimson")}else if(hash.startsWith("gk-")){toggleBuild("gravekeeper")}else if(hash.startsWith("tw-")){toggleBuild("thunderweaver")}else if(hash.startsWith("sf-")){toggleBuild("stormforged")}else if(hash.startsWith("wy-")){toggleBuild("wyvern")}else if(hash.startsWith("oss-")){toggleBuild("ossuary")}else if(hash.startsWith("x-")){toggleBuild("stormbound")}else if(hash.startsWith("h-")){toggleBuild("hierophant")}else if(hash.startsWith("s-")){toggleBuild("slayer");let sn=hash.slice(2);document.querySelectorAll("#slayerApp .s-page").forEach(x=>x.classList.toggle("active",x.id==="s-"+sn));document.querySelectorAll("#sNav button").forEach(x=>x.classList.toggle("active",x.dataset.snav===sn))}else if(hash.startsWith("w-")&&$w(hash)){toggleBuild("warden");nav(hash.slice(2))}else if(hash&&$w(hash)&&$w(hash).classList.contains("tabs"))toggleBuild("reliquarian");
+let initial = "chargedSlashKnight";
+try {
+  const previous = localStorage.getItem("poe-hcssf-selected-build-v5");
+  initial = localStorage.getItem("poe-hcssf-selected-build-v6") || (previous && previous !== "coldCrossbow" ? previous : initial);
+} catch (e) {}
+if(initial==="thunderweaver"||initial==="gravekeeper")initial="crimson";if(initial==="wyvern")initial="stormforged";toggleBuild(["chargedSlashKnight","coldCrossbow","caldera","crimson","gravekeeper","thunderweaver","stormforged","wyvern","ossuary","staticStrike","warden","reliquarian","slayer","hierophant","stormbound"].includes(initial)?initial:"chargedSlashKnight");
+let hash=location.hash.slice(1);if(hash.startsWith("knight-")&&$w(hash)){toggleBuild("chargedSlashKnight")}else if(hash.startsWith("cold-")&&$w(hash)){toggleBuild("coldCrossbow")}else if(hash.startsWith("ca-")){toggleBuild("caldera")}else if(hash.startsWith("cm-")){toggleBuild("crimson")}else if(hash.startsWith("gk-")){toggleBuild("gravekeeper")}else if(hash.startsWith("tw-")){toggleBuild("thunderweaver")}else if(hash.startsWith("sf-")){toggleBuild("stormforged")}else if(hash.startsWith("wy-")){toggleBuild("wyvern")}else if(hash.startsWith("oss-")){toggleBuild("ossuary")}else if(hash.startsWith("x-")){toggleBuild("stormbound")}else if(hash.startsWith("h-")){toggleBuild("hierophant")}else if(hash.startsWith("s-")){toggleBuild("slayer");let sn=hash.slice(2);document.querySelectorAll("#slayerApp .s-page").forEach(x=>x.classList.toggle("active",x.id==="s-"+sn));document.querySelectorAll("#sNav button").forEach(x=>x.classList.toggle("active",x.dataset.snav===sn))}else if(hash.startsWith("w-")&&$w(hash)){toggleBuild("warden");nav(hash.slice(2))}else if(hash&&$w(hash)&&$w(hash).classList.contains("tabs"))toggleBuild("reliquarian");
 })();
 
 </script>
@@ -1147,11 +1280,17 @@ renderPlan(embeddedPlan,true);
 
 <script>
 (() => {
-  const root = document.getElementById('coldCrossbowApp');
-  const plan = JSON.parse(document.getElementById('coldCrossbowPlan').textContent);
-  const pages = [...root.querySelectorAll('.cold-page')];
-  const pageButtons = [...root.querySelectorAll('[data-cold-nav]')];
-  const localKey = 'poe2-cold-crossbow-v1';
+function setupReleaseGuide(build, prefix, localKey) {
+  const byId = suffix => document.getElementById(prefix + suffix);
+  const root = document.getElementById(build + 'App');
+  const plan = JSON.parse(document.getElementById(build + 'Plan').textContent);
+  const pages = [...root.querySelectorAll('.release-page')];
+  const navAttribute = 'data-' + prefix + '-nav';
+  const taskAttribute = 'data-' + prefix + '-task';
+  const pageButtons = [...root.querySelectorAll('[' + navAttribute + ']')];
+  const buildButton = document.querySelector('[data-build="' + build + '"]');
+  const pagePrefix = prefix + '-';
+  const hashPrefix = '#' + pagePrefix;
 
   function node(tag, text, className) {
     const element = document.createElement(tag);
@@ -1161,42 +1300,44 @@ renderPlan(embeddedPlan,true);
   }
 
   function showPage(name) {
-    const id = 'cold-' + name;
-    const active = pages.some(page => page.id === id) ? id : 'cold-overview';
+    const id = pagePrefix + name;
+    const active = pages.some(page => page.id === id) ? id : pagePrefix + 'overview';
     for (const page of pages) page.hidden = page.id !== active;
     for (const button of pageButtons) {
-      const selected = 'cold-' + button.dataset.coldNav === active;
+      const selected = pagePrefix + button.getAttribute(navAttribute) === active;
       button.classList.toggle('active', selected);
       button.setAttribute('aria-current', selected ? 'page' : 'false');
     }
   }
 
   function showHashPage() {
-    showPage(location.hash.startsWith('#cold-') ? location.hash.slice(6) : 'overview');
+    showPage(location.hash.startsWith(hashPrefix) ? location.hash.slice(hashPrefix.length) : 'overview');
   }
 
   for (const button of pageButtons) {
     button.addEventListener('click', () => {
-      history.pushState(null, '', '#cold-' + button.dataset.coldNav);
-      showPage(button.dataset.coldNav);
+      const page = button.getAttribute(navAttribute);
+      history.pushState(null, '', hashPrefix + page);
+      showPage(page);
       window.scrollTo(0, 0);
     });
   }
-  document.querySelector('[data-build="coldCrossbow"]').addEventListener('click', () => showPage('overview'));
+  buildButton.addEventListener('click', () => showPage('overview'));
   window.addEventListener('hashchange', () => {
-    if (location.hash.startsWith('#cold-')) {
-      const button = document.querySelector('[data-build="coldCrossbow"]');
-      const hash = location.hash;
-      if (!button.classList.contains('selected')) {
-        button.click();
-        history.replaceState(null, '', hash);
-      }
-      showHashPage();
+    if (!location.hash.startsWith(hashPrefix)) {
+      if (buildButton.classList.contains('selected')) showPage('overview');
+      return;
     }
+    const hash = location.hash;
+    if (!buildButton.classList.contains('selected')) {
+      buildButton.click();
+      history.replaceState(null, '', hash);
+    }
+    showHashPage();
   });
   showHashPage();
 
-  const passives = document.getElementById('coldPassiveRoute');
+  const passives = byId('PassiveRoute');
   function renderPassives(allocated = []) {
     const confirmed = new Set(allocated.map(String));
     let point = 0;
@@ -1204,7 +1345,7 @@ renderPlan(embeddedPlan,true);
     passives.replaceChildren();
     for (const milestone of plan.passiveMilestones) {
       const details = node('details', '', 'card');
-      const completeCount = milestone.nodes.filter(([id]) => confirmed.has(id)).length;
+      const completeCount = milestone.nodes.filter(([id, , , , variantId]) => confirmed.has(id) || (variantId && confirmed.has(variantId))).length;
       const isComplete = completeCount === milestone.nodes.length;
       details.open = !isComplete && !openedFirstIncomplete;
       if (details.open) openedFirstIncomplete = true;
@@ -1229,7 +1370,7 @@ renderPlan(embeddedPlan,true);
         if (variantId) idCell.append(node('div', 'Duelist variant ' + variantId, 'muted'));
         row.insertCell().textContent = effects.join(' · ');
         const status = row.insertCell();
-        if (confirmed.has(id)) status.append(node('span', '✓ Allocated', 'cold-allocated'));
+        if (confirmed.has(id) || (variantId && confirmed.has(variantId))) status.append(node('span', '✓ Allocated', 'release-allocated'));
         else status.append(node('span', 'Planned', 'muted'));
       }
       wrap.append(table);
@@ -1239,10 +1380,10 @@ renderPlan(embeddedPlan,true);
   }
   renderPassives();
 
-  const gems = document.getElementById('coldGemLinks');
+  const gems = byId('GemLinks');
   for (const [role, skill, stage, supports, advice] of plan.gemLinks) {
     const card = node('article', '', 'card col6');
-    const links = node('div', '', 'cold-gem-link ' + role);
+    const links = node('div', '', 'release-gem-link ' + role);
     links.append(node('span', skill));
     for (const support of supports) {
       links.append(node('span', '→', 'muted'), node('span', support));
@@ -1251,24 +1392,24 @@ renderPlan(embeddedPlan,true);
     gems.append(card);
   }
 
-  const trials = document.getElementById('coldTrialRoute');
+  const trials = byId('TrialRoute');
   for (const trial of plan.ascendancyMilestones) {
     const card = node('article', '', 'card col6');
     card.append(node('h3', trial.points + ' points · ' + trial.choice), node('p', trial.description));
     trials.append(card);
   }
 
-  const notes = document.getElementById('coldNotes');
-  const tasks = [...root.querySelectorAll('[data-cold-task]')];
+  const notes = byId('Notes');
+  const tasks = [...root.querySelectorAll('[' + taskAttribute + ']')];
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(localKey) || '{}') || {}; } catch {}
   notes.value = saved.notes || '';
-  for (const task of tasks) task.checked = (saved.tasks || []).includes(task.dataset.coldTask);
+  for (const task of tasks) task.checked = (saved.tasks || []).includes(task.getAttribute(taskAttribute));
   function save() {
     try {
       localStorage.setItem(localKey, JSON.stringify({
         notes: notes.value,
-        tasks: tasks.filter(task => task.checked).map(task => task.dataset.coldTask)
+        tasks: tasks.filter(task => task.checked).map(task => task.getAttribute(taskAttribute))
       }));
     } catch {}
   }
@@ -1282,10 +1423,42 @@ renderPlan(embeddedPlan,true);
     section.append(node('h3', heading), list);
   }
 
-  async function loadCharacter() {
+  return {node, renderPassives, appendList, byId};
+}
+
+const cold = setupReleaseGuide('coldCrossbow', 'cold', 'poe2-cold-crossbow-v1');
+const knight = setupReleaseGuide('chargedSlashKnight', 'knight', 'poe2-charged-slash-knight-v1');
+
+function renderKnightCharacter(entry) {
+  if (entry?.format !== 'charged-slash-knight-character-progress-v1' || !entry.character) return;
+  const {node, byId, renderPassives, appendList} = knight;
+  const character = entry.character;
+  if (character.status === 'planned') return;
+  renderPassives(entry.progress?.completedPassiveIds ?? []);
+
+  const status = [character.level != null ? 'Level ' + character.level : '', character.ascendancy,
+    character.act != null ? 'Act ' + character.act : '', character.status === 'deceased' ? 'Archived' : 'Reviewed character'];
+  byId('CharacterStatus').textContent = status.filter(Boolean).join(' · ');
+  const stats = byId('CharacterStats');
+  const statGrid = node('div', '', 'stat-grid');
+  for (const [key, value] of Object.entries(entry.stats || {})) {
+    if (value == null) continue;
+    const stat = node('div');
+    stat.append(node('small', key, 'muted'), node('b', String(value)));
+    statGrid.append(stat);
+  }
+  stats.append(statGrid);
+  appendList(stats, 'Checkpoint findings', entry.findings);
+  appendList(stats, 'Next priorities', entry.nextActions, 'ol');
+}
+
+  async function loadCharacters() {
+    const {node, renderPassives, appendList} = cold;
     const response = await fetch('/character-progress.json', {cache: 'no-store'});
     if (!response.ok) return;
-    const entry = (await response.json()).coldCrossbow;
+    const progress = await response.json();
+    renderKnightCharacter(progress.chargedSlashKnight);
+    const entry = progress.coldCrossbow;
     if (entry?.format !== 'cold-crossbow-character-progress-v1' || entry.character?.status === 'planned') return;
     const character = entry.character;
     if (!character) return;
@@ -1325,7 +1498,7 @@ renderPlan(embeddedPlan,true);
     appendList(stats, archived ? 'Gear in last PoB' : 'Gear', entry.gear?.map(([slot, advice]) => slot + ' · ' + advice));
     appendList(stats, 'Next priorities', entry.nextActions, 'ol');
   }
-  loadCharacter().catch(() => {});
+  loadCharacters().catch(() => {});
 
 })();
 </script>
