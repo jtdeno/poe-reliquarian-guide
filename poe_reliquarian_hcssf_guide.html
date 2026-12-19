@@ -136,6 +136,17 @@
 #chargedSlashKnightApp .release-extra{margin-top:16px}
 #knight-gems .gl-key{margin:12px 0 18px}
 #knight-gems .gl-rg{background:linear-gradient(135deg,#d35b58 50%,#56af76 50%)}
+#knight-waystones{min-width:0}
+#knight-waystones .kw-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+#knight-waystones h3{margin:0}
+#knight-waystones button{background:#f3cd85;color:#20190f;padding:9px 17px;border:1px solid #ffdf9e;border-radius:8px;font-weight:700;cursor:pointer}
+#knight-waystones button:hover{background:#ffdfa2}
+#knight-waystones textarea{display:block;box-sizing:border-box;width:100%;margin:10px 0 5px;resize:vertical;background:#10161d;color:#f7dfaf;border:1px solid #746141;border-radius:8px;padding:12px;font:14px/1.55 monospace;overflow-wrap:anywhere}
+#knight-waystones .kw-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:14px;margin-top:14px}
+#knight-waystones .kw-groups div{border-left:2px solid #b58e54;padding-left:14px}
+#knight-waystones ul{margin:6px 0;padding-left:18px}
+#knight-waystones [role=status]{color:#97e4be}
+@media(max-width:640px){#knight-waystones textarea{min-height:215px}}
 #knight-jewels .kj-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:16px}
 #knight-jewels .kj-list article{border-top:3px solid var(--kj);min-width:0}
 #knight-jewels .kj-list h3,#knight-jewels .kj-best{color:var(--kj)}
@@ -357,6 +368,19 @@
     <section class="release-page" id="knight-ascendancy"><h2>Knight · 6 of 8 points verified</h2><p>Crusade of Faith (996) and Bannerlord of the Ezomyte (55212) are selected. Esteemed Mentor and Companion Damage were refunded. You no longer have Loyalty damage sharing or Squire debuffs. Keep the next pair separate from regular levels.</p><div id="knightTrialRoute" class="grid"></div><article class="card release-extra"><h3>When to run trials</h3><p>Start with Sekhemas after Balbala in Act 2. The Act 3 Trial of Chaos or a qualifying Sekhemas run can award the second pair. For later trials, check that the key’s tooltip awards your next ascendancy points. Use Honour Resistance relics for Sekhemas and delay Chaos when its modifiers or your gear make the run uncomfortable.</p></article>
     </section>
     <section class="release-page" id="knight-endgame"><h2>Early maps · 73–80</h2><div class="grid">
+<article id="knight-waystones" class="card col12 release-feature">
+<div class="kw-head"><h3><label for="knightRegex">Waystone filter · HCSSF</label></h3><button id="knightCopyRegex" type="button">Copy regex</button></div>
+<p>Paste into your English Waystone stash search. Review the highlighted maps before opening them. Tablets and encounters can add extra risks.</p>
+<textarea id="knightRegex" readonly rows="4" spellcheck="false">"waystone" "!(unidentified|damage as|monster dam|increased crit|movement speed|projectil|player res|recovery|flask|cursed|patches|poison|bleed|break arm|stun buildup|ailment app|area of effect|additional mod)"</textarea>
+<small class="muted">209 / 250 characters · On Windows, press Win + V and pin the copied filter. Use Win + V in the stash search to reuse it.</small>
+<div id="knightCopyStatus" role="status" aria-live="polite"></div>
+<h4>What the filter excludes</h4>
+<div class="kw-groups">
+<div><strong>Burst damage</strong><ul><li>Extra fire, cold, lightning or chaos damage</li><li>Increased monster damage</li><li>Increased critical hit chance</li><li>Elemental penetration</li><li>Additional projectiles</li></ul></div>
+<div><strong>Defences and recovery</strong><ul><li>Lower maximum player resistances</li><li>Armour break</li><li>Reduced life, energy shield or cooldown recovery</li><li>Reduced flask charges</li><li>Periodic curses on players</li></ul></div>
+<div><strong>Pack and ground hazards</strong><ul><li>Faster attacks, casting and movement</li><li>Increased area of effect or stun buildup</li><li>Poison, bleed or increased elemental ailment application</li><li>Ground patches and extra rare modifiers</li><li>Unidentified Waystones</li></ul></div>
+</div><p><strong>Crusade of Faith</strong> requires exactly one rare or unique enemy in Presence for damage reduction. Separate overlapping rares even on highlighted maps.</p>
+</article>
 <article class="card col12 release-feature"><h3>Keep the first maps manageable</h3><p>Farm comfortable low tiers for experience, Ultimate flasks and rings. Skip stacked extra elemental damage, speed with damage, and additional rare modifiers alongside damage. Leave recovery penalties and overlapping encounters until recovery feels reliable.</p></article>
 <article class="card col6"><h3>Level 75 targets</h3><p>2,000 life · 40% chaos resistance. Armour is already 6,642. Maintain capped elements and 52% block after every gear change. Work toward 7,000 armour and 50% chaos by 80.</p></article>
 <article class="card col6"><h3>Test before moving up</h3><p>Check a familiar boss for mana sustain and safe attack windows. Use regular slashes for Shock, place Earthrend along predictable movement and reset after large hits. Keep a flask use in reserve.</p></article></div></section>
@@ -1652,6 +1676,22 @@ function setupReleaseGuide(build, prefix, localKey) {
 
 const cold = setupReleaseGuide('coldCrossbow', 'cold', 'poe2-cold-crossbow-v1');
 const sand = setupReleaseGuide('sandstorm','sand','poe2-sandstorm-v1');
+(() => {
+  const field = document.getElementById('knightRegex');
+  const status = document.getElementById('knightCopyStatus');
+  document.getElementById('knightCopyRegex').addEventListener('click', async () => {
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(field.value);
+      copied = true;
+    } catch {
+      field.focus();
+      field.select();
+      try { copied = document.execCommand('copy'); } catch {}
+    }
+    status.textContent = copied ? 'Regex copied. Paste it into the Waystone search.' : 'Filter selected. Press Ctrl+C or choose Copy.';
+  });
+})();
 const knight = setupReleaseGuide('chargedSlashKnight', 'knight', 'poe2-charged-slash-knight-v1');
 (() => {
   const upgrades = [...document.querySelectorAll('#knight-gear [data-gear-key]')];
